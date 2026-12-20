@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<meta name="robots" content="noindex, nofollow">
+<title>Big Al's Bar &amp; Grill — Calgary (Redesign Concept)</title>
+<meta name="description" content="Independent redesign concept for Big Al's Bar & Grill, 1915 31 Street SE, Calgary. Full menu, daily specials and online ordering in three steps.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#121212;--bg2:#1b1b1b;--bg3:#252525;--amber:#e29715;--amber2:#f4ad2f;--cream:#f3ece0;--mute:#a59f95;--line:#2f2f2f;--red:#c8442b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Barlow,system-ui,sans-serif;background:var(--bg);color:var(--cream);line-height:1.55}
+h1,h2,h3{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;letter-spacing:.02em;line-height:.95;margin:0 0 .4em;color:#fff}
+h1{font-size:clamp(52px,8vw,110px)}h2{font-size:clamp(40px,5vw,64px)}h3{font-size:28px}
+img{max-width:100%;display:block}a{color:var(--amber)}
+.concept{background:var(--amber);color:#1a1200;text-align:center;font-size:13px;font-weight:600;padding:8px 14px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:40;background:rgba(18,18,18,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:22px;height:76px}
+.logo img{height:54px;width:auto;border-radius:4px}
+.links{display:flex;gap:2px;margin-left:auto}
+.links a{font:700 17px "Barlow Condensed";letter-spacing:.08em;text-transform:uppercase;color:var(--cream);text-decoration:none;padding:8px 14px;white-space:nowrap}
+.links a.on,.links a:hover{color:var(--amber)}
+.cartbtn{background:var(--amber);color:#111;border:0;font:700 17px "Barlow Condensed";letter-spacing:.06em;text-transform:uppercase;padding:11px 18px;cursor:pointer;white-space:nowrap;border-radius:3px}
+.cartbtn b{background:#111;color:var(--amber);padding:1px 8px;border-radius:99px;margin-left:6px}
+.burger{display:none;background:none;border:0;color:#fff;font-size:28px;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;padding:15px 26px;font:700 18px "Barlow Condensed";letter-spacing:.08em;text-transform:uppercase;text-decoration:none;cursor:pointer;white-space:nowrap;border-radius:3px;transition:.15s}
+.btn.amber{background:var(--amber);color:#111}.btn.amber:hover{background:var(--amber2)}
+.btn.line{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.btn.dark{background:var(--bg3);color:#fff}
+.page{display:none}.page.on{display:block;animation:f .25s ease}@keyframes f{from{opacity:0}to{opacity:1}}
+.hero{position:relative;min-height:72vh;display:flex;align-items:center;overflow:hidden}
+.hero .bg{position:absolute;inset:0;background:url(img/stock/hamburger-fries-1.jpg) center/cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,12,12,.96) 0,rgba(12,12,12,.8) 45%,rgba(12,12,12,.25))}
+.hero .wrap{position:relative;z-index:2;padding:70px 22px}
+.hero h1 span{color:var(--amber)}
+.hero p{font-size:20px;max-width:560px;color:#ddd4c6}
+.est{font:700 16px "Barlow Condensed";letter-spacing:.3em;color:var(--amber);text-transform:uppercase;margin-bottom:12px;display:block}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.today{background:var(--bg2);border-top:4px solid var(--amber)}
+.today .wrap{display:flex;align-items:center;gap:28px;padding:26px 22px;flex-wrap:wrap}
+.today .day{font:400 46px "Bebas Neue";color:var(--amber);line-height:1}
+.today p{margin:0;font-size:18px;flex:1;min-width:240px}
+section.pad{padding:80px 0}
+.kick{font:700 15px "Barlow Condensed";letter-spacing:.24em;text-transform:uppercase;color:var(--amber);display:block;margin-bottom:10px}
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.cat{position:relative;height:200px;overflow:hidden;text-decoration:none;border-radius:4px}
+.cat img{width:100%;height:100%;object-fit:cover;transition:transform .4s;filter:brightness(.6)}
+.cat:hover img{transform:scale(1.05)}
+.cat span{position:absolute;left:16px;bottom:12px;font:400 30px "Bebas Neue";color:#fff}
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.feat div{background:var(--bg2);padding:28px;border-left:4px solid var(--amber)}
+.feat p{color:var(--mute);margin:0}
+/* menu */
+.mtabs{position:sticky;top:76px;z-index:30;background:var(--bg);border-bottom:1px solid var(--line);overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+.mtabs::-webkit-scrollbar{display:none}
+.mtabs a{display:inline-block;padding:14px 14px;font:700 16px "Barlow Condensed";letter-spacing:.06em;text-transform:uppercase;color:var(--mute);text-decoration:none;border-bottom:3px solid transparent}
+.mtabs a.on{color:var(--amber);border-color:var(--amber)}
+.mlayout{display:grid;grid-template-columns:1fr 360px;gap:34px;align-items:start}
+.msec{padding-top:34px;scroll-margin-top:140px}
+.msec h2{font-size:48px;margin-bottom:6px}
+.msec .note{color:var(--mute);font-style:italic;margin:0 0 16px}
+.items{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.item{background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:16px;display:flex;gap:14px;cursor:pointer;text-align:left;color:inherit;font:inherit;width:100%;transition:.15s}
+.item:hover{border-color:var(--amber);background:#202020}
+.item img{width:84px;height:84px;object-fit:cover;border-radius:4px;flex:none}
+.item .t{flex:1}.item b{font:700 19px "Barlow Condensed";letter-spacing:.02em;color:#fff;display:block}
+.item small{color:var(--mute);display:block;font-size:14px;line-height:1.4;margin-top:3px}
+.item .p{color:var(--amber);font-weight:700;white-space:nowrap}
+.item .add{align-self:center;width:34px;height:34px;border-radius:50%;background:var(--amber);color:#111;display:grid;place-items:center;font-weight:700;font-size:22px;flex:none}
+.side{position:sticky;top:150px;background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:20px}
+.ci{display:flex;gap:10px;padding:12px 0;border-bottom:1px dashed var(--line);font-size:14.5px}
+.ci .d{flex:1;color:var(--mute)}.ci .d b{color:#fff;font-size:16px}
+.ci .q{display:flex;align-items:center;gap:6px}
+.ci .q button{width:26px;height:26px;border-radius:50%;border:1px solid #555;background:none;color:#fff;cursor:pointer}
+.tot{display:flex;justify-content:space-between;margin:4px 0;color:var(--mute)}.tot.big{color:#fff;font:400 30px "Bebas Neue"}
+.empty{color:var(--mute)}
+.drinks{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.drinks div{background:var(--bg2);padding:22px;border-radius:6px}
+.drinks p{margin:0 0 8px;color:var(--mute);font-size:14.5px}.drinks p b{color:#fff}
+/* specials */
+.week{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.dcard{background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:22px;position:relative}
+.dcard.now{border-color:var(--amber);box-shadow:0 0 0 2px var(--amber) inset}
+.dcard .tg{position:absolute;right:14px;top:14px;background:var(--amber);color:#111;font:700 13px "Barlow Condensed";letter-spacing:.1em;padding:2px 8px;text-transform:uppercase}
+.dcard h3{color:var(--amber);font-size:34px}
+.dcard p{margin:0 0 6px;color:#ddd4c6}
+.ent{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.stats div{background:var(--bg2);padding:18px;border-radius:6px}.stats b{font:400 40px "Bebas Neue";color:var(--amber);display:block;line-height:1}
+.events{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.events div{background:var(--bg2);padding:20px;border-left:4px solid var(--red)}
+/* modal & forms */
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:80;display:none}.scrim.on{display:block}
+.modal{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:min(640px,95vw);max-height:92vh;overflow:auto;background:var(--bg2);border:1px solid var(--line);border-radius:8px;z-index:90;display:none}
+.modal.on{display:block}
+.modal .hd{position:relative;height:170px;overflow:hidden}.modal .hd img{width:100%;height:100%;object-fit:cover;filter:brightness(.75)}
+.modal .bd{padding:22px 24px}
+.x{position:absolute;right:12px;top:10px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.6);color:#fff;font-size:24px;cursor:pointer;z-index:2}
+.grp{margin:16px 0}.grp h4{margin:0 0 8px;font:700 16px "Barlow Condensed";letter-spacing:.1em;text-transform:uppercase;color:var(--amber)}
+.grp h4 small{color:var(--mute);letter-spacing:0;text-transform:none;font:500 14px Barlow}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{border:1px solid #444;border-radius:99px;padding:8px 14px;cursor:pointer;font-weight:600;font-size:15px}
+.opts input{position:absolute;opacity:0;width:1px;height:1px}
+.opts label.sel{background:var(--amber);border-color:var(--amber);color:#111}
+.opts label.dis{opacity:.35;pointer-events:none}
+label.f{display:block;font:700 15px "Barlow Condensed";letter-spacing:.08em;text-transform:uppercase;color:var(--cream);margin-bottom:6px}
+input,select,textarea{width:100%;font:inherit;padding:12px 14px;background:#111;border:1px solid #3a3a3a;color:#fff;border-radius:4px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--amber);outline-offset:-1px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}.row.one{grid-template-columns:1fr}
+.qty{display:flex;align-items:center;gap:10px}.qty button{width:40px;height:40px;border-radius:50%;border:1px solid #555;background:none;color:#fff;font-size:20px;cursor:pointer}.qty span{font:400 28px "Bebas Neue";min-width:24px;text-align:center}
+.mfoot{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 24px;border-top:1px solid var(--line);position:sticky;bottom:0;background:var(--bg2)}
+.err{color:#ff8a70;font-weight:600;min-height:20px;font-size:14.5px}
+.steps{display:flex;gap:0;margin-bottom:26px;border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.steps div{flex:1;text-align:center;padding:12px 6px;font:700 15px "Barlow Condensed";letter-spacing:.08em;text-transform:uppercase;color:var(--mute);background:var(--bg2)}
+.steps div.on{background:var(--amber);color:#111}.steps div.done{color:var(--amber)}
+.panel{background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:28px}
+.toggle{display:flex;gap:10px;margin-bottom:18px}
+.toggle label{flex:1;text-align:center;border:1px solid #444;border-radius:4px;padding:14px;cursor:pointer;font:700 18px "Barlow Condensed";letter-spacing:.08em;text-transform:uppercase}
+.toggle input{position:absolute;opacity:0;width:1px;height:1px}
+.toggle label.sel{background:var(--amber);color:#111;border-color:var(--amber)}
+.hint{color:var(--mute);font-size:14px}
+.conf{text-align:center;padding:40px 20px}.conf .ic{font:400 90px "Bebas Neue";color:var(--amber);line-height:1}
+.demo{display:inline-block;background:var(--amber);color:#111;font-weight:700;padding:10px 16px;border-radius:4px;margin:10px 0 16px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.contact .big{font:400 40px "Bebas Neue";color:#fff;text-decoration:none}
+footer{background:#0b0b0b;border-top:4px solid var(--amber);padding:50px 0 36px;color:var(--mute);font-size:15px;margin-top:40px}
+footer .cols{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:30px}footer h4{font:400 28px "Bebas Neue";color:#fff;margin:0 0 8px}footer a{color:var(--cream)}
+.credits{font-size:12px;color:#7d776e;border-top:1px solid #222;margin-top:28px;padding-top:16px}.credits a{color:var(--mute)}
+.mcart{display:none}
+@media (max-width:1080px){
+ .links{display:none;position:absolute;left:0;right:0;top:76px;background:#141414;flex-direction:column;padding:8px 16px 18px;border-bottom:2px solid var(--amber)}
+ .links.open{display:flex}.links a{padding:14px 6px}.burger{display:block;margin-left:auto}
+ .mlayout{grid-template-columns:1fr}.side{display:none}
+ .mcart{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50}.mcart .btn{flex:1;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+ .cats{grid-template-columns:repeat(2,1fr)}.week{grid-template-columns:1fr 1fr}.ent,.contact{grid-template-columns:1fr}.feat,.drinks{grid-template-columns:1fr 1fr}
+ body{padding-bottom:84px}
+}
+@media (max-width:640px){
+ .items,.week,.feat,.drinks,.row,.events{grid-template-columns:1fr}.cats{grid-template-columns:1fr 1fr}.cat{height:140px}.cat span{font-size:24px}
+ .logo img{height:44px}.cartbtn{padding:9px 12px;font-size:15px}
+ section.pad{padding:56px 0}.hero{min-height:76vh}.hero p{font-size:17px}
+ .panel{padding:18px}.steps div{font-size:13px}
+ footer .cols{grid-template-columns:1fr}
+ .msec h2{font-size:40px}
+}
+</style>
+</head>
+<body>
+<div class="concept">Independent redesign concept by Revamp Digital Studio — not the official website of Big Al's Bar &amp; Grill.</div>
+<header><div class="wrap nav">
+ <a class="logo" href="#/"><img src="img/own/ottom-logo.jpg" alt="Big Al's Bar &amp; Grill"></a>
+ <nav class="links" id="links"><a href="#/">Home</a><a href="#/menu">Menu</a><a href="#/specials">Daily Specials</a><a href="#/entertainment">Entertainment</a><a href="#/contact">Visit</a></nav>
+ <button class="burger" id="burger" aria-label="Menu">☰</button>
+ <button class="cartbtn" id="cartbtn">Order <b id="ccount">0</b></button>
+</div></header>
+<main>
+<section class="page" data-page="home">
+ <div class="hero"><div class="bg"></div><div class="wrap"><span class="est">Est. 1979 · 1915 31 Street SE</span><h1>Good food.<br>Good people.<br><span>Good times.</span></h1><p>Homemade pizza, Alberta beef, 12 draught taps and live music Thursday to Saturday — now with the whole menu right here and ordering in three steps.</p>
+  <div class="ctas"><a class="btn amber" href="#/menu">Order now</a><a class="btn line" href="#/specials">Today's special</a></div></div></div>
+ <div class="today"><div class="wrap"><div class="day" id="tday"></div><p id="tspec"></p><a class="btn amber" href="#/specials">All specials</a></div></div>
+ <section class="pad"><div class="wrap"><span class="kick">The menu</span><h2>What are you hungry for?</h2><div class="cats" id="cats"></div></div></section>
+ <section class="pad" style="padding-top:0"><div class="wrap"><div class="feat">
+  <div><h3>Homemade pizza</h3><p>Dough and sauce made in-house. Build your own with up to six toppings.</p></div>
+  <div><h3>Alberta beef</h3><p>Top sirloin steak sandwiches, a 14 oz New York strip and 100% Alberta beef burgers.</p></div>
+  <div><h3>Game nights</h3><p>Flames games and NFL Sundays on 11 LED HD TVs plus a 90" big screen.</p></div>
+ </div></div></section>
+</section>
+
+<section class="page" data-page="menu">
+ <div class="mtabs" id="mtabs"></div>
+ <div class="wrap mlayout"><div id="menuList"></div>
+  <aside class="side" id="side"><h3>Your order</h3><div id="sideItems"></div><div id="sideTot"></div><a class="btn amber" style="width:100%;margin-top:12px" href="#/checkout" id="sideGo">Checkout →</a></aside></div>
+ <div class="wrap"><section class="msec" id="m-drinks"><h2>Specialty Drinks</h2><p class="note">Dine-in only. 12 draught on tap, a nice selection of wines, and a mean cocktail.</p>
+  <div class="drinks"><div><h3>Martinis <small style="font:500 14px Barlow;color:var(--mute)">2 oz</small></h3><p><b>Al's Martini</b> — vodka, melon liqueur, malibu, pineapple juice</p><p><b>Crantini</b> — vodka, triple sec, cranberry juice</p><p><b>Chocolate Martini</b> — vodka, creme de cacao</p><p><b>Midas Touch</b> — goldschlager, baileys, schnapps</p></div>
+  <div><h3>Shooters <small style="font:500 14px Barlow;color:var(--mute)">1 oz</small></h3><p><b>Slippery Nipple</b> — white sambucca, baileys</p><p><b>Crispy Crunch</b> — creme de cacao, frangelico</p><p><b>Porn Star</b> — raspberry sourpuss, blue curacao</p><p><b>Sicilian Kiss</b> — southern comfort, amaretto</p></div>
+  <div><h3>Cocktails <small style="font:500 14px Barlow;color:var(--mute)">1 oz</small></h3><p><b>Killer Koolaid</b> — amaretto, melon liqueur, cranberry juice</p><p><b>Electric Popsicle</b> — blue curacao, melon liqueur, sprite</p><p><b>Monkey's Lunch</b> — banana liqueur, kahlua, milk</p><p><b>Blue Monkey</b> — vodka or gin, parfait amour, sprite</p></div></div>
+  <p class="hint" style="margin-top:20px">Menu transcribed from Big Al's May 2025 dinner menu PDF. Prices do not include GST. Food photos are sample imagery for this concept.</p></section></div>
+</section>
+
+<section class="page" data-page="specials">
+ <section class="pad"><div class="wrap"><span class="kick">Every day of the week</span><h1>Daily specials</h1><p class="hint">$ Subject to change. Specials are dine-in — ask your server.</p>
+  <div class="dcard" style="margin:20px 0 14px"><h3>Breakfast special — $10</h3><p>Weekdays before noon, Saturday &amp; Sunday before 2 pm: two eggs, pan-fried potatoes, toast, plus bacon, ham or sausage.</p></div>
+  <div class="week" id="week"></div></div></section>
+</section>
+
+<section class="page" data-page="entertainment">
+ <section class="pad"><div class="wrap ent"><div><span class="kick">Entertainment</span><h1>Live music &amp; game nights</h1><p style="font-size:18px;color:#ddd4c6">Live music Thursday to Saturday, the Bobby Gosse Jam, Throwback Thursdays at 7:30 pm and live bands Friday and Saturday. Catch every Flames game and NFL Sundays.</p>
+  <div class="stats"><div><b>11</b>LED HD TVs + a 90" big screen</div><div><b>12</b>draught on tap</div><div><b>2</b>pool tables</div><div><b>5,000</b>sq ft · great parking</div></div></div>
+  <div><img src="img/stock/beer-taps-1.jpg" alt="Beer being poured from a tap" style="border-radius:6px;width:100%;height:420px;object-fit:cover"></div></div></section>
+ <section class="pad" style="padding-top:0"><div class="wrap"><span class="kick">Events</span><h2>Recent events</h2><div class="events">
+  <div><h3>Halloween with Krank'd</h3><p class="hint">Oct 30–31</p></div><div><h3>Big Al's birthday party</h3><p class="hint">Nov 28 · 1 PM</p></div><div><h3>Boxing Day Bobby Gosse Jam</h3><p class="hint">Dec 26</p></div><div><h3>New Year's party with Krank'd</h3><p class="hint">Dec 31</p></div></div>
+  <p class="hint" style="margin-top:16px">Events as listed on Big Al's current website; on the live site this list would be easy for staff to update. The VLT lounge (23 VLTs) is 18+.</p></div></section>
+</section>
+
+<section class="page" data-page="contact">
+ <section class="pad"><div class="wrap contact"><div><span class="kick">Visit</span><h1>Find us</h1>
+  <p style="font-size:19px">1915 31 Street SE<br>Calgary, AB T2B 0S8</p><p class="hint">East of Deerfoot on 17th Avenue SE, about 10 minutes from downtown.</p>
+  <p><a class="big" href="tel:+14032723477">403-272-3477</a></p><p><a href="mailto:info@bigalsbargrill.ca">info@bigalsbargrill.ca</a></p>
+  <p><a class="btn amber" href="https://www.google.com/maps/search/?api=1&query=1915+31+Street+SE+Calgary+AB+T2B+0S8" target="_blank" rel="noopener">Get directions</a></p>
+  <p class="hint">Hours: to be confirmed with Big Al's (not listed on the current site).</p></div>
+  <div><form class="panel" id="cform" novalidate><h3>Questions or bookings</h3><div class="row"><div><label class="f" for="cn">Name</label><input id="cn" required></div><div><label class="f" for="cp">Phone</label><input id="cp" type="tel" required></div></div>
+   <div class="row"><div><label class="f" for="ce">Email</label><input id="ce" type="email" required></div><div><label class="f" for="ct">About</label><select id="ct"><option>General question</option><option>Party / group booking</option><option>Live music &amp; events</option></select></div></div>
+   <div class="row one"><div><label class="f" for="cm">Message</label><textarea id="cm" rows="4" required></textarea></div></div><div class="err" id="cerr"></div><button class="btn amber" type="submit">Send</button><p class="hint">Demo form — nothing is sent or stored.</p></form>
+   <div class="panel conf" id="cok" hidden><div class="ic">Thanks!</div><span class="demo">Demo only — nothing was sent or stored.</span><p><button class="btn dark" id="cagain">Send another</button></p></div></div>
+ </div></section>
+</section>
+
+<section class="page" data-page="checkout">
+ <section class="pad"><div class="wrap" style="max-width:880px"><span class="kick">Checkout</span><h1>Your order</h1>
+  <div class="steps" id="steps"><div data-s="1">1 · Pick &amp; customize</div><div data-s="2">2 · Pickup or delivery</div><div data-s="3">3 · Confirm</div></div>
+  <div class="panel" id="coEmpty" hidden><h3>Nothing here yet</h3><p class="hint">Add something from the menu first.</p><a class="btn amber" href="#/menu">Open the menu</a></div>
+  <form class="panel" id="cof" novalidate>
+   <div data-cs="2">
+    <div class="toggle" id="mode"><label class="sel"><input type="radio" name="mode" value="Pickup" checked>Pickup</label><label><input type="radio" name="mode" value="Delivery">Delivery</label></div>
+    <div class="row"><div><label class="f" for="when">When</label><select id="when"><option>As soon as possible</option><option>Schedule for later</option></select></div><div id="timewrap" hidden><label class="f" for="wtime">Time</label><input id="wtime" type="time"></div></div>
+    <div class="row one" id="addrwrap" hidden><div><label class="f" for="addr">Delivery address</label><input id="addr" autocomplete="street-address" placeholder="Street address, Calgary"></div></div>
+    <div class="row"><div><label class="f" for="oname">Name</label><input id="oname" required autocomplete="name"></div><div><label class="f" for="ophone">Phone</label><input id="ophone" type="tel" required autocomplete="tel"></div></div>
+    <div class="row one"><div><label class="f" for="onote">Notes for the kitchen (optional)</label><input id="onote" placeholder="Allergies, extra napkins…"></div></div>
+    <p class="hint">Payment: pay at pickup or on delivery — <b>this demo collects no card details</b>. On the live site, orders could also route to Big Al's existing delivery partner.</p></div>
+   <div data-cs="3" hidden><h3>Check it over</h3><div id="rev"></div></div>
+   <div class="err" id="coerr"></div>
+   <div style="display:flex;justify-content:space-between;gap:10px;margin-top:16px;flex-wrap:wrap"><button type="button" class="btn dark" id="coback">← Back to menu</button><button class="btn amber" id="conext" type="submit">Review order →</button></div>
+  </form>
+  <div class="panel conf" id="cook" hidden><div class="ic">Order up!</div><h2 style="font-size:40px">Order confirmed (demo)</h2><span class="demo">Demo only — no order placed, no payment taken.</span><p id="cooktext" class="hint"></p><a class="btn amber" href="#/">Back to home</a></div>
+ </div></section>
+</section>
+</main>
+<footer><div class="wrap"><div class="cols">
+ <div><h4>Big Al's Bar &amp; Grill</h4><p>Good food, good people, good times. Family run, est. 1979.</p></div>
+ <div><h4>Visit</h4><p>1915 31 Street SE<br>Calgary, AB T2B 0S8</p></div>
+ <div><h4>Call</h4><p><a href="tel:+14032723477">403-272-3477</a><br><a href="mailto:info@bigalsbargrill.ca">info@bigalsbargrill.ca</a></p></div>
+</div><div class="credits">Independent redesign concept by Revamp Digital Studio — not the official website of Big Al's Bar &amp; Grill. Ordering is a demonstration: no order is placed and no payment is taken. Logo from Big Al's current website; menu transcribed from its May 2025 dinner menu. <!--CREDITS-->Stock photos via Openverse: "Beer Tap" by Maciej Korsan (CC0, <a href="https://stocksnap.io/photo/beer-tap-CS5KND10L2" target="_blank" rel="noopener">source</a>); "Breakfast Food" by Ali Inay (CC0, <a href="https://stocksnap.io/photo/breakfast-food-OC8WX0E0X3" target="_blank" rel="noopener">source</a>); "Caesar salad (3010150846)" by Geoff Peters from Vancouver, BC, Canada (CC BY 2.0, <a href="https://commons.wikimedia.org/w/index.php?curid=80211858" target="_blank" rel="noopener">source</a>); "Fried calamari" by en:User:Chensiyuan (CC BY-SA 3.0, <a href="https://commons.wikimedia.org/w/index.php?curid=1699881" target="_blank" rel="noopener">source</a>); "Nagoya chicken wings" by Geographer (CC BY-SA 3.0, <a href="https://commons.wikimedia.org/w/index.php?curid=52200069" target="_blank" rel="noopener">source</a>); "Club sandwich" by Jessica from Hove, United Kingdom (CC BY 2.0, <a href="https://commons.wikimedia.org/w/index.php?curid=2243828" target="_blank" rel="noopener">source</a>); "Fish and chips blackpool" by Matthias Meckel (CC BY-SA 4.0, <a href="https://commons.wikimedia.org/w/index.php?curid=74468548" target="_blank" rel="noopener">source</a>); "Hamburger & fries, food image" by unknown (CC0, <a href="https://www.rawpixel.com/image/6023344/photo-image-public-domain-food-hamburger" target="_blank" rel="noopener">source</a>); "Lasagna bolognese" by Sambawamba (CC BY-SA 4.0, <a href="https://commons.wikimedia.org/w/index.php?curid=46684676" target="_blank" rel="noopener">source</a>); "Guacamole amb 'nachos'" by Sarah Stierch from Sonoma, CA, USA (CC BY 2.0, <a href="https://commons.wikimedia.org/w/index.php?curid=178272762" target="_blank" rel="noopener">source</a>); "Hamburger and onion rings" by jeffreyw (CC BY 2.0, <a href="https://commons.wikimedia.org/w/index.php?curid=23105199" target="_blank" rel="noopener">source</a>); "Pepperoni Pizza from Fellini’s Pizza" by BullDawg2021 (CC BY 4.0, <a href="https://commons.wikimedia.org/w/index.php?curid=157021311" target="_blank" rel="noopener">source</a>); "Food Poutine Closeup" by User: (WT-shared) Jpatokal at wts wikivoyage (CC BY-SA 4.0, <a href="https://commons.wikimedia.org/w/index.php?curid=22922605" target="_blank" rel="noopener">source</a>); "Spaghetti Bolognese mit Parmesan oder Grana Padano" by Manfred&Barbara Aulbach (CC BY-SA 3.0, <a href="https://commons.wikimedia.org/w/index.php?curid=35178786" target="_blank" rel="noopener">source</a>); "Steak dinner two roasted carrots" by unknown (CC0, <a href="https://www.rawpixel.com/image/3283009/free-photo-image-steak-food-photography" target="_blank" rel="noopener">source</a>); "001 Tacos de carnitas, carne asada y al pastor" by Larry Miller (CC BY-SA 2.0, <a href="https://commons.wikimedia.org/w/index.php?curid=32052457" target="_blank" rel="noopener">source</a>).<!--/CREDITS--></div></div></footer>
+<div class="mcart"><a class="btn amber" href="#/checkout" id="mcartbtn">View order · <span id="mcartTot">$0.00</span></a></div>
+<div class="scrim" id="scrim"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mname"><button class="x" id="mx" aria-label="Close">×</button>
+ <div class="hd"><img id="mimg" alt=""></div>
+ <form id="mform" novalidate><div class="bd"><h2 id="mname" style="font-size:42px"></h2><p id="mdesc" class="hint" style="margin-top:-6px"></p><div id="mgroups"></div>
+  <div class="grp"><h4>Special instructions <small>(optional)</small></h4><input id="mnote" maxlength="80" placeholder="e.g. no onions"></div><div class="err" id="merr"></div></div>
+  <div class="mfoot"><div class="qty"><button type="button" id="qm" aria-label="Less">−</button><span id="qv">1</span><button type="button" id="qp" aria-label="More">+</button></div><button class="btn amber" type="submit" id="madd">Add</button></div>
+ </form></div>
+<script>
+(function(){
+
+var W11=["Hot","Honey Hot","Honey Garlic","BBQ","Teriyaki","Salt & Pepper","Tandoori","Lemon Pepper","Greek","Teri Hot","Jamaican Jerk"];
+var W10=["Hot","Honey Hot","Honey Garlic","BBQ","Teriyaki","Salt & Pepper","Lemon Pepper","Greek","Teri Hot","Jamaican Jerk"];
+var TOP=["Pepperoni","Mushrooms","Ham","Salami","Lean Ground Beef","Shrimp","Tomato","Onion","Jalapeno","Green Peppers","Black Olive","Pineapple"];
+function one(name,opts,req){return{t:"one",name:name,req:req!==false,opts:opts.map(function(o){return typeof o==="string"?[o,0]:o})}}
+function many(name,opts,max,min){return{t:"many",name:name,max:max||99,min:min||0,opts:opts.map(function(o){return typeof o==="string"?[o,0]:o})}}
+var SIDE_BROIL=one("Side",["French Fries","Mashed Potato",["Onion Rings",3],["Sweet Potato Fries",3],["Stuffed Potato",3],["Spaghetti & Meat Sauce",5]]);
+var SIDE_MAIN=one("Side",["Mashed Potatoes","French Fries",["Onion Rings",3],["Sweet Potato Fries",3],["Stuffed Potato",3]]);
+var SIDE_HAND=one("Side",["French Fries","Caesar Salad","Garden Salad","Soup",["Onion Rings",3],["Sweet Potato Fries",3]]);
+var DONE=one("How would you like it?",["Rare","Medium rare","Medium","Medium well","Well done"]);
+var PASTA_ADD=many("Add-ons",[["Meatballs (2)",5],["Extra cheese",5],["Prawns",6]]);
+function pz(n){var g=[];if(n==="cyo")g.push(many("Toppings (up to 6)",TOP,6,1));else if(n)g.push(many("Toppings (choose "+n+")",TOP,n,n));g.push(many("Extra toppings",TOP.map(function(t){return[t,[3,5]]})));g.push(many("Extra cheese",[["Extra cheese",[3,6]]],1));return g}
+var MENU=[
+{id:"apps",name:"To Whet Your Appetite",img:"img/stock/nachos-2.jpg",items:[
+["Nachos",[["Single",17],["Sharing",25]],"Tortilla chips topped with cheese, chopped green onions, olives and tomatoes, served with sour cream, jalapeño & salsa.",[many("Add-ons",[["Ground beef",3],["Cajun chicken",5]])],"img/stock/nachos-2.jpg"],
+["Calamari",16,"House made, lightly coated and fried golden, served with tzatziki sauce.",[],"img/stock/calamari-0.jpg"],
+["Prawns Arrabbiata",16,"Large prawns (8) baked in our Italian house-made arrabbiata sauce with a hint of spice. Served with garlic toast.",[]],
+["Breaded Mushrooms",[["Single",9],["Sharing",15]],"Served with ranch sauce.",[]],
+["Chicken Wings (1 lb)",15,"Served with veggies and ranch dip.",[one("Flavour",W11),many("Extra sauce",[["Extra sauce",2]],1)],"img/stock/chicken-wings-2.jpg"],
+["Crispy Fried Dill Pickles",[["Single",10],["Sharing",15]],"Served with dip.",[]],
+["Garlic Pork Bites",[["Single",9],["Sharing",15]],"Tossed in your choice of flavour.",[one("Flavour",["Hot","Honey Hot","Honey Garlic","BBQ","Teriyaki","Salt & Pepper"])]],
+["Meatballs in Arrabbiata Sauce",15,"House-made meatballs (4) in our Italian tomato sauce with a hint of spice.",[]],
+["Meatballs",11,"Tossed in your choice of flavour.",[one("Flavour",["Hot","Honey Garlic","BBQ","Teriyaki"])]],
+["Fan Tailed Shrimp",13,"Deep fried to perfection, served with cocktail sauce.",[]],
+["Mozza Sticks",[["Single",8],["Sharing",13]],"Golden fried, served with salsa.",[]],
+["Potato Skins",13,"Served with sour cream and salsa.",[]],
+["Zucchini Sticks",[["Single",8],["Sharing",13]],"Served with ranch sauce for dipping.",[]],
+["Poutine",11,"French fries with cheese topped with brown gravy.",[many("Add-ons",[["Add steak (3 oz)",6]],1)],"img/stock/poutine-0.jpg"],
+["Veggie Plate",11,"Assorted fresh veggies served with ranch dressing for dipping.",[]],
+["Asian Dumplings",10,"Served with sweet chili sauce.",[]],
+["Bruschetta",12,"Chopped fresh tomatoes with garlic, basil, olive oil and vinegar, served with toasted French bread.",[]],
+["Deep Fried Wontons",[["Single",7],["Sharing",10]],"Served with sweet chili sauce.",[]],
+["Spring Rolls (4)",10,"Served with plum sauce.",[]],
+["Onion Rings",9,"",[],"img/stock/onion-rings-2.jpg"],
+["Sweet Potato Fries",9,"",[]]]},
+{id:"breakfast",name:"All Day Breakfast",img:"img/stock/breakfast-eggs-bacon-0.jpg",items:[
+["All Day Breakfast",12,"Two eggs, served with pan-fried potatoes and toast, with your choice of bacon, ham or sausage.",[one("Choice of meat",["Bacon","Ham","Sausage"])],"img/stock/breakfast-eggs-bacon-0.jpg"]]},
+{id:"broiler",name:"From Our Broiler",note:"Served with garlic toast and your choice of French fries or mashed potato. Substitute onion rings, sweet potato fries or stuffed potato for $3, or spaghetti & meat sauce for $5.",img:"img/stock/steak-dinner-1.jpg",items:[
+["Steak Sandwich",[["7 oz",19],["Big Al's Size 11 oz",27]],"Alberta top sirloin broiled to your liking.",[DONE,SIDE_BROIL,many("Add-ons",[["Sautéed mushrooms",3],["Sautéed onions",2]])],"img/stock/steak-dinner-1.jpg"],
+["Big Al's New York Strip (14 oz)",33,"Alberta beef broiled to perfection, served with the choices above as well as veggie of the day.",[DONE,SIDE_BROIL,many("Add-ons",[["Sautéed mushrooms",3],["Sautéed onions",2]])]]]},
+{id:"mains",name:"Mains",note:"Salisbury steak, veal cutlets, liver & onions, pork loin and chicken schnitzel are served with vegetables and your choice of mashed potatoes or French fries (substitute onion rings, sweet potato fries or stuffed potato for $3).",img:"img/stock/fish-and-chips-0.jpg",items:[
+["Chicken Fingers",15,"Breaded all-white chicken strips on a bed of French fries with plum sauce for dipping.",[]],
+["Fish & Chips",[["2 pc",16],["3 pc",20]],"Authentic East Coast fish and chips with Jake's homemade batter, fried golden and served with French fries, tartar sauce and malt vinegar.",[],"img/stock/fish-and-chips-0.jpg"],
+["Salisbury Steak",20,"Served with bacon and onion with gravy.",[SIDE_MAIN]],
+["Veal Cutlets",20,"Veal lightly breaded, pan fried and topped with gravy.",[SIDE_MAIN]],
+["Liver & Onions",20,"Liver lightly breaded, seared and served with gravy, sautéed onions and bacon.",[SIDE_MAIN]],
+["Pork Loin",16,"Juicy and tender — grilled and topped with gravy, with a side of applesauce. Don't tell Mom ours is better!",[SIDE_MAIN]],
+["Chicken Schnitzel",20,"Chicken hand coated with bread crumbs, pan fried to golden perfection. Served with fresh lemon.",[SIDE_MAIN]],
+["Quesadilla",17,"Chicken with green onion, tomato, cheddar, mozza and jalapeños, served with salsa and sour cream.",[]]]},
+{id:"platters",name:"Platters",note:"No substitutions.",img:"img/stock/chicken-wings-2.jpg",items:[
+["Wing Platter (3 lbs)",37,"Choose up to 3 flavours. Served with veggies and ranch dip.",[many("Flavours (up to 3)",W10,3,1)],"img/stock/chicken-wings-2.jpg"],
+["Wings and Things",[["Regular — for 2–3",35],["Party size — for 4–6",60]],"Wings, garlic ribs, mushrooms, zucchini sticks & meatballs. Served with dipping sauces and veggies.",[]],
+["Big Al's Sampler Platter",[["Regular",40],["Party size — for 4–6",70]],"Calamari, fan tailed shrimp, zucchini sticks, sweet potato fries and spring rolls. Served with dipping sauces and veggies.",[],"img/stock/calamari-0.jpg"]]},
+{id:"pasta",name:"Pasta",note:"All pasta dishes served with garlic toast.",img:"img/stock/lasagna-0.jpg",items:[
+["Spaghetti & Meat Sauce",17,"Big Al's special recipe served Big Al's style — BIG! A hearty serving of spaghetti with a heaping amount of rich tomato meat sauce.",[PASTA_ADD],"img/stock/spaghetti-meat-sauce-2.jpg"],
+["Pasta Bake",19,"Spaghetti covered with homemade meat sauce and cheese, then oven baked.",[PASTA_ADD]],
+["Lasagna",19,"Lasagna covered with homemade meat sauce and cheese, then oven baked.",[PASTA_ADD],"img/stock/lasagna-0.jpg"],
+["Penne in Arrabbiata Sauce",19,"Penne topped with our house-made tomato sauce with just a hint of spice.",[PASTA_ADD]]]},
+{id:"pizza",name:"Homemade Pizza",note:"Big Al's dough is made fresh in our kitchen, and the tomato sauce is homemade too. Extra toppings 8\" $3 / 12\" $5 · extra cheese 8\" $3 / 12\" $6.",img:"img/stock/pepperoni-pizza-2.jpg",items:[
+["Cheese",[["8\"",13],["12\"",27]],"",pz(0),"img/stock/pepperoni-pizza-2.jpg"],
+["1 Topping",[["8\"",14],["12\"",29]],"Your choice of one topping.",pz(1)],
+["2 Topping",[["8\"",15],["12\"",31]],"Your choice of two toppings.",pz(2)],
+["3 Topping",[["8\"",16],["12\"",33]],"Your choice of three toppings.",pz(3)],
+["Pepperoni & Mushroom",[["8\"",15],["12\"",30]],"",pz(0),"img/stock/pepperoni-pizza-2.jpg"],
+["Ham & Tomato",[["8\"",15],["12\"",30]],"",pz(0)],
+["Hawaiian",[["8\"",15],["12\"",30]],"",pz(0)],
+["Beef & Mushroom",[["8\"",15],["12\"",30]],"",pz(0)],
+["Mushroom, Ham, Shrimp",[["8\"",16],["12\"",32]],"",pz(0)],
+["Pepperoni, Mushroom, Green Pepper",[["8\"",16],["12\"",32]],"",pz(0)],
+["Big Al's Special",[["8\"",16],["12\"",31]],"Pepperoni, mushroom, ham, shrimp, green pepper.",pz(0)],
+["Al's Vegetarian Special",[["8\"",16],["12\"",31]],"Mushroom, onion, pineapple, green pepper & tomatoes.",pz(0)],
+["Meat Lover's Special",[["8\"",17],["12\"",33]],"Generous portions of pepperoni, ham, salami & beef.",pz(0)],
+["Create Your Own",[["8\"",17],["12\"",33]],"Choose up to 6 of your favourite toppings.",pz("cyo")]]},
+{id:"garden",name:"From the Garden",img:"img/stock/caesar-salad-1.jpg",items:[
+["Garden Salad",7,"Seasonal greens, tomatoes, cucumber and shredded carrot, with your choice of dressing.",[many("Add-ons",[["Add chicken",5]],1)]],
+["Caesar Salad (Large)",14,"Romaine and croutons tossed in a rich Caesar dressing, topped with grated parmesan and bacon bits.",[many("Add-ons",[["Add chicken",5]],1)],"img/stock/caesar-salad-1.jpg"],
+["Greek Salad",16,"Tomatoes, cucumber, red onion, green pepper, feta, romaine and kalamata olives, served with garlic toast.",[many("Add-ons",[["Add chicken",5]],1)]],
+["Tex Mex Salad",17,"Ground beef, garden greens, tomatoes, onions, olives & cheese in our house-made taco shell.",[one("Dressing",["Cilantro Lime","Thousand Island","Ranch"]),many("Add-ons",[["Add chicken",5]],1)]]]},
+{id:"soup",name:"Soup of the Day",img:"img/stock/club-sandwich-0.jpg",items:[
+["Soup of the Day — Starter",7,"Made fresh daily with select ingredients.",[]],
+["Soup of the Day — Bowl",12,"Made fresh daily, with toast.",[]],
+["French Onion Soup",10,"Onions and beef stock with toasted bread, topped with grated cheeses.",[]]]},
+{id:"handhelds",name:"Handhelds & Burgers",note:"All served with French fries, or your choice of Caesar salad, garden salad or soup. Substitute onion rings or sweet potato fries for $3. Burgers are 100% Alberta beef.",img:"img/stock/hamburger-fries-1.jpg",items:[
+["Grilled Cheese",12,"Just like mom used to make. Made with real cheddar.",[SIDE_HAND]],
+["BLT",15,"Bacon, lettuce, tomato with mayo.",[SIDE_HAND]],
+["Clubhouse",18,"Turkey, bacon, lettuce, cheese and tomato with mayonnaise on toasted bread.",[one("Bread",["White","Brown"]),SIDE_HAND],"img/stock/club-sandwich-0.jpg"],
+["Beef Dip",18,"Thinly sliced slow-roasted beef on a bun with au jus.",[SIDE_HAND]],
+["Wraps",16,"Pick your wrap.",[one("Wrap",["BLT — bacon, lettuce, tomato, mayo","Chicken Caesar — chicken, lettuce, Caesar dressing","Clubhouse — chicken, bacon, cheddar, tomato"]),SIDE_HAND]],
+["Tacos (3)",14,"Pick your filling.",[one("Filling",["Chicken — pico de gallo, cilantro sauce","Pulled Pork — BBQ sauce","Battered Fish — tartar sauce","Shrimp — spicy sauce"]),SIDE_HAND],"img/stock/tacos-0.jpg"],
+["The Classic Burger",14,"6 oz burger with tomato, lettuce, mustard, onion and relish.",[SIDE_HAND],"img/stock/hamburger-fries-1.jpg"],
+["Cheese Burger",16,"6 oz burger with cheddar, tomato, lettuce, mustard, onion and relish.",[SIDE_HAND]],
+["Big Al's Burger",18,"For the bigger appetite: bacon, mushrooms and cheese added.",[SIDE_HAND],"img/stock/hamburger-fries-1.jpg"],
+["Chicken Burger",16,"With lettuce, tomato and mayo.",[SIDE_HAND]],
+["Big Al's Chicken Burger",19,"With bacon, cheddar, lettuce, tomato and mayo.",[SIDE_HAND]]]},
+{id:"sides",name:"Sides",img:"img/stock/onion-rings-2.jpg",items:[["Cheese",5,"",[]],["French Fries",6,"",[]],["Garlic Toast (1)",1.5,"",[]],["Gravy",2,"",[]],["Guacamole",3,"",[]],["Stuffed Potato",5,"",[]],["Extra Sauce",2,"",[]],["Prawns (6)",8,"",[]]]}
+];
+var SPEC=[["Sunday","Burgers $3 off — 100% Alberta beef."],["Monday","Pork loin, liver & onions, veal cutlets or Salisbury steak — $16."],["Tuesday","Pasta night: spaghetti & meat sauce $14, pasta bake $16, lasagna $16."],["Wednesday","Steak night: 7 oz steak sandwich $15, 12 oz $22."],["Thursday","Taco night: $4 tacos (min 2) — chicken, pulled pork, battered fish or shrimp."],["Friday","Fish & chips — East Coast style with Jake's homemade batter. 2 pc $14 / 3 pc $17."],["Saturday","Pizzas $4 off large / $2 off small. Wing night $10/order, 2 PM–1 AM."]];
+var dow=new Date().getDay();
+document.getElementById('tday').textContent='Today: '+SPEC[dow][0];document.getElementById('tspec').textContent=SPEC[dow][1];
+var order=[1,2,3,4,5,6,0];
+document.getElementById('week').innerHTML=order.map(function(i){return '<div class="dcard'+(i===dow?' now':'')+'">'+(i===dow?'<span class="tg">Today</span>':'')+'<h3>'+SPEC[i][0]+'</h3><p>'+SPEC[i][1]+'</p>'+(i===6?'<p class="hint">Wing flavours: Hot, Honey Garlic, Hot Honey, BBQ, Teriyaki, Salt &amp; Pepper, Mild Curry, Ginger.</p>':'')+'</div>'}).join('');
+var ITEMS={};MENU.forEach(function(c){c.items.forEach(function(it,i){var id=c.id+'-'+i;ITEMS[id]={id:id,cat:c,name:it[0],price:it[1],desc:it[2],groups:it[3]||[],img:it[4]||c.img}})});
+function money(n){return '$'+n.toFixed(2)}
+function fromPrice(p){return typeof p==='number'?money(p).replace('.00',''):p.map(function(s){return '$'+s[1]}).join(' / ')}
+document.getElementById('cats').innerHTML=MENU.filter(function(c){return c.id!=='sides'&&c.id!=='soup'}).map(function(c){return '<a class="cat" href="#/menu?c='+c.id+'"><img src="'+c.img+'" alt="" loading="lazy"><span>'+c.name+'</span></a>'}).join('');
+document.getElementById('mtabs').innerHTML='<div class="wrap">'+MENU.map(function(c){return '<a href="#m-'+c.id+'" data-c="'+c.id+'">'+c.name+'</a>'}).join('')+'<a href="#m-drinks" data-c="drinks">Drinks</a></div>';
+document.getElementById('menuList').innerHTML=MENU.map(function(c){return '<section class="msec" id="m-'+c.id+'"><h2>'+c.name+'</h2>'+(c.note?'<p class="note">'+c.note+'</p>':'')+'<div class="items">'+c.items.map(function(it,i){var id=c.id+'-'+i;return '<button type="button" class="item" data-item="'+id+'">'+(it[4]?'<img src="'+it[4]+'" alt="" loading="lazy">':'')+'<span class="t"><b>'+it[0]+'</b>'+(it[2]?'<small>'+it[2]+'</small>':'')+'<span class="p">'+fromPrice(it[1])+'</span></span><span class="add" aria-hidden="true">+</span></button>'}).join('')+'</div></section>'}).join('');
+document.getElementById('mtabs').addEventListener('click',function(e){var a=e.target.closest('a');if(!a)return;e.preventDefault();var el=document.getElementById('m-'+a.dataset.c);if(el)window.scrollTo({top:el.getBoundingClientRect().top+scrollY-140,behavior:'smooth'})});
+var secs=[].slice.call(document.querySelectorAll('.msec'));
+window.addEventListener('scroll',function(){if(!document.querySelector('[data-page=menu].on'))return;var cur=secs[0].id;secs.forEach(function(s){if(s.getBoundingClientRect().top<180)cur=s.id});document.querySelectorAll('#mtabs a').forEach(function(a){a.classList.toggle('on','m-'+a.dataset.c===cur)})},{passive:true});
+// modal
+var cart=[],cur=null,qty=1,sz=0,scrim=document.getElementById('scrim'),modal=document.getElementById('modal');
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function optPrice(p){return Array.isArray(p)?p[sz]:p}
+function openItem(id){cur=ITEMS[id];qty=1;sz=0;document.getElementById('mform').reset();document.getElementById('merr').textContent='';
+ document.getElementById('mimg').src=cur.img;document.getElementById('mname').textContent=cur.name;document.getElementById('mdesc').textContent=cur.desc||cur.cat.note||'';
+ var h='';if(typeof cur.price!=='number'){h+='<div class="grp"><h4>Size</h4><div class="opts" data-g="size">'+cur.price.map(function(s,i){return '<label class="'+(i?'':'sel')+'"><input type="radio" name="size" value="'+i+'"'+(i?'':' checked')+'>'+s[0]+' · $'+s[1]+'</label>'}).join('')+'</div></div>'}
+ cur.groups.forEach(function(g,gi){h+='<div class="grp"><h4>'+g.name+' <small>'+(g.t==='one'?'required':(g.min?'choose '+(g.min===g.max?g.min:g.min+'–'+g.max):'optional'+(g.max<99&&g.opts.length>1?', up to '+g.max:'')))+'</small></h4><div class="opts" data-g="'+gi+'">'+g.opts.map(function(o,oi){return '<label data-p="'+(Array.isArray(o[1])?o[1].join(','):o[1])+'"><input type="'+(g.t==='one'?'radio':'checkbox')+'" name="g'+gi+'" value="'+oi+'">'+o[0]+'<span class="op"></span></label>'}).join('')+'</div></div>'});
+ document.getElementById('mgroups').innerHTML=h;refresh();modal.classList.add('on');scrim.classList.add('on');modal.scrollTop=0}
+function linePrice(){var base=typeof cur.price==='number'?cur.price:cur.price[sz][1];var add=0;cur.groups.forEach(function(g,gi){[].forEach.call(document.querySelectorAll('[name=g'+gi+']:checked'),function(inp){add+=optPrice(g.opts[+inp.value][1])})});return base+add}
+function refresh(){document.querySelectorAll('#mgroups .opts').forEach(function(box){var gi=box.dataset.g;var g=gi==='size'?null:cur.groups[+gi];var n=box.querySelectorAll('input:checked').length;
+  box.querySelectorAll('label').forEach(function(l){var inp=l.querySelector('input');l.classList.toggle('sel',inp.checked);if(g&&g.t==='many')l.classList.toggle('dis',!inp.checked&&n>=g.max);
+   var op=l.querySelector('.op');if(op&&g){var p=optPrice(g.opts[+inp.value][1]);op.textContent=p?' +$'+p:''}})});
+ document.getElementById('qv').textContent=qty;document.getElementById('madd').textContent='Add '+qty+' · '+money(linePrice()*qty)}
+document.getElementById('mgroups').addEventListener('change',function(e){if(e.target.name==='size')sz=+e.target.value;refresh()});
+document.getElementById('qm').onclick=function(){if(qty>1)qty--;refresh()};document.getElementById('qp').onclick=function(){if(qty<20)qty++;refresh()};
+document.getElementById('menuList').addEventListener('click',function(e){var b=e.target.closest('[data-item]');if(b)openItem(b.dataset.item)});
+function close(){modal.classList.remove('on');scrim.classList.remove('on')}
+scrim.onclick=close;document.getElementById('mx').onclick=close;document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
+document.getElementById('mform').onsubmit=function(e){e.preventDefault();var err=document.getElementById('merr'),opts=[];
+ if(typeof cur.price!=='number')opts.push(cur.price[sz][0]);
+ for(var gi=0;gi<cur.groups.length;gi++){var g=cur.groups[gi];var ch=[].map.call(document.querySelectorAll('[name=g'+gi+']:checked'),function(i){return g.opts[+i.value][0]});
+  if(g.t==='one'&&g.req&&!ch.length){err.textContent='Please choose: '+g.name;return}if(g.t==='many'&&ch.length<g.min){err.textContent='Please choose '+g.min+(g.min===g.max?'':' or more')+' for '+g.name.replace(/ \(.*\)/,'');return}
+  if(ch.length)opts.push((g.t==='many'&&/Extra|Add/.test(g.name)?'+ ':'')+ch.join(', '))}
+ var note=document.getElementById('mnote').value.trim();if(note)opts.push('Note: '+note);
+ cart.push({name:cur.name,opts:opts,unit:linePrice(),qty:qty});render();close()};
+function totals(){var s=cart.reduce(function(a,c){return a+c.unit*c.qty},0);return{s:s,g:Math.round(s*5)/100,t:Math.round(s*105)/100}}
+function lines(edit){return cart.map(function(c,i){return '<div class="ci"><div class="d"><b>'+esc(c.name)+'</b>'+(c.opts.length?'<br>'+c.opts.map(esc).join(' · '):'')+'</div><div style="text-align:right"><b>'+money(c.unit*c.qty)+'</b>'+(edit?'<div class="q"><button type="button" data-dec="'+i+'" aria-label="Less">−</button>'+c.qty+'<button type="button" data-inc="'+i+'" aria-label="More">+</button></div>':'<br><span class="hint">×'+c.qty+'</span>')+'</div></div>'}).join('')}
+function totHTML(){var T=totals();return '<div style="margin-top:12px"><div class="tot"><span>Subtotal</span><span>'+money(T.s)+'</span></div><div class="tot"><span>GST (5%)</span><span>'+money(T.g)+'</span></div><div class="tot big"><span>Total</span><span>'+money(T.t)+'</span></div></div>'}
+function render(){var n=cart.reduce(function(a,c){return a+c.qty},0);document.getElementById('ccount').textContent=n;
+ document.getElementById('sideItems').innerHTML=cart.length?lines(true):'<p class="empty">Tap any item to add it. Your order shows up here.</p>';document.getElementById('sideTot').innerHTML=cart.length?totHTML():'';
+ var go=document.getElementById('sideGo');go.style.opacity=cart.length?1:.4;go.style.pointerEvents=cart.length?'':'none';
+ document.getElementById('mcartTot').textContent=money(totals().t)+' ('+n+')';document.querySelector('.mcart').style.visibility=cart.length?'visible':'hidden'}
+document.getElementById('side').addEventListener('click',function(e){var d=e.target.closest('[data-dec]'),u=e.target.closest('[data-inc]');if(d){var i=+d.dataset.dec;cart[i].qty--;if(!cart[i].qty)cart.splice(i,1);render()}if(u){cart[+u.dataset.inc].qty++;render()}});
+document.getElementById('cartbtn').onclick=function(){location.hash=cart.length?'#/checkout':'#/menu'};
+// checkout
+var cs=2,cof=document.getElementById('cof');
+document.getElementById('mode').addEventListener('change',function(e){this.querySelectorAll('label').forEach(function(l){l.classList.toggle('sel',l.firstChild.checked)});document.getElementById('addrwrap').hidden=e.target.value!=='Delivery'});
+document.getElementById('when').onchange=function(){document.getElementById('timewrap').hidden=this.value==='As soon as possible'};
+function showCo(){var done=!document.getElementById('cook').hidden;document.getElementById('coEmpty').hidden=done||cart.length>0;cof.hidden=done||!cart.length;
+ document.querySelectorAll('[data-cs]').forEach(function(x){x.hidden=+x.dataset.cs!==cs});document.querySelectorAll('#steps div').forEach(function(x){var s=+x.dataset.s;x.className=done?'done':s===cs?'on':s<cs?'done':''});
+ document.getElementById('conext').textContent=cs===3?'Place demo order':'Review order →';document.getElementById('coback').textContent=cs===3?'← Edit details':'← Back to menu';document.getElementById('coerr').textContent=''}
+document.getElementById('coback').onclick=function(){if(cs===3){cs=2;showCo()}else location.hash='#/menu'};
+function req(ids,err){for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(!el.value.trim()){err.textContent='Please fill in: '+el.labels[0].textContent;el.focus();return false}if(el.type==='email'&&!/^\S+@\S+\.\S+$/.test(el.value)){err.textContent='Please check the email address.';el.focus();return false}}err.textContent='';return true}
+cof.onsubmit=function(e){e.preventDefault();var err=document.getElementById('coerr');var mode=cof.querySelector('[name=mode]:checked').value;
+ if(cs===2){var need=['oname','ophone'];if(mode==='Delivery')need.unshift('addr');if(document.getElementById('when').value!=='As soon as possible')need.unshift('wtime');if(!req(need,err))return;
+  document.getElementById('rev').innerHTML=lines(false)+totHTML()+'<p style="margin-top:14px"><b>'+mode+'</b> · '+(document.getElementById('when').value==='As soon as possible'?'ASAP':esc(document.getElementById('wtime').value))+(mode==='Delivery'?'<br>'+esc(document.getElementById('addr').value):'<br>1915 31 Street SE')+'<br>'+esc(document.getElementById('oname').value)+' · '+esc(document.getElementById('ophone').value)+'</p>';
+  cs=3;showCo();window.scrollTo(0,0);return}
+ document.getElementById('cooktext').textContent='Thanks, '+document.getElementById('oname').value+'. On the live site the kitchen would get this '+mode.toLowerCase()+' order instantly.';
+ document.getElementById('cook').hidden=false;cart=[];render();showCo();window.scrollTo(0,0)};
+var cf=document.getElementById('cform');cf.onsubmit=function(e){e.preventDefault();if(!req(['cn','cp','ce','cm'],document.getElementById('cerr')))return;cf.hidden=true;document.getElementById('cok').hidden=false;cf.reset()};
+document.getElementById('cagain').onclick=function(){cf.hidden=false;document.getElementById('cok').hidden=true};
+var pages=[].slice.call(document.querySelectorAll('.page'));
+function route(){var h=location.hash;if(/^#m-/.test(h))return;var p=h.replace(/^#\/?/,'').split('?'),n=p[0]||'home',pr=new URLSearchParams(p[1]||'');if(!document.querySelector('[data-page="'+n+'"]'))n='home';
+ pages.forEach(function(x){x.classList.toggle('on',x.dataset.page===n)});document.querySelectorAll('.links a').forEach(function(a){a.classList.toggle('on',(a.getAttribute('href').replace(/^#\/?/,'')||'home')===n)});
+ document.getElementById('links').classList.remove('open');close();window.scrollTo(0,0);
+ document.querySelector('.mcart').style.display=n==='menu'?'':'none';
+ if(n==='menu'&&pr.get('c')){var el=document.getElementById('m-'+pr.get('c'));if(el)setTimeout(function(){window.scrollTo(0,el.getBoundingClientRect().top+scrollY-140)},30)}
+ if(n==='checkout'){if(cart.length)document.getElementById('cook').hidden=true;cs=2;showCo()}}
+window.addEventListener('hashchange',route);document.getElementById('burger').onclick=function(){document.getElementById('links').classList.toggle('open')};
+render();route();
+})();
+</script>
+</body>
+</html>

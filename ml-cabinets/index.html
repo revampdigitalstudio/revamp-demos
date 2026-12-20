@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<meta name="robots" content="noindex, nofollow">
+<title>M &amp; L Custom Cabinet Construction — Calgary (Redesign Concept)</title>
+<meta name="description" content="Independent redesign concept for M & L Custom Cabinet Construction: custom cabinets, countertops, bathrooms and wet bars in Calgary.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f6f1ea;--paper:#fbf8f4;--char:#2b2724;--ink:#3a3430;--mute:#7a6f66;--red:#c33d31;--red2:#a8322a;--olive:#54770f;--line:#e4dbcf}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;color:var(--char);line-height:1.08;margin:0 0 .45em}
+h1{font-size:clamp(40px,6vw,76px)}h2{font-size:clamp(32px,4vw,50px)}h3{font-size:26px}
+img{max-width:100%;display:block}a{color:var(--red)}
+.concept{background:var(--char);color:#e9dfd3;font-size:13px;text-align:center;padding:8px 14px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+header{position:sticky;top:0;z-index:40;background:rgba(251,248,244,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;height:78px;gap:28px}
+.logo img{height:34px;width:auto}
+.links{display:flex;gap:26px;margin-left:auto}
+.links a{color:var(--char);text-decoration:none;font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:6px 0;border-bottom:2px solid transparent;white-space:nowrap}
+.links a.on,.links a:hover{border-color:var(--red)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;font:700 13px Manrope;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer;white-space:nowrap;border-radius:2px;transition:.15s}
+.btn.red{background:var(--red);color:#fff}.btn.red:hover{background:var(--red2)}
+.btn.line{background:transparent;color:var(--char);border:1.5px solid var(--char)}
+.btn.white{background:#fff;color:var(--char)}
+.burger{display:none;margin-left:auto;background:none;border:0;font-size:28px;color:var(--char);cursor:pointer}
+.page{display:none}.page.on{display:block;animation:in .35s ease}
+@keyframes in{from{opacity:0}to{opacity:1}}
+.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;color:#fff;background:#222}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,16,14,.05) 20%,rgba(20,16,14,.78))}
+.hero .wrap{position:relative;z-index:2;padding-bottom:64px;padding-top:120px}
+.hero h1{color:#fff;max-width:820px}
+.hero p{font-size:19px;max-width:560px;color:#efe6dc}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}
+.hero .btn.line{color:#fff;border-color:#fff}
+.over{font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--red);font-weight:700;margin-bottom:14px;display:block}
+.hero .over{color:#f0c9c4}
+section.pad{padding:96px 0}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.intro p{font-size:18px;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.chips span{border:1px solid var(--line);padding:7px 14px;border-radius:99px;font-size:14px;background:#fff}
+.services{display:grid;gap:80px}
+.svc{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.svc:nth-child(even) .ph{order:2}
+.svc .ph{aspect-ratio:4/3;overflow:hidden;background:#ddd}
+.svc .ph img{width:100%;height:100%;object-fit:cover}
+.svc p{color:var(--mute);font-size:17px}
+.svc .num{font:italic 500 22px "Cormorant Garamond";color:var(--red)}
+.dark{background:var(--char);color:#e9dfd3}
+.dark h2,.dark h3{color:#fff}
+.process{display:grid;grid-template-columns:repeat(5,1fr);gap:0;border-top:1px solid rgba(255,255,255,.18);margin-top:40px}
+.process div{padding:26px 22px 10px 0;border-right:1px solid rgba(255,255,255,.1)}
+.process div:last-child{border-right:0}
+.process b{font:italic 500 44px "Cormorant Garamond";color:#e7867c;display:block}
+.process h3{font-size:24px;margin-bottom:8px}
+.process p{font-size:14.5px;color:#cbbfb2;margin:0}
+.gallery{columns:3;column-gap:16px}
+.gallery figure{margin:0 0 16px;break-inside:avoid;cursor:zoom-in;position:relative;overflow:hidden;background:#eee}
+.gallery img{width:100%;transition:transform .4s}
+.gallery figure:hover img{transform:scale(1.03)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:24px 14px 10px;background:linear-gradient(transparent,rgba(0,0,0,.65));color:#fff;font-size:13px}
+.lb{position:fixed;inset:0;background:rgba(15,12,10,.92);z-index:90;display:none;align-items:center;justify-content:center;padding:30px}
+.lb.on{display:flex}.lb img{max-height:86vh;width:auto}
+.lb button{position:absolute;top:18px;right:22px;background:none;border:0;color:#fff;font-size:34px;cursor:pointer}
+.band{background:var(--cream)}
+.cta{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+footer{background:#1f1c1a;color:#b9ada0;padding:60px 0 40px;font-size:14.5px}
+footer .cols{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:30px}
+footer a{color:#fff}footer h4{color:#fff;font:700 13px Manrope;letter-spacing:.14em;text-transform:uppercase}
+.credits{font-size:12px;color:#8d8276;border-top:1px solid #38322e;margin-top:30px;padding-top:18px}
+.credits a{color:#b9ada0}
+/* forms */
+.panel{background:#fff;border:1px solid var(--line);padding:40px}
+label{display:block;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--char);margin-bottom:7px}
+input,select,textarea{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:1px solid #d6cabb;background:var(--paper);border-radius:2px;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--red);outline-offset:-1px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}.row.one{grid-template-columns:1fr}
+.steps-ind{display:flex;gap:0;margin-bottom:30px;border-bottom:1px solid var(--line)}
+.steps-ind div{flex:1;padding:12px 0;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#b3a798;border-bottom:3px solid transparent;margin-bottom:-1px}
+.steps-ind div.on{color:var(--char);border-color:var(--red)}.steps-ind div.done{color:var(--olive)}
+.types{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.type{border:1px solid var(--line);cursor:pointer;background:var(--paper);display:block;text-transform:none;letter-spacing:0;font-weight:500;padding:0;overflow:hidden}
+.type input{position:absolute;opacity:0;width:1px;height:1px}
+.type .im{aspect-ratio:16/10;overflow:hidden;background:#ddd}.type .im img{width:100%;height:100%;object-fit:cover}
+.type span{display:block;padding:12px 14px;font:600 20px "Cormorant Garamond";color:var(--char)}
+.type.sel{outline:3px solid var(--red);outline-offset:-3px}
+.thumbs{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.thumbs img{width:72px;height:72px;object-fit:cover}
+.err{color:#b00020;font-size:14px;min-height:20px;margin:6px 0}
+.wnav{flex-wrap:wrap;display:flex;justify-content:space-between;gap:12px;margin-top:20px}
+.review{display:grid;grid-template-columns:170px 1fr;gap:10px 18px;background:var(--paper);padding:22px;border:1px solid var(--line)}
+.review dt{color:var(--mute);font-size:14px}.review dd{margin:0;font-weight:600}
+.ok{text-align:center;padding:50px 20px}
+.ok .mk{font:italic 600 70px "Cormorant Garamond";color:var(--olive);line-height:1}
+.demo{display:inline-block;background:#fdf1d8;color:#6a4b00;padding:8px 14px;font-size:14px;font-weight:600;margin:10px 0 16px}
+.contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px}
+.contact dl dt{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin-top:18px}
+.contact dl dd{margin:4px 0 0;font:600 22px "Cormorant Garamond";color:var(--char)}
+.note{font-size:13px;color:var(--mute)}
+@media (max-width:1000px){
+ .links{display:none;position:absolute;top:78px;left:0;right:0;background:var(--paper);flex-direction:column;gap:0;padding:10px 28px 20px;border-bottom:1px solid var(--line)}
+ .links.open{display:flex}.links a{padding:14px 0;border-bottom:1px solid var(--line)}
+ .burger{display:block}.nav>.btn{display:none}
+ .intro,.svc,.contact{grid-template-columns:1fr;gap:30px}.svc:nth-child(even) .ph{order:0}
+ .process{grid-template-columns:1fr 1fr}.process div{border-right:0;border-bottom:1px solid rgba(255,255,255,.1)}
+ .gallery{columns:2}
+}
+@media (max-width:600px){
+ .wrap{padding:0 20px}section.pad{padding:64px 0}
+ .hero{min-height:84vh}.hero p{font-size:17px}
+ .process{grid-template-columns:1fr}.gallery{columns:1}
+ .types,.row{grid-template-columns:1fr 1fr}.row{grid-template-columns:1fr}
+ .panel{padding:22px}
+ .steps-ind div{font-size:11px}
+ .review{grid-template-columns:1fr}.review dt{margin-top:6px}
+ footer .cols{grid-template-columns:1fr}
+ .mobilebar{display:flex}
+}
+.mobilebar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--char);padding:10px 12px;gap:10px}
+.mobilebar a{flex:1;justify-content:center}
+@media (max-width:600px){body{padding-bottom:70px}}
+</style>
+</head>
+<body>
+<div class="concept">Independent redesign concept by Revamp Digital Studio — not the official website of M &amp; L Custom Cabinet Construction.</div>
+<header><div class="wrap nav">
+ <a class="logo" href="#/" data-nav><img src="img/own/MLCC_Logo_retna.png" alt="M &amp; L Custom Cabinet Construction"></a>
+ <nav class="links" id="links"><a href="#/">Home</a><a href="#/services">Services</a><a href="#/process">Our Process</a><a href="#/gallery">Gallery</a><a href="#/contact">Contact</a></nav>
+ <a class="btn red" href="#/quote">Get a quote</a>
+ <button class="burger" id="burger" aria-label="Menu">☰</button>
+</div></header>
+<main>
+<section class="page" data-page="home">
+ <div class="hero"><img class="bg" src="img/own/6758393_orig-1.jpg" alt="Custom kitchen with island and dark cabinetry">
+  <div class="wrap"><span class="over">Custom cabinetry · Calgary</span><h1>Cabinets, countertops &amp; bathrooms — built for your home.</h1><p>Not just cabinets: gorgeous countertops, beautiful bathrooms at an affordable price, and wet bars turned into a work of art.</p>
+  <div class="ctas"><a class="btn red" href="#/quote">Start a quote — 3 steps</a><a class="btn line" href="#/gallery">See the work</a></div></div></div>
+ <section class="pad"><div class="wrap intro">
+  <div><span class="over">Welcome</span><h2>We make the experience as easy as possible.</h2></div>
+  <div><p>At M &amp; L Custom Cabinet Construction we are fully committed to making our clients' experience as easy as possible. Our specialties go beyond cabinetry — we also build custom countertops, bathrooms and wet bar / wine rack installations.</p>
+  <div class="chips"><span>Kitchen cabinets</span><span>Kitchen remodelling</span><span>Countertops</span><span>Bathrooms</span><span>Wet bars &amp; wine racks</span><span>Closets &amp; drawers</span></div></div>
+ </div></section>
+ <section class="pad dark"><div class="wrap"><span class="over" style="color:#e7867c">How it works</span><h2>Five steps from idea to install</h2>
+  <div class="process" id="proc-home"></div>
+  <p style="margin-top:30px"><a class="btn white" href="#/process">Read about each step</a></p></div></section>
+ <section class="pad"><div class="wrap"><span class="over">Recent work</span><h2>From M &amp; L's portfolio</h2><div class="gallery" id="gal-home"></div></div></section>
+ <section class="pad band"><div class="wrap cta"><div><h2 style="margin:0">Have a project in mind?</h2><p class="note" style="font-size:16px">Tell us the room, rough size and a few photos — we'll come back with next steps.</p></div><a class="btn red" href="#/quote">Get a quote</a></div></section>
+</section>
+
+<section class="page" data-page="services">
+ <section class="pad"><div class="wrap"><span class="over">Services</span><h1>What we build</h1><p class="note" style="font-size:17px;max-width:640px">Everything is custom and made to fit your space, style and budget.</p>
+  <div class="services" id="svc" style="margin-top:60px"></div></div></section>
+</section>
+
+<section class="page" data-page="process">
+ <section class="pad dark"><div class="wrap"><span class="over" style="color:#e7867c">Our custom design process</span><h1>We guide you through every step.</h1><p style="max-width:700px;color:#cbbfb2;font-size:18px">From cabinet and countertop upgrades to entire room renovations, we help you design specific solutions to fit your individual needs.</p>
+  <div class="process" id="proc-full"></div></div></section>
+ <section class="pad"><div class="wrap intro"><div class="ph"><img src="img/own/services-tabs-302512316.jpg" alt="Designer drafting cabinet plans"></div><div><h2>Measured, drafted, then built.</h2><p>Once your design is set, an M &amp; L representative takes every measurement on site and drafts your project in CAD so the finished build matches your vision.</p><a class="btn red" href="#/quote">Book a consultation</a></div></div></section>
+</section>
+
+<section class="page" data-page="gallery">
+ <section class="pad"><div class="wrap"><span class="over">Gallery</span><h1>Project gallery</h1><p class="note">Photos from M &amp; L's current website. Tap a photo to enlarge.</p><div class="gallery" id="gal-full" style="margin-top:30px"></div></div></section>
+</section>
+
+<section class="page" data-page="contact">
+ <section class="pad"><div class="wrap contact">
+  <div><span class="over">Contact</span><h1>Let's talk about your space.</h1>
+   <dl><dt>Email</dt><dd><a href="mailto:mlcabinets@hotmail.com" style="color:inherit">mlcabinets@hotmail.com</a></dd><dt>Area</dt><dd>Calgary, Alberta</dd><dt>Twitter / X</dt><dd>@mlcc_yyc</dd></dl>
+   <p class="note" style="margin-top:24px">Phone: to be added — no phone number is published on M &amp; L's current site. A tap-to-call button goes here once confirmed.</p>
+  </div>
+  <div><form class="panel" id="cform" novalidate><h3>Send a message</h3>
+   <div class="row"><div><label for="cn">Name</label><input id="cn" required></div><div><label for="ce">Email</label><input id="ce" type="email" required></div></div>
+   <div class="row one"><div><label for="cm">Message</label><textarea id="cm" rows="5" required></textarea></div></div>
+   <div class="err" id="cerr"></div><button class="btn red" type="submit">Send</button><p class="note">Demo form — nothing is sent or stored.</p></form>
+   <div class="panel ok" id="cok" hidden><div class="mk">Thank you.</div><span class="demo">Demo only — nothing was sent or stored.</span><p>On the live site this message would go to M &amp; L directly.</p><button class="btn line" id="cagain">Send another</button></div></div>
+ </div></section>
+</section>
+
+<section class="page" data-page="quote">
+ <section class="pad"><div class="wrap" style="max-width:980px"><span class="over">Free quote</span><h1>Get a quote in 3 steps</h1>
+  <form class="panel" id="qform" novalidate>
+   <div class="steps-ind" id="qind"><div data-s="1">1 · Project</div><div data-s="2">2 · Details</div><div data-s="3">3 · Review</div></div>
+   <div data-step="1"><h3>What are we building?</h3><div class="types" id="types"></div></div>
+   <div data-step="2" hidden><h3>A few details</h3>
+    <div class="row"><div><label for="qsize">Rough size</label><select id="qsize" required><option value="">Choose…</option><option>Small (single wall / vanity)</option><option>Medium (L-shape / full bathroom)</option><option>Large (full kitchen / multiple rooms)</option><option>Not sure yet</option></select></div>
+    <div><label for="qwhen">Timeline</label><select id="qwhen"><option>Flexible</option><option>Within 1–3 months</option><option>3–6 months</option><option>Just planning</option></select></div></div>
+    <div class="row one"><div><label for="qphotos">Photos of the space (optional)</label><input id="qphotos" type="file" accept="image/*" multiple><div class="thumbs" id="thumbs"></div><p class="note">Previewed on your device only — not uploaded in this demo.</p></div></div>
+    <div class="row"><div><label for="qname">Name</label><input id="qname" required autocomplete="name"></div><div><label for="qemail">Email</label><input id="qemail" type="email" required autocomplete="email"></div></div>
+    <div class="row"><div><label for="qphone">Phone</label><input id="qphone" type="tel" autocomplete="tel"></div><div><label for="qcontact">Best way to reach you</label><select id="qcontact"><option>Email</option><option>Phone — mornings</option><option>Phone — afternoons</option><option>Phone — evenings</option></select></div></div>
+    <div class="row one"><div><label for="qnotes">Anything else?</label><textarea id="qnotes" rows="3" placeholder="Style, materials, wood or stone you like…"></textarea></div></div>
+   </div>
+   <div data-step="3" hidden><h3>Review &amp; send</h3><dl class="review" id="qrev"></dl></div>
+   <div class="err" id="qerr"></div>
+   <div class="wnav"><button type="button" class="btn line" id="qback" style="visibility:hidden">Back</button><button class="btn red" id="qnext" type="submit">Continue</button></div>
+  </form>
+  <div class="panel ok" id="qok" hidden><div class="mk">Request received.</div><span class="demo">Demo only — no quote request was sent and nothing was stored.</span><p id="qoktext"></p><p class="note">Next on the live site: M &amp; L reviews your details and books an initial consultation.</p><a class="btn red" href="#/">Back to home</a></div>
+ </div></section>
+</section>
+</main>
+<footer><div class="wrap"><div class="cols">
+ <div><img src="img/own/MLCC_Logo-wWhite.png" alt="M &amp; L Custom Cabinet Construction" style="height:30px;margin-bottom:16px"><p>Custom cabinets, countertops, bathrooms and wet bars in Calgary.</p></div>
+ <div><h4>Contact</h4><p><a href="mailto:mlcabinets@hotmail.com">mlcabinets@hotmail.com</a><br>Calgary, AB</p></div>
+ <div><h4>Explore</h4><p><a href="#/services">Services</a><br><a href="#/process">Our process</a><br><a href="#/gallery">Gallery</a><br><a href="#/quote">Get a quote</a></p></div>
+</div><div class="credits">Independent redesign concept by Revamp Digital Studio — not the official website of M &amp; L Custom Cabinet Construction. All forms are demonstrations; nothing is sent or stored. Logo and project photos from M &amp; L's current website. <!--CREDITS-->Stock photos via Openverse: "None" by unknown (CC0, <a href="https://www.rawpixel.com/image/5943570/free-public-domain-cc0-photo" target="_blank" rel="noopener">source</a>); "Granite countertops Winston Salem NC - panoramio" by Emerald Pearl Kitche… (CC BY 3.0, <a href="https://commons.wikimedia.org/w/index.php?curid=56772366" target="_blank" rel="noopener">source</a>); "File:Frankfurt-Kitchen, kitchen cabinet (1).jpg" by Gerbil (CC BY-SA 3.0, <a href="https://commons.wikimedia.org/w/index.php?curid=3494232" target="_blank" rel="noopener">source</a>); "Hampton Bay Kitchen Cabinets 02" by Stilfehler (CC BY-SA 4.0, <a href="https://commons.wikimedia.org/w/index.php?curid=142381222" target="_blank" rel="noopener">source</a>); "Elegant bright walk-in closet" by unknown (CC0, <a href="https://www.rawpixel.com/image/6077471/dsc09463" target="_blank" rel="noopener">source</a>); "20090310 Wine Racks at Sixteen" by Daniel Eidsmoe (flickr user Symbiosis) (CC BY 2.0, <a href="https://commons.wikimedia.org/w/index.php?curid=7521810" target="_blank" rel="noopener">source</a>); "Jarrah wine rack" by Stephan Ridgway (CC BY 2.0, <a href="https://commons.wikimedia.org/w/index.php?curid=33296075" target="_blank" rel="noopener">source</a>).<!--/CREDITS--></div></div></footer>
+<div class="mobilebar"><a class="btn white" href="mailto:mlcabinets@hotmail.com">Email</a><a class="btn red" href="#/quote">Get a quote</a></div>
+<div class="lb" id="lb"><button aria-label="Close" id="lbx">×</button><img id="lbimg" alt=""></div>
+<script>
+(function(){
+var PROC=[["Initial Consultation","We plan your renovation, take initial measurements and walk you through design choices that match your vision."],["Project Design","Our design team works with you on woods, trims, doors, stains, stones and colours."],["Measure & Draft","A representative measures on site and drafts your project in CAD."],["Production & Installation","Your project is built and installed."],["Post Installation Follow-up","We follow up after installation to make sure everything is right."]];
+function proc(full){return PROC.map(function(p,i){return '<div><b>0'+(i+1)+'</b><h3>'+p[0]+'</h3>'+(full?'<p>'+p[1]+'</p>':'')+'</div>'}).join('')}
+document.getElementById('proc-home').innerHTML=proc(false);document.getElementById('proc-full').innerHTML=proc(true);
+var SV=[["kitchen","Kitchen cabinets & remodelling","img/stock/kitchen-cabinets-0.jpg","Custom kitchen cabinetry, drawers and full kitchen remodels — designed around how you cook and live."],["counter","Countertops","img/stock/granite-countertop-1.jpg","Not just cabinets — gorgeous countertops too, in a range of stones and finishes."],["bath","Bathrooms","img/own/7252782_orig.jpg","Beautiful bathrooms at an affordable price: vanities, faucets, bathtubs and shower units."],["bar","Wet bars & wine racks","img/stock/wine-rack-0.jpg","Turn your wet bar into a work of art with custom bar cabinetry and wine racking."],["closet","Closets & storage","img/stock/walk-in-closet-0.jpg","Custom closets and storage built to fit the space you have."]];
+document.getElementById('svc').innerHTML=SV.map(function(s,i){return '<div class="svc"><div class="ph"><img src="'+s[2]+'" alt="'+s[1]+'" loading="lazy"></div><div><span class="num">0'+(i+1)+'</span><h2>'+s[1]+'</h2><p>'+s[3]+'</p><a class="btn line" href="#/quote?type='+s[0]+'">Quote this</a></div></div>'}).join('');
+var GAL=[["img/own/6758393_orig-1.jpg","Kitchen with island"],["img/own/9441209_orig.jpg","White kitchen"],["img/own/7252782_orig.jpg","Bathroom with glass shower"]];
+function gal(){return GAL.map(function(g){return '<figure data-src="'+g[0]+'"><img src="'+g[0]+'" alt="'+g[1]+'" loading="lazy"><figcaption>'+g[1]+'</figcaption></figure>'}).join('')}
+document.getElementById('gal-home').innerHTML=gal();document.getElementById('gal-full').innerHTML=gal();
+var lb=document.getElementById('lb');
+document.addEventListener('click',function(e){var f=e.target.closest('.gallery figure');if(f){document.getElementById('lbimg').src=f.dataset.src;lb.classList.add('on')}});
+document.getElementById('lbx').onclick=function(){lb.classList.remove('on')};lb.onclick=function(e){if(e.target===lb)lb.classList.remove('on')};
+var TYPES=[["kitchen","Kitchen cabinets","img/own/9441209_orig.jpg"],["bath","Bathroom","img/stock/bathroom-vanity-0.jpg"],["counter","Countertops","img/stock/granite-countertop-1.jpg"],["bar","Wet bar / wine rack","img/stock/wine-rack-1.jpg"],["closet","Closets","img/stock/walk-in-closet-0.jpg"],["other","Something else","img/stock/kitchen-cabinets-2.jpg"]];
+document.getElementById('types').innerHTML=TYPES.map(function(t){return '<label class="type" data-id="'+t[0]+'"><input type="radio" name="ptype" value="'+t[0]+'"><div class="im"><img src="'+t[2]+'" alt="" loading="lazy"></div><span>'+t[1]+'</span></label>'}).join('');
+var pages=[].slice.call(document.querySelectorAll('.page')),qf=document.getElementById('qform'),step=1;
+function route(){var h=location.hash.replace(/^#\/?/,'').split('?'),n=h[0]||'home',pr=new URLSearchParams(h[1]||'');if(!document.querySelector('[data-page="'+n+'"]'))n='home';
+ pages.forEach(function(p){p.classList.toggle('on',p.dataset.page===n)});
+ document.querySelectorAll('.links a').forEach(function(a){a.classList.toggle('on',(a.getAttribute('href').replace(/^#\/?/,'')||'home')===n)});
+ document.getElementById('links').classList.remove('open');lb.classList.remove('on');window.scrollTo(0,0);if(n==='quote')resetQ(pr.get('type'))}
+window.addEventListener('hashchange',route);document.getElementById('burger').onclick=function(){document.getElementById('links').classList.toggle('open')};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function req(ids,err){for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(!el.value.trim()){err.textContent='Please complete: '+el.labels[0].textContent;el.focus();return false}if(el.type==='email'&&!/^\S+@\S+\.\S+$/.test(el.value)){err.textContent='Please enter a valid email.';el.focus();return false}}err.textContent='';return true}
+var cf=document.getElementById('cform');cf.onsubmit=function(e){e.preventDefault();if(!req(['cn','ce','cm'],document.getElementById('cerr')))return;cf.hidden=true;document.getElementById('cok').hidden=false;cf.reset()};
+document.getElementById('cagain').onclick=function(){cf.hidden=false;document.getElementById('cok').hidden=true};
+qf.addEventListener('change',function(e){if(e.target.name==='ptype')document.querySelectorAll('.type').forEach(function(t){t.classList.toggle('sel',t.dataset.id===e.target.value)});
+ if(e.target.id==='qphotos'){var th=document.getElementById('thumbs');th.innerHTML='';[].slice.call(e.target.files,0,6).forEach(function(f){var u=URL.createObjectURL(f);th.insertAdjacentHTML('beforeend','<img src="'+u+'" alt="">')})}});
+function showQ(){document.querySelectorAll('#qform [data-step]').forEach(function(s){s.hidden=+s.dataset.step!==step});document.querySelectorAll('#qind div').forEach(function(d){var s=+d.dataset.s;d.className=s===step?'on':s<step?'done':''});
+ document.getElementById('qback').style.visibility=step>1?'visible':'hidden';document.getElementById('qnext').textContent=step===3?'Send request':'Continue';document.getElementById('qerr').textContent=''}
+function resetQ(t){step=1;qf.reset();qf.hidden=false;document.getElementById('qok').hidden=true;document.getElementById('thumbs').innerHTML='';document.querySelectorAll('.type').forEach(function(x){x.classList.remove('sel')});
+ if(t){var r=qf.querySelector('input[name=ptype][value="'+t+'"]');if(r){r.checked=true;r.closest('.type').classList.add('sel')}}showQ()}
+document.getElementById('qback').onclick=function(){step--;showQ()};
+qf.onsubmit=function(e){e.preventDefault();var err=document.getElementById('qerr');
+ if(step===1){if(!qf.querySelector('input[name=ptype]:checked')){err.textContent='Please choose a project type.';return}}
+ if(step===2){if(!req(['qsize','qname','qemail'],err))return;
+  var t=TYPES.filter(function(x){return x.id===undefined&&x[0]===qf.querySelector('input[name=ptype]:checked').value})[0];var nf=document.getElementById('qphotos').files.length;
+  document.getElementById('qrev').innerHTML='<dt>Project</dt><dd>'+t[1]+'</dd><dt>Size</dt><dd>'+esc(document.getElementById('qsize').value)+'</dd><dt>Timeline</dt><dd>'+esc(document.getElementById('qwhen').value)+'</dd><dt>Photos</dt><dd>'+(nf?nf+' attached (demo — not uploaded)':'None')+'</dd><dt>Name</dt><dd>'+esc(document.getElementById('qname').value)+'</dd><dt>Email</dt><dd>'+esc(document.getElementById('qemail').value)+'</dd><dt>Reach me by</dt><dd>'+esc(document.getElementById('qcontact').value)+'</dd>'}
+ if(step<3){step++;showQ();window.scrollTo(0,0);return}
+ document.getElementById('qoktext').textContent='Thanks, '+document.getElementById('qname').value+'. On the live site, M & L would receive this request with your photos.';
+ qf.hidden=true;document.getElementById('qok').hidden=false;window.scrollTo(0,0)};
+route();
+})();
+</script>
+</body>
+</html>

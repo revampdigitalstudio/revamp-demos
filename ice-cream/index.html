@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<meta name="robots" content="noindex, nofollow">
+<title>My Favorite Ice Cream Shoppe — Calgary (Redesign Concept)</title>
+<meta name="description" content="Independent redesign concept for My Favorite Ice Cream Shoppe, Marda Loop and West 85th, Calgary. Order an ice cream cake in three steps.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#fe57a1;--pink2:#e23d88;--navy:#3c5779;--navy2:#2a3f5a;--lime:#8cc63f;--cream:#fff7fb;--butter:#fff3c4;--mint:#dff5e9;--ink:#2a2f45;--mute:#6b7189;--line:#f1dce8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Nunito,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;font-weight:600;line-height:1.1;margin:0 0 .45em;color:var(--navy2)}
+h1{font-size:clamp(38px,5.5vw,66px)}h2{font-size:clamp(30px,3.6vw,44px)}h3{font-size:22px}
+img{max-width:100%;display:block}a{color:var(--pink2)}
+.concept{background:var(--navy);color:#fff;font-size:13px;text-align:center;padding:8px 14px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:40;background:#fff;border-bottom:4px solid var(--pink)}
+.nav{display:flex;align-items:center;gap:20px;height:76px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo img{width:56px;height:56px;border-radius:50%}
+.logo b{font:700 19px Fredoka;color:var(--navy2);line-height:1.05}.logo small{display:block;font:600 12px Nunito;color:var(--pink2)}
+.links{display:flex;gap:4px;margin-left:auto}
+.links a{font:600 16px Fredoka;color:var(--navy);text-decoration:none;padding:8px 14px;border-radius:99px;white-space:nowrap}
+.links a.on,.links a:hover{background:var(--butter)}
+.cartbtn{position:relative;background:var(--pink);color:#fff;border:0;border-radius:99px;padding:11px 18px;font:600 16px Fredoka;cursor:pointer;white-space:nowrap}
+.cartbtn i{font-style:normal;background:#fff;color:var(--pink2);border-radius:99px;padding:0 8px;margin-left:6px;font-size:14px}
+.burger{display:none;background:none;border:0;font-size:28px;color:var(--navy);cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:99px;padding:14px 26px;font:600 17px Fredoka;cursor:pointer;text-decoration:none;white-space:nowrap;transition:transform .12s}
+.btn:active{transform:scale(.97)}
+.btn.pink{background:var(--pink);color:#fff;box-shadow:0 5px 0 var(--pink2)}
+.btn.navy{background:var(--navy);color:#fff;box-shadow:0 5px 0 var(--navy2)}
+.btn.white{background:#fff;color:var(--navy2);box-shadow:0 5px 0 #e3d3dc}
+.page{display:none}.page.on{display:block;animation:pop .3s ease}@keyframes pop{from{opacity:0;transform:scale(.99)}to{opacity:1}}
+.hero{background:linear-gradient(180deg,#ffe3f0,var(--cream));padding:50px 0 30px;position:relative;overflow:hidden}
+.hero .g{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center}
+.hero h1 em{font-style:normal;color:var(--pink)}
+.hero p{font-size:19px;color:var(--mute);max-width:520px}
+.ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:24px}
+.collage{position:relative;height:440px}
+.collage img{position:absolute;border-radius:28px;object-fit:cover;border:6px solid #fff;box-shadow:0 18px 40px rgba(60,87,121,.18)}
+.collage .a{width:68%;height:62%;left:0;top:0;transform:rotate(-3deg)}
+.collage .b{width:56%;height:52%;right:0;bottom:0;transform:rotate(4deg)}
+.collage .sticker{position:absolute;right:6%;top:4%;width:120px;height:120px;border-radius:50%;background:var(--lime);color:#fff;display:grid;place-items:center;text-align:center;font:700 17px/1.1 Fredoka;transform:rotate(10deg);box-shadow:0 10px 24px rgba(0,0,0,.12)}
+.wave{height:40px;background:radial-gradient(circle at 20px -10px,transparent 28px,var(--pink) 29px) 0 0/40px 40px repeat-x;opacity:.9}
+section.pad{padding:76px 0}
+.tag{display:inline-block;background:var(--butter);color:#7a5a00;font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;border-radius:99px;margin-bottom:12px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.tile{background:#fff;border-radius:28px;overflow:hidden;box-shadow:0 10px 30px rgba(60,87,121,.08);text-decoration:none;color:inherit;display:flex;flex-direction:column}
+.tile .im{height:210px;overflow:hidden}.tile .im img{width:100%;height:100%;object-fit:cover}
+.tile .tx{padding:20px 22px 24px}.tile p{color:var(--mute);margin:0}
+.locs{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.loc{background:#fff;border-radius:28px;padding:28px;border:3px solid var(--line)}
+.loc a.ph{font:600 22px Fredoka;color:var(--navy);text-decoration:none}
+.hours{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+.hours div{background:var(--mint);border-radius:20px;padding:18px 20px}.hours div.w{background:#e6eefb}
+.hours b{font:600 18px Fredoka;color:var(--navy2)}
+.fun{background:var(--navy);color:#fff;border-radius:32px;padding:40px;display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.fun h2{color:#fff;margin:0}.fun .k{font-size:54px}
+/* flavours */
+.fbar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:20px 0}
+.fbar input{max-width:320px}
+.flist{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.fl{background:#fff;border-radius:18px;padding:14px 16px;font-weight:700;display:flex;align-items:center;gap:10px;border:2px solid transparent}
+.fl i{width:22px;height:22px;border-radius:50%;flex:none}
+/* cakes */
+.cakes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.cake{background:#fff;border-radius:28px;overflow:hidden;box-shadow:0 10px 30px rgba(60,87,121,.08);display:flex;flex-direction:column}
+.cake .im{height:200px;position:relative}.cake .im img{width:100%;height:100%;object-fit:cover}
+.cake .shape{position:absolute;left:14px;top:14px;background:#fff;border-radius:99px;padding:4px 12px;font:600 14px Fredoka;color:var(--navy)}
+.cake .tx{padding:20px 22px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cake .pr{font:700 30px Fredoka;color:var(--pink2)}
+.cake .btn{margin-top:auto}
+.rules{display:flex;gap:14px;flex-wrap:wrap;margin:18px 0 30px}
+.rules span{background:#fff;border:2px dashed var(--pink);border-radius:16px;padding:10px 16px;font-weight:700}
+.allergen{font-size:14px;color:var(--mute);margin-top:22px}
+/* modal & drawer */
+.scrim{position:fixed;inset:0;background:rgba(42,47,69,.5);z-index:80;display:none}
+.scrim.on{display:block}
+.modal{position:fixed;z-index:90;left:50%;top:50%;transform:translate(-50%,-50%);width:min(720px,94vw);max-height:92vh;overflow:auto;background:#fff;border-radius:28px;padding:30px;display:none}
+.modal.on{display:block}
+.x{position:absolute;right:16px;top:12px;background:var(--cream);border:0;width:40px;height:40px;border-radius:50%;font-size:22px;cursor:pointer}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100vw);background:#fff;z-index:90;transform:translateX(105%);transition:transform .25s ease;display:flex;flex-direction:column}
+.drawer.on{transform:none}
+.drawer header{position:static;border:0;padding:20px 22px;display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--line)}
+.drawer .items{flex:1;overflow:auto;padding:16px 22px}
+.drawer .foot{padding:18px 22px;border-top:2px solid var(--line)}
+.ci{display:flex;gap:12px;padding:14px 0;border-bottom:1px dashed var(--line)}
+.ci img{width:64px;height:64px;border-radius:16px;object-fit:cover}
+.ci .d{flex:1;font-size:14px;color:var(--mute)}.ci .d b{color:var(--ink);font-size:16px}
+.ci button{background:none;border:0;color:var(--pink2);cursor:pointer;font-weight:700}
+.tot{display:flex;justify-content:space-between;margin:4px 0}.tot.big{font:700 22px Fredoka;color:var(--navy2)}
+label{display:block;font-weight:800;font-size:14px;margin-bottom:6px;color:var(--navy2)}
+input,select,textarea{width:100%;font:inherit;padding:12px 15px;border:2px solid var(--line);border-radius:16px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--pink)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}.row.one{grid-template-columns:1fr}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.seg label{margin:0;border:2px solid var(--line);border-radius:99px;padding:8px 14px;cursor:pointer;font-weight:700;color:var(--ink)}
+.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.seg label.sel{background:var(--pink);border-color:var(--pink);color:#fff}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:700}.chk input{width:auto;margin-top:5px}
+.hint{font-size:13px;color:var(--mute);margin-top:4px}
+.err{color:#c0003c;font-weight:700;font-size:14px;min-height:20px;margin:6px 0}
+.co{max-width:820px;margin:0 auto}
+.steps{display:flex;gap:10px;margin-bottom:24px}
+.steps div{flex:1;text-align:center;padding:10px;border-radius:99px;background:#fff;font:600 15px Fredoka;color:var(--mute);border:2px solid var(--line)}
+.steps div.on{background:var(--pink);color:#fff;border-color:var(--pink)}.steps div.done{background:var(--mint);color:#21734a;border-color:var(--mint)}
+.card{background:#fff;border-radius:28px;padding:30px;box-shadow:0 10px 30px rgba(60,87,121,.08)}
+.rev .ci img{width:54px;height:54px}
+.conf{text-align:center}
+.conf .big{font-size:64px}
+.demo{display:inline-block;background:var(--butter);color:#6b4d00;border-radius:16px;padding:10px 16px;font-weight:800;margin:8px 0 16px}
+footer{background:var(--navy2);color:#c9d4e4;padding:50px 0 36px;margin-top:40px;font-size:15px}
+footer .cols{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:28px}
+footer h4{font:600 18px Fredoka;color:#fff;margin:0 0 10px}footer a{color:#fff}
+.credits{font-size:12px;color:#93a3bb;border-top:1px solid #3b5272;margin-top:28px;padding-top:16px}.credits a{color:#c9d4e4}
+.toast{pointer-events:none;opacity:0;visibility:hidden;position:fixed;left:50%;top:90px;transform:translateX(-50%) translateY(-20px);background:var(--navy2);color:#fff;padding:12px 20px;border-radius:99px;font-weight:700;z-index:95;transition:.25s}
+.toast.on{transform:translateX(-50%);opacity:1;visibility:visible}
+@media (max-width:1000px){
+ .links{display:none;position:absolute;top:80px;left:0;right:0;background:#fff;flex-direction:column;padding:10px 16px 18px;border-bottom:4px solid var(--pink)}
+ .links.open{display:flex}.links a{padding:14px}.burger{display:block;margin-left:auto}
+ .hero .g,.locs{grid-template-columns:1fr}.collage{height:340px}
+ .tiles,.cakes{grid-template-columns:1fr 1fr}.flist{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:600px){
+ section.pad{padding:54px 0}.tiles,.cakes,.row,.hours{grid-template-columns:1fr}.flist{grid-template-columns:1fr 1fr}
+ .logo b{font-size:16px}.logo img{width:46px;height:46px}.cartbtn{padding:10px 14px}
+ .collage{height:290px}.collage .sticker{width:96px;height:96px;font-size:14px}
+ .modal{padding:22px;border-radius:22px}.card{padding:20px}.fun{padding:28px}
+ .steps div{font-size:13px;padding:8px 4px}
+ .btn{padding:13px 18px;font-size:16px}
+ footer .cols{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="concept">Independent redesign concept by Revamp Digital Studio — not the official website of My Favorite Ice Cream Shoppe.</div>
+<header><div class="wrap nav">
+ <a class="logo" href="#/"><img src="img/own/MFICS-logo.jpg" alt="My Favorite Ice Cream Shoppe logo"><span><b>My Favorite<br>Ice Cream Shoppe</b></span></a>
+ <nav class="links" id="links"><a href="#/">Home</a><a href="#/flavours">Flavours</a><a href="#/cakes">Ice Cream Cakes</a><a href="#/visit">Visit Us</a><a href="#/contact">Contact</a></nav>
+ <button class="burger" id="burger" aria-label="Menu">☰</button>
+ <button class="cartbtn" id="cartbtn" aria-label="Open cart">🛒<i id="ccount">0</i></button>
+</div></header>
+<main>
+<section class="page" data-page="home">
+ <div class="hero"><div class="wrap g">
+  <div><span class="tag">Marda Loop · West 85th</span><h1>Old-fashioned ice cream, <em>scooped with a smile.</em></h1><p>Two Calgary shops, a big wall of flavours, and custom ice cream cakes you can now order online in three steps.</p>
+   <div class="ctas"><a class="btn pink" href="#/cakes">Order a cake 🎂</a><a class="btn white" href="#/flavours">See the flavours</a></div></div>
+  <div class="collage"><img class="a" src="img/own/myfavoriteicecream_1.jpg" alt="My Favorite Ice Cream Shoppe storefront"><img class="b" src="img/own/myfavoriteicecream_6.jpg" alt="Inside the shop"><div class="sticker">Since<br>1981</div></div>
+ </div></div>
+ <div class="wave"></div>
+ <section class="pad"><div class="wrap"><div class="tiles">
+  <a class="tile" href="#/cakes"><div class="im"><img src="img/stock/ice-cream-cake-0.jpg" alt="Ice cream cake"></div><div class="tx"><h3>Ice cream cakes</h3><p>Round, heart or square — from $38. Order online for pickup.</p></div></a>
+  <a class="tile" href="#/flavours"><div class="im"><img src="img/stock/ice-cream-scoops-1.jpg" alt="Scoops of ice cream"></div><div class="tx"><h3>The flavour wall</h3><p>Nanaimo Bar, Saskatoon Pie, Moose-Tracks, Tiger Tail and plenty more.</p></div></a>
+  <a class="tile" href="#/visit"><div class="im"><img src="img/own/myfavoriteicecream_3.jpg" alt="Shop interior"></div><div class="tx"><h3>Visit a shop</h3><p>Marda Loop and West 85th Street Mall — hours and directions.</p></div></a>
+ </div></div></section>
+ <section class="pad" style="padding-top:0"><div class="wrap"><div class="fun"><span class="k">🎹</span><div><h2>Play the piano for 10 minutes, get a free ice cream.</h2><p style="margin:.4em 0 0;color:#dbe3ef">One of the shop's long-running traditions. Ask at the counter.</p></div></div></div></section>
+</section>
+
+<section class="page" data-page="flavours">
+ <section class="pad"><div class="wrap"><span class="tag">The flavour wall</span><h1>Find your flavour</h1><p style="color:var(--mute)">Flavour list from the shop's current website — availability can vary by day and location.</p>
+  <div class="fbar"><input id="fsearch" type="search" placeholder="Search flavours…" aria-label="Search flavours"><div class="seg" id="ffilter"></div></div>
+  <div class="flist" id="flist"></div><p id="fnone" style="display:none;color:var(--mute)">No flavours match that search.</p></div></section>
+</section>
+
+<section class="page" data-page="cakes">
+ <section class="pad"><div class="wrap"><span class="tag">Ice cream cakes</span><h1>Pick a cake. Make it yours.</h1>
+  <div class="rules"><span>📅 Order 3 business days ahead</span><span>✨ Special design +$20</span><span>📍 Pickup at either shop</span></div>
+  <div class="cakes" id="cakes"></div>
+  <p class="allergen">Allergen note: "Our products contain ingredients such as gluten, milk, peanuts and fruit." Cake photos are sample imagery for this concept.</p></div></section>
+</section>
+
+<section class="page" data-page="visit">
+ <section class="pad"><div class="wrap"><span class="tag">Visit us</span><h1>Two shops, same smiles</h1>
+  <div class="locs">
+   <div class="loc"><h3>Marda Loop</h3><p>2048 42 Ave SW<br>Calgary, AB T2T 2M7</p><a class="ph" href="tel:+14032873838">📞 403-287-3838</a><p><a href="https://www.google.com/maps/search/?api=1&query=2048+42+Ave+SW+Calgary+AB+T2T+2M7" target="_blank" rel="noopener">Directions</a></p></div>
+   <div class="loc"><h3>West 85th Street Mall</h3><p>1114 – 8561 8A Ave SW<br>Calgary, AB T3H 0V5</p><a class="ph" href="tel:+14032347100">📞 403-234-7100</a><p><a href="https://www.google.com/maps/search/?api=1&query=8561+8A+Ave+SW+Calgary+AB+T3H+0V5" target="_blank" rel="noopener">Directions</a></p></div>
+  </div>
+  <div class="hours"><div><b>☀️ Summer hours</b><br>Sun–Thu 11 AM – 10 PM<br>Fri &amp; Sat 11 AM – 11 PM</div><div class="w"><b>❄️ Winter hours</b><br>Sun–Thu 12 PM – 9 PM<br>Fri &amp; Sat 12 PM – 10 PM</div></div>
+  <p style="color:var(--mute);margin-top:14px">Same hours at both locations.</p>
+  <div style="margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:20px" class="tiles"><img src="img/own/myfavoriteicecream_4.jpg" alt="Shop interior with memorabilia" style="border-radius:24px;width:100%;height:260px;object-fit:cover"><img src="img/own/myfavoriteicecream_7.jpg" alt="Shop seating area" style="border-radius:24px;width:100%;height:260px;object-fit:cover"></div>
+  <div style="margin-top:40px" class="card"><h3>Our story</h3><p>Owner Joseph Yoon has run My Favorite Ice Cream Shoppe since 2002, keeping the old-fashioned parlour feel — memorabilia on the walls, a piano in the shop and a long wall of flavours.</p></div>
+ </div></section>
+</section>
+
+<section class="page" data-page="contact">
+ <section class="pad"><div class="wrap" style="max-width:820px"><span class="tag">Contact</span><h1>Say hello</h1>
+  <p>Email <a href="mailto:mficscalgary@gmail.com">mficscalgary@gmail.com</a> · Marda Loop <a href="tel:+14032873838">403-287-3838</a> · West 85th <a href="tel:+14032347100">403-234-7100</a></p>
+  <form class="card" id="cform" novalidate><div class="row"><div><label for="cn">Name</label><input id="cn" required></div><div><label for="ce">Email</label><input id="ce" type="email" required></div></div>
+   <div class="row one"><div><label for="ctopic">About</label><select id="ctopic"><option>General question</option><option>Cake order question</option><option>Party or event</option></select></div></div>
+   <div class="row one"><div><label for="cm">Message</label><textarea id="cm" rows="4" required></textarea></div></div><div class="err" id="cerr"></div><button class="btn pink" type="submit">Send</button><p class="hint">Demo form — nothing is sent or stored.</p></form>
+  <div class="card conf" id="cok" hidden><div class="big">💌</div><h2>Thanks! (demo)</h2><span class="demo">Demo only — nothing was sent or stored.</span><p><button class="btn white" id="cagain">Send another</button></p></div>
+ </div></section>
+</section>
+
+<section class="page" data-page="checkout">
+ <section class="pad"><div class="wrap co"><span class="tag">Checkout</span><h1>Almost there</h1>
+  <div class="steps" id="steps"><div data-s="1">1 · Build cake</div><div data-s="2">2 · Pickup details</div><div data-s="3">3 · Confirm</div></div>
+  <div id="co-empty" class="card" hidden><h3>Your cart is empty</h3><p>Pick a cake to get started.</p><a class="btn pink" href="#/cakes">Choose a cake</a></div>
+  <form class="card" id="cof" novalidate>
+   <div data-cs="2"><h3>Pickup details</h3>
+    <div class="row"><div><label for="ploc">Pickup location</label><select id="ploc" required><option value="">Choose…</option><option>Marda Loop — 2048 42 Ave SW</option><option>West 85th Street Mall — 8561 8A Ave SW</option></select></div><div><label for="pdate">Pickup date</label><input id="pdate" type="date" required><div class="hint" id="pdhint"></div></div></div>
+    <div class="row"><div><label for="pname">Name</label><input id="pname" required autocomplete="name"></div><div><label for="pphone">Phone</label><input id="pphone" type="tel" required autocomplete="tel"></div></div>
+    <div class="row one"><div><label for="pemail">Email</label><input id="pemail" type="email" required autocomplete="email"></div></div>
+    <p class="hint">Payment: pay at pickup (demo — no card is collected).</p></div>
+   <div data-cs="3" hidden><h3>Review your order</h3><div class="rev" id="rev"></div></div>
+   <div class="err" id="coerr"></div>
+   <div style="display:flex;justify-content:space-between;gap:10px;margin-top:14px;flex-wrap:wrap"><button type="button" class="btn white" id="coback">← Back</button><button class="btn pink" id="conext" type="submit">Review order →</button></div>
+  </form>
+  <div class="card conf" id="cook" hidden><div class="big">🎉</div><h2>Order confirmed (demo)</h2><span class="demo">Demo only — no order placed, no payment taken.</span><p id="cooktext"></p><a class="btn pink" href="#/">Back to home</a></div>
+ </div></section>
+</section>
+</main>
+<footer><div class="wrap"><div class="cols">
+ <div><h4>My Favorite Ice Cream Shoppe</h4><p>Old-fashioned ice cream and ice cream cakes in Calgary.</p><p><a href="mailto:mficscalgary@gmail.com">mficscalgary@gmail.com</a></p></div>
+ <div><h4>Marda Loop</h4><p>2048 42 Ave SW<br><a href="tel:+14032873838">403-287-3838</a></p></div>
+ <div><h4>West 85th Street Mall</h4><p>1114 – 8561 8A Ave SW<br><a href="tel:+14032347100">403-234-7100</a></p></div>
+</div><div class="credits">Independent redesign concept by Revamp Digital Studio — not the official website of My Favorite Ice Cream Shoppe. Ordering is a demonstration: no order is placed and no payment is taken. Logo and shop photos from the shop's current website. <!--CREDITS-->Stock photos via Openverse: "File:Chocolate ice cream cake Groom's.jpg" by Debs (ò‿ó)♪ (CC BY 2.0, <a href="https://commons.wikimedia.org/w/index.php?curid=17519380" target="_blank" rel="noopener">source</a>); "Cream caramel ice cream scooped up with a teaspoon" by W.carter (CC BY 4.0, <a href="https://commons.wikimedia.org/w/index.php?curid=195731618" target="_blank" rel="noopener">source</a>); "Strawberry Ice Cream Sundae (26853326174)" by Sam Howzit (CC BY 2.0, <a href="https://commons.wikimedia.org/w/index.php?curid=52563707" target="_blank" rel="noopener">source</a>).<!--/CREDITS--></div></div></footer>
+
+<div class="scrim" id="scrim"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mtitle"><button class="x" id="mx" aria-label="Close">×</button>
+ <form id="cakeform" novalidate><h2 id="mtitle">Customize</h2><p id="msub" style="color:var(--mute);margin-top:-6px"></p>
+  <label>Design</label><div class="seg" id="mdesign" style="margin-bottom:14px"></div>
+  <div class="row"><div><label for="mflav">Ice cream flavour</label><select id="mflav" required></select></div><div><label for="mmsg">Message on cake (optional)</label><input id="mmsg" maxlength="30" placeholder="Happy Birthday Sam!"><div class="hint">Up to 30 characters</div></div></div>
+  <label class="chk"><input type="checkbox" id="mspecial"> <span>Special design (+$20)<br><span class="hint" style="font-weight:600">Describe a theme, character or colours</span></span></label>
+  <div class="row one" id="mspecwrap" hidden style="margin-top:10px"><div><textarea id="mspec" rows="2" placeholder="e.g. Unicorn theme, pink and purple"></textarea></div></div>
+  <div class="err" id="merr"></div>
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><span style="font:700 26px Fredoka;color:var(--pink2)" id="mprice"></span><button class="btn pink" type="submit">Add to cart</button></div>
+ </form></div>
+<aside class="drawer" id="drawer" aria-label="Cart"><header><h3 style="margin:0">Your cart</h3><button class="x" style="position:static" id="dx" aria-label="Close cart">×</button></header>
+ <div class="items" id="ditems"></div>
+ <div class="foot"><div class="tot"><span>Subtotal</span><span id="dsub">$0.00</span></div><div class="tot"><span>GST (5%)</span><span id="dgst">$0.00</span></div><div class="tot big"><span>Total</span><span id="dtot">$0.00</span></div>
+  <a class="btn pink" style="width:100%;margin-top:12px" href="#/checkout" id="dgo">Checkout →</a></div></aside>
+<div class="toast" id="toast">Added to cart 🍦</div>
+
+<script>
+(function(){
+var FL=["Banana Fudge","Bat Black Licorice","Birthday Cake","Blast Off","Blue Bubble Gum","Blueberry Cheese Cake","Blueberry Yogurt","Brownie Melt","Burgundy Cherry","Butter Pecan","Candy Floss","Caramel Candy Apple","Chi Chi Coconut","Chocolate Chip Cookie Dough","Chocolate Lovers","Chocolate Peanut Butter Swirl","Cookies N Cream","Cream Soda","Dutch Chocolate","Espresso Flake","Genuine Vanilla","Grape Float","Hedgehog","Japanese Green Tea","Mint Chocolate Chip","Moose-Tracks","Nanaimo Bar","New York Cherry Cheese Cake","NSA Caramel Crunch","NSA Caramel Macchiato","Ontario Maple Walnut","Orange Float","Our Best Strawberry","Pango Pango Mango","Passionfruit Sorbet","Peach Sorbet","Pistachio Almond Perfection","Pralines N Cream","Radical Rootbeer","Raspberry Cheesecake","Red Velvet","Rocky Road","Rum N Raisin","Salted Chocolate Caramel","Saskatoon Pie","Tiger Tail","Wet Paint","Wild Rainbow Sherbet"];
+function grp(f){if(/sorbet|sherbet/i.test(f))return'Sorbet & sherbet';if(/chocolate|brownie|fudge|cookie|moose|rocky|nanaimo/i.test(f))return'Chocolatey';if(/cherry|berry|strawberry|mango|peach|banana|orange|grape|apple|saskatoon|passion|coconut/i.test(f))return'Fruity';return'Classic & fun'}
+var COL={"Chocolatey":"#7b4a2e","Fruity":"#fe57a1","Sorbet & sherbet":"#ffb547","Classic & fun":"#8cc63f"};
+var fcat='All';
+function renderF(){var q=document.getElementById('fsearch').value.toLowerCase();var list=FL.filter(function(f){return(fcat==='All'||grp(f)===fcat)&&f.toLowerCase().indexOf(q)>-1});
+ document.getElementById('flist').innerHTML=list.map(function(f){return '<div class="fl"><i style="background:'+COL[grp(f)]+'"></i>'+f+(/^NSA/.test(f)?' <small style="color:var(--mute);font-weight:600">(no sugar added)</small>':'')+'</div>'}).join('');document.getElementById('fnone').style.display=list.length?'none':'block'}
+document.getElementById('ffilter').innerHTML=['All','Chocolatey','Fruity','Classic & fun','Sorbet & sherbet'].map(function(c,i){return '<label class="'+(i?'':'sel')+'"><input type="radio" name="fc" value="'+c+'"'+(i?'':' checked')+'>'+c+'</label>'}).join('');
+document.getElementById('ffilter').addEventListener('change',function(e){fcat=e.target.value;this.querySelectorAll('label').forEach(function(l){l.classList.toggle('sel',l.firstChild.checked)});renderF()});
+document.getElementById('fsearch').addEventListener('input',renderF);renderF();
+var CK=[{id:"round",name:"Round cake",serves:"Serves 6–8",price:38,codes:["RD-01","RD-02","RD-03"],img:"img/stock/ice-cream-cake-0.jpg"},{id:"heart",name:"Medium heart cake",serves:"Serves 7–10",price:48,codes:["HT-01","HT-02"],img:"img/stock/ice-cream-sundae-0.jpg"},{id:"square",name:"Medium square cake",serves:"Serves 8–10",price:68,codes:["SQ-01","SQ-02"],img:"img/stock/ice-cream-scoops-1.jpg"}];
+document.getElementById('cakes').innerHTML=CK.map(function(c){return '<div class="cake"><div class="im"><img src="'+c.img+'" alt="'+c.name+'" loading="lazy"><span class="shape">'+c.serves+'</span></div><div class="tx"><h3>'+c.name+'</h3><div class="pr">$'+c.price+'</div><p style="margin:0;color:var(--mute)">Designs '+c.codes.join(', ')+' · your choice of flavour and message.</p><button class="btn pink" data-cake="'+c.id+'">Customize &amp; add</button></div></div>'}).join('');
+document.getElementById('mflav').innerHTML='<option value="">Choose a flavour…</option>'+FL.map(function(f){return '<option>'+f+'</option>'}).join('');
+var cart=[],cur=null,scrim=document.getElementById('scrim'),modal=document.getElementById('modal'),drawer=document.getElementById('drawer');
+function money(n){return '$'+n.toFixed(2)}
+function closeAll(){modal.classList.remove('on');drawer.classList.remove('on');scrim.classList.remove('on')}
+scrim.onclick=closeAll;document.getElementById('mx').onclick=closeAll;document.getElementById('dx').onclick=closeAll;
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll()});
+function mprice(){var p=cur.price+(document.getElementById('mspecial').checked?20:0);document.getElementById('mprice').textContent=money(p);return p}
+document.getElementById('cakes').addEventListener('click',function(e){var b=e.target.closest('[data-cake]');if(!b)return;cur=CK.filter(function(c){return c.id===b.dataset.cake})[0];
+ var f=document.getElementById('cakeform');f.reset();document.getElementById('mspecwrap').hidden=true;document.getElementById('merr').textContent='';
+ document.getElementById('mtitle').textContent=cur.name;document.getElementById('msub').textContent=cur.serves+' · $'+cur.price;
+ document.getElementById('mdesign').innerHTML=cur.codes.map(function(c,i){return '<label class="'+(i?'':'sel')+'"><input type="radio" name="design" value="'+c+'"'+(i?'':' checked')+'>'+c+'</label>'}).join('');
+ mprice();modal.classList.add('on');scrim.classList.add('on')});
+document.getElementById('mdesign').addEventListener('change',function(){this.querySelectorAll('label').forEach(function(l){l.classList.toggle('sel',l.firstChild.checked)})});
+document.getElementById('mspecial').onchange=function(){document.getElementById('mspecwrap').hidden=!this.checked;mprice()};
+document.getElementById('cakeform').onsubmit=function(e){e.preventDefault();var fl=document.getElementById('mflav').value,err=document.getElementById('merr');
+ if(!fl){err.textContent='Please choose a flavour.';return}if(document.getElementById('mspecial').checked&&!document.getElementById('mspec').value.trim()){err.textContent='Please describe your special design.';return}
+ cart.push({name:cur.name,img:cur.img,design:document.querySelector('#mdesign input:checked').value,flav:fl,msg:document.getElementById('mmsg').value.trim(),special:document.getElementById('mspecial').checked?document.getElementById('mspec').value.trim():'',price:mprice()});
+ renderCart();closeAll();var t=document.getElementById('toast');t.classList.add('on');setTimeout(function(){t.classList.remove('on')},1600);setTimeout(openCart,250)};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function itemHTML(c,i,rm){return '<div class="ci"><img src="'+c.img+'" alt=""><div class="d"><b>'+c.name+' · '+c.design+'</b><br>'+esc(c.flav)+(c.msg?'<br>“'+esc(c.msg)+'”':'')+(c.special?'<br>Special design: '+esc(c.special):'')+'</div><div style="text-align:right"><b>'+money(c.price)+'</b>'+(rm?'<br><button data-rm="'+i+'">Remove</button>':'')+'</div></div>'}
+function totals(){var s=cart.reduce(function(a,c){return a+c.price},0);return{s:s,g:Math.round(s*5)/100,t:Math.round(s*105)/100}}
+function renderCart(){document.getElementById('ccount').textContent=cart.length;var T=totals();
+ document.getElementById('ditems').innerHTML=cart.length?cart.map(function(c,i){return itemHTML(c,i,true)}).join(''):'<p style="color:var(--mute)">Your cart is empty. <a href="#/cakes">Choose a cake</a>.</p>';
+ document.getElementById('dsub').textContent=money(T.s);document.getElementById('dgst').textContent=money(T.g);document.getElementById('dtot').textContent=money(T.t);
+ var go=document.getElementById('dgo');go.style.pointerEvents=cart.length?'':'none';go.style.opacity=cart.length?1:.5}
+document.getElementById('ditems').addEventListener('click',function(e){var b=e.target.closest('[data-rm]');if(b){cart.splice(+b.dataset.rm,1);renderCart()}});
+function openCart(){drawer.classList.add('on');scrim.classList.add('on')}
+document.getElementById('cartbtn').onclick=openCart;document.getElementById('dgo').addEventListener('click',closeAll);
+// pickup date: at least 3 business days ahead
+function minPickup(){var d=new Date();d.setHours(12);var n=0;while(n<3){d.setDate(d.getDate()+1);if(d.getDay()!==0&&d.getDay()!==6)n++}return d}
+var pd=document.getElementById('pdate');var mp=minPickup();pd.min=mp.toISOString().slice(0,10);document.getElementById('pdhint').textContent='Earliest pickup: '+mp.toLocaleDateString('en-CA',{weekday:'short',month:'short',day:'numeric'})+' (3 business days)';
+var cs=2,cof=document.getElementById('cof');
+function showCo(){var empty=!cart.length&&document.getElementById('cook').hidden;document.getElementById('co-empty').hidden=!empty;cof.hidden=empty||!document.getElementById('cook').hidden;
+ document.querySelectorAll('[data-cs]').forEach(function(x){x.hidden=+x.dataset.cs!==cs});document.querySelectorAll('#steps div').forEach(function(x){var s=+x.dataset.s;x.className=s===cs?'on':s<cs?'done':''});
+ document.getElementById('conext').textContent=cs===3?'Place demo order':'Review order →';document.getElementById('coback').textContent=cs===3?'← Edit details':'← Back to cakes';document.getElementById('coerr').textContent=''}
+document.getElementById('coback').onclick=function(){if(cs===3){cs=2;showCo()}else location.hash='#/cakes'};
+function req(ids,err){for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(!el.value.trim()){err.textContent='Please fill in: '+el.labels[0].textContent;el.focus();return false}if(el.type==='email'&&!/^\S+@\S+\.\S+$/.test(el.value)){err.textContent='Please check the email address.';el.focus();return false}}err.textContent='';return true}
+cof.onsubmit=function(e){e.preventDefault();var err=document.getElementById('coerr');
+ if(cs===2){if(!req(['ploc','pdate','pname','pphone','pemail'],err))return;if(pd.value<pd.min){err.textContent='Cakes need 3 business days — please choose '+pd.min+' or later.';return}
+  var T=totals();document.getElementById('rev').innerHTML=cart.map(function(c,i){return itemHTML(c,i,false)}).join('')+'<div style="margin-top:14px"><div class="tot"><span>Subtotal</span><span>'+money(T.s)+'</span></div><div class="tot"><span>GST (5%)</span><span>'+money(T.g)+'</span></div><div class="tot big"><span>Total (pay at pickup)</span><span>'+money(T.t)+'</span></div></div><p style="margin-top:14px"><b>Pickup:</b> '+esc(document.getElementById('ploc').value)+' on '+new Date(pd.value+'T12:00').toLocaleDateString('en-CA',{weekday:'long',month:'long',day:'numeric'})+'<br><b>Name:</b> '+esc(document.getElementById('pname').value)+' · '+esc(document.getElementById('pphone').value)+'</p>';
+  cs=3;showCo();window.scrollTo(0,0);return}
+ document.getElementById('cooktext').textContent='Thanks, '+document.getElementById('pname').value+'! On the live site the shop would receive this cake order for '+new Date(pd.value+'T12:00').toLocaleDateString('en-CA',{month:'long',day:'numeric'})+'.';
+ cof.hidden=true;document.getElementById('cook').hidden=false;cart=[];renderCart();document.querySelectorAll('#steps div').forEach(function(x){x.className='done'});window.scrollTo(0,0)};
+var cf=document.getElementById('cform');cf.onsubmit=function(e){e.preventDefault();if(!req(['cn','ce','cm'],document.getElementById('cerr')))return;cf.hidden=true;document.getElementById('cok').hidden=false;cf.reset()};
+document.getElementById('cagain').onclick=function(){cf.hidden=false;document.getElementById('cok').hidden=true};
+var pages=[].slice.call(document.querySelectorAll('.page'));
+function route(){var n=location.hash.replace(/^#\/?/,'').split('?')[0]||'home';if(!document.querySelector('[data-page="'+n+'"]'))n='home';
+ pages.forEach(function(p){p.classList.toggle('on',p.dataset.page===n)});document.querySelectorAll('.links a').forEach(function(a){a.classList.toggle('on',(a.getAttribute('href').replace(/^#\/?/,'')||'home')===n)});
+ document.getElementById('links').classList.remove('open');closeAll();window.scrollTo(0,0);
+ if(n==='checkout'){if(!document.getElementById('cook').hidden&&cart.length){document.getElementById('cook').hidden=true}if(cart.length)document.getElementById('cook').hidden=true;cs=2;showCo()}}
+window.addEventListener('hashchange',route);document.getElementById('burger').onclick=function(){document.getElementById('links').classList.toggle('open')};
+renderCart();route();
+})();
+</script>
+</body>
+</html>

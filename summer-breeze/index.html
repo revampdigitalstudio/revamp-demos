@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<meta name="robots" content="noindex, nofollow">
+<title>Summer Breeze Appliance — Calgary Appliance Repair (Redesign Concept)</title>
+<meta name="description" content="Independent redesign concept for Summer Breeze Appliance Ltd., Calgary. Request in-home appliance repair in three steps.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#12343b;--ink2:#1d4a52;--coral:#c52d08;--coral2:#a92505;--sun:#ffd88a;--sand:#fff8ec;--mint:#e3f2ef;--mute:#5f7479;--line:#dfe8e6;--r:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"DM Sans",system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:700;line-height:1.1;margin:0 0 .5em;letter-spacing:-.015em}
+h1{font-size:clamp(36px,5.2vw,64px)}h2{font-size:clamp(28px,3.4vw,42px)}h3{font-size:22px}
+img{max-width:100%;display:block}a{color:var(--coral)}
+.concept{background:var(--sun);color:#4a3500;text-align:center;font-size:13px;padding:8px 14px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:40;background:#fff;box-shadow:0 1px 0 var(--line)}
+.nav{display:flex;align-items:center;gap:24px;height:74px}
+.brand{text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:10px}
+.brand .sun{width:38px;height:38px;border-radius:50%;background:radial-gradient(circle at 50% 60%,var(--sun) 0 40%,transparent 41%),conic-gradient(from 0deg,var(--coral) 0 10deg,transparent 10deg 30deg,var(--coral) 30deg 40deg,transparent 40deg 60deg,var(--coral) 60deg 70deg,transparent 70deg 90deg,var(--coral) 90deg 100deg,transparent 100deg 120deg,var(--coral) 120deg 130deg,transparent 130deg 150deg,var(--coral) 150deg 160deg,transparent 160deg 180deg,var(--coral) 180deg 190deg,transparent 190deg 210deg,var(--coral) 210deg 220deg,transparent 220deg 240deg,var(--coral) 240deg 250deg,transparent 250deg 270deg,var(--coral) 270deg 280deg,transparent 280deg 300deg,var(--coral) 300deg 310deg,transparent 310deg 330deg,var(--coral) 330deg 340deg,transparent 340deg)}
+.brand b{font:700 21px Fraunces;display:block;line-height:1}.brand small{font-size:12px;color:var(--mute);letter-spacing:.06em;text-transform:uppercase}
+.links{display:flex;gap:6px;margin-left:auto}
+.links a{text-decoration:none;color:var(--ink);font-weight:500;padding:8px 14px;border-radius:99px;white-space:nowrap}
+.links a.on,.links a:hover{background:var(--mint)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:99px;padding:14px 24px;font:700 15px "DM Sans";cursor:pointer;text-decoration:none;white-space:nowrap;transition:.15s}
+.btn.coral{background:var(--coral);color:#fff}.btn.coral:hover{background:var(--coral2)}
+.btn.soft{background:var(--mint);color:var(--ink)}
+.btn.out{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.tel{font-weight:700;color:var(--ink);text-decoration:none;white-space:nowrap}
+.burger{display:none;margin-left:auto;background:none;border:0;font-size:26px;color:var(--ink);cursor:pointer}
+.page{display:none}.page.on{display:block;animation:up .3s ease}@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1}}
+.hero{background:var(--sand);padding:56px 0 0;overflow:hidden}
+.hero .g{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end}
+.hero .copy{padding-bottom:64px}
+.hero p.lead{font-size:19px;color:var(--mute);max-width:520px}
+.badge{display:inline-flex;gap:10px;align-items:center;background:#fff;border-radius:99px;padding:8px 16px 8px 8px;font-weight:500;box-shadow:0 6px 18px rgba(18,52,59,.08);margin-bottom:20px}
+.badge b{background:var(--coral);color:#fff;border-radius:99px;padding:4px 10px;font-size:14px}
+.hero .ph{border-radius:var(--r) var(--r) 0 0;overflow:hidden;height:460px}
+.hero .ph img{width:100%;height:100%;object-fit:cover}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+section.pad{padding:80px 0}
+.lbl{font-weight:700;color:var(--coral);letter-spacing:.14em;text-transform:uppercase;font-size:12.5px;display:block;margin-bottom:10px}
+.picker{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.app{background:#fff;border:2px solid var(--line);border-radius:18px;padding:20px 10px;text-align:center;cursor:pointer;text-decoration:none;color:var(--ink);font-weight:700;transition:.15s;display:block}
+.app:hover,.app.sel{border-color:var(--coral);transform:translateY(-2px);box-shadow:0 10px 24px rgba(197,45,8,.1)}
+.app svg{width:44px;height:44px;margin:0 auto 10px;display:block;stroke:var(--ink);fill:none;stroke-width:1.6}
+.app input{position:absolute;opacity:0;width:1px;height:1px}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:s}
+.how div{background:var(--mint);border-radius:var(--r);padding:28px;position:relative}
+.how div:before{counter-increment:s;content:counter(s);font:700 54px Fraunces;color:#fff;-webkit-text-stroke:2px var(--ink2);position:absolute;right:20px;top:6px;opacity:.5}
+.how p{color:var(--mute);margin:0}
+.pricebox{background:var(--ink);color:#e5f0ee;border-radius:var(--r);padding:40px;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+.pricebox h2{color:#fff}.pricebox .big{font:700 64px Fraunces;color:var(--sun);line-height:1}
+.pricebox ul{margin:0;padding-left:20px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{border-radius:var(--r);overflow:hidden;background:#fff;border:1px solid var(--line)}
+.card .im{height:190px;overflow:hidden}.card .im img{width:100%;height:100%;object-fit:cover}
+.card .tx{padding:20px 22px}.card p{color:var(--mute);margin:0 0 14px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.about blockquote{font:500 26px/1.4 Fraunces;margin:0;color:var(--ink2);border-left:4px solid var(--sun);padding-left:22px}
+footer{background:var(--ink);color:#b6cbc8;padding:54px 0 40px;font-size:15px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+footer a{color:#fff}footer h4{color:#fff;font-family:Fraunces;font-size:18px;margin:0 0 10px}
+.credits{font-size:12px;color:#86a3a0;margin-top:30px;border-top:1px solid #23505a;padding-top:16px}.credits a{color:#b6cbc8}
+/* forms */
+.box{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:34px;box-shadow:0 20px 50px rgba(18,52,59,.06)}
+label{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
+input,select,textarea{width:100%;font:inherit;padding:13px 15px;border:2px solid var(--line);border-radius:14px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ink2)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}.row.one{grid-template-columns:1fr}
+.dots{display:flex;align-items:center;gap:10px;margin-bottom:26px;font-weight:700;font-size:14px;color:var(--mute)}
+.dots span{display:flex;align-items:center;gap:8px}.dots i{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--line);font-style:normal}
+.dots span.on{color:var(--ink)}.dots span.on i{background:var(--coral);color:#fff}.dots span.done i{background:var(--ink);color:#fff}
+.dots hr{flex:1;border:0;border-top:2px dashed var(--line);margin:0}
+.picker.form{grid-template-columns:repeat(3,1fr);margin-bottom:18px}
+.err{color:#b00020;font-size:14px;min-height:20px}
+.wnav{flex-wrap:wrap;display:flex;justify-content:space-between;gap:10px;margin-top:18px}
+.sum{background:var(--sand);border-radius:16px;padding:22px}
+.sum dl{display:grid;grid-template-columns:140px 1fr;gap:8px 14px;margin:0}.sum dt{color:var(--mute)}.sum dd{margin:0;font-weight:700}
+.fee{margin-top:16px;background:var(--mint);border-radius:14px;padding:14px 18px;font-weight:500}
+.done{text-align:center;padding:40px 16px}
+.done .ic{width:80px;height:80px;border-radius:50%;background:var(--sun);display:grid;place-items:center;margin:0 auto 18px;font-size:40px}
+.demo{display:inline-block;background:#fff1d0;color:#5b3d00;border-radius:12px;padding:8px 14px;font-weight:700;font-size:14px;margin:6px 0 14px}
+.muted{color:var(--mute);font-size:14px}
+.cgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:32px}
+.cinfo{background:var(--sand);border-radius:var(--r);padding:32px}
+.cinfo p{margin:0 0 18px}.cinfo a.big{font:700 26px Fraunces;color:var(--ink);text-decoration:none}
+.stick{display:none}
+@media (max-width:1000px){
+ .links{display:none;position:absolute;left:0;right:0;top:74px;background:#fff;flex-direction:column;padding:10px 16px 18px;box-shadow:0 10px 20px rgba(0,0,0,.06)}
+ .links.open{display:flex}.links a{padding:14px}
+ .burger{display:block}.tel,.nav>.btn{display:none}
+ .hero .g,.about,.cgrid,.pricebox{grid-template-columns:1fr}.hero .copy{padding-bottom:10px}.hero .ph{height:300px}
+ .picker{grid-template-columns:repeat(3,1fr)}.cards,.how{grid-template-columns:1fr 1fr}
+ .stick{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;gap:10px}.stick a{flex:1;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+ body{padding-bottom:80px}
+}
+@media (max-width:600px){
+ section.pad{padding:56px 0}.cards,.how,.row{grid-template-columns:1fr}
+ .picker,.picker.form{grid-template-columns:1fr 1fr}
+ .box{padding:22px}.pricebox{padding:28px}.pricebox .big{font-size:52px}
+ .sum dl{grid-template-columns:1fr}.dots{font-size:0}.dots i{font-size:14px}
+ footer .cols{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="concept">Independent redesign concept by Revamp Digital Studio — not the official website of Summer Breeze Appliance Ltd.</div>
+<header><div class="wrap nav">
+ <a class="brand" href="#/"><span class="sun" aria-hidden="true"></span><span><b>Summer Breeze</b><small>Appliance Ltd. · Calgary</small></span></a>
+ <nav class="links" id="links"><a href="#/">Home</a><a href="#/repairs">Repairs</a><a href="#/pricing">Pricing</a><a href="#/about">About</a><a href="#/contact">Contact</a></nav>
+ <a class="tel" href="tel:+14039901944">403-990-1944</a>
+ <a class="btn coral" href="#/book">Book a repair</a>
+ <button class="burger" id="burger" aria-label="Menu">☰</button>
+</div></header>
+<main>
+<section class="page" data-page="home">
+ <div class="hero"><div class="wrap g">
+  <div class="copy"><span class="badge"><b>From $165</b> In-home inspection</span>
+   <h1>Appliance acting up? We'll come to you.</h1>
+   <p class="lead">In-home appliance repair in Calgary by a local team that started in 2015. Tell us what's wrong and pick a time — it takes about a minute.</p>
+   <div class="ctas"><a class="btn coral" href="#/book">Book a repair</a><a class="btn out" href="tel:+14039901944">Call 403-990-1944</a></div></div>
+  <div class="ph"><img src="img/own/a1.jpg" alt="Bright kitchen with appliances"></div>
+ </div></div>
+ <section class="pad"><div class="wrap"><span class="lbl">Start here</span><h2>What needs fixing?</h2><p class="muted">Tap your appliance to start a booking request.</p>
+  <div class="picker" id="pick-home"></div></div></section>
+ <section class="pad" style="padding-top:0"><div class="wrap"><span class="lbl">How it works</span><h2>Three easy steps</h2>
+  <div class="how"><div><h3>Tell us the problem</h3><p>Pick the appliance and describe what it's doing.</p></div><div><h3>Choose a time</h3><p>Pick a preferred day and time window at your address.</p></div><div><h3>We confirm</h3><p>We call or email to confirm your visit.</p></div></div></div></section>
+ <section class="pad" style="padding-top:0"><div class="wrap"><div class="pricebox"><div><span class="lbl" style="color:var(--sun)">Up-front pricing</span><h2>In-home inspections start at $165.</h2><p>Parts and labour are extra and quoted once we've seen the problem.</p></div><div><div class="big">$165</div><p>starting inspection fee</p><a class="btn coral" href="#/book">Book an inspection</a></div></div></div></section>
+</section>
+
+<section class="page" data-page="repairs">
+ <section class="pad"><div class="wrap"><span class="lbl">Repairs</span><h1>Household appliance repair</h1><p class="muted" style="max-width:640px">Common household appliances shown below. <em>(Concept note: the current site doesn't list appliance types or brands — the final list would be confirmed with Summer Breeze.)</em></p>
+  <div class="cards" id="cards" style="margin-top:34px"></div></div></section>
+</section>
+
+<section class="page" data-page="pricing">
+ <section class="pad"><div class="wrap"><span class="lbl">Pricing</span><h1>Simple, up-front pricing</h1>
+  <div class="pricebox" style="margin-top:30px"><div><h2>In-home inspection</h2><ul><li>Technician visits your home</li><li>Diagnoses the problem</li><li>Quotes parts and labour before work goes ahead</li></ul></div><div><div class="big">$165</div><p>starting price · parts &amp; labour extra</p><a class="btn coral" href="#/book">Book now</a></div></div>
+  <p class="muted" style="margin-top:20px">Pricing from Summer Breeze's current website ("In home inspections start at $165… parts and labor extra").</p></div></section>
+</section>
+
+<section class="page" data-page="about">
+ <section class="pad"><div class="wrap about"><div><span class="lbl">About us</span><h1>Local, since 2015.</h1><blockquote>Summer Breeze was founded in 2015 with the intention of working seasonally, part time. It has since grown to support several families of our team. We thank the peoples of Calgary for their continued support.</blockquote></div>
+  <div class="ph" style="border-radius:var(--r);overflow:hidden"><img src="img/stock/kitchen-modern-1.jpg" alt="Modern kitchen with stainless appliances"></div></div></section>
+</section>
+
+<section class="page" data-page="contact">
+ <section class="pad"><div class="wrap cgrid">
+  <div class="cinfo"><span class="lbl">Contact</span><h2>Get in touch</h2>
+   <p>Phone<br><a class="big" href="tel:+14039901944">403-990-1944</a></p>
+   <p>Email<br><a class="big" style="font-size:20px" href="mailto:erica@sbappliance.ca">erica@sbappliance.ca</a></p>
+   <p>Address<br><b>918 16 Ave NW, Unit 20<br>Calgary, AB T2M 0K3</b><br><a href="https://www.google.com/maps/search/?api=1&query=918+16+Ave+NW+Unit+20+Calgary+AB+T2M+0K3" target="_blank" rel="noopener">Open in Google Maps</a></p>
+  </div>
+  <div><form class="box" id="cform" novalidate><h3>Send a message</h3>
+   <div class="row"><div><label for="cn">Name</label><input id="cn" required autocomplete="name"></div><div><label for="cp">Phone</label><input id="cp" type="tel" required autocomplete="tel"></div></div>
+   <div class="row one"><div><label for="ce">Email</label><input id="ce" type="email" required autocomplete="email"></div></div>
+   <div class="row one"><div><label for="cm">Message</label><textarea id="cm" rows="5" required></textarea></div></div>
+   <div class="err" id="cerr"></div><button class="btn coral" type="submit">Send message</button><p class="muted">Demo form — nothing is sent or stored.</p></form>
+   <div class="box done" id="cok" hidden><div class="ic">☀️</div><h3>Thanks — got it (demo)</h3><span class="demo">Demo only — nothing was sent or stored.</span><p class="muted">On the live site this would reach Summer Breeze directly.</p><button class="btn soft" id="cagain">Send another</button></div></div>
+ </div></section>
+</section>
+
+<section class="page" data-page="book">
+ <section class="pad" style="background:var(--sand)"><div class="wrap" style="max-width:860px"><span class="lbl">Book a repair</span><h1>Book in 3 steps</h1>
+  <form class="box" id="bform" novalidate>
+   <div class="dots" id="dots"><span data-s="1"><i>1</i>Appliance</span><hr><span data-s="2"><i>2</i>Time &amp; place</span><hr><span data-s="3"><i>3</i>Confirm</span></div>
+   <div data-step="1"><h3>Which appliance?</h3><div class="picker form" id="pick-form"></div>
+    <div class="row"><div><label for="bbrand">Brand / model (optional)</label><input id="bbrand" placeholder="e.g. as shown on the label"></div><div><label for="bage">Approx. age (optional)</label><select id="bage"><option>Not sure</option><option>Under 5 years</option><option>5–10 years</option><option>Over 10 years</option></select></div></div>
+    <div class="row one"><div><label for="bprob">What's it doing?</label><textarea id="bprob" rows="3" required placeholder="e.g. Not cooling, leaking, won't spin, error code…"></textarea></div></div></div>
+   <div data-step="2" hidden><h3>When and where?</h3>
+    <div class="row"><div><label for="bdate">Preferred day</label><input id="bdate" type="date" required></div><div><label for="bwin">Time window</label><select id="bwin" required><option value="">Choose…</option><option>Morning</option><option>Midday</option><option>Afternoon</option></select></div></div>
+    <div class="row one"><div><label for="baddr">Address</label><input id="baddr" required autocomplete="street-address" placeholder="Street address, Calgary"></div></div>
+    <div class="row"><div><label for="bname">Name</label><input id="bname" required autocomplete="name"></div><div><label for="bphone">Phone</label><input id="bphone" type="tel" required autocomplete="tel"></div></div>
+    <div class="row one"><div><label for="bemail">Email (optional)</label><input id="bemail" type="email" autocomplete="email"></div></div></div>
+   <div data-step="3" hidden><h3>Confirm your request</h3><div class="sum" id="bsum"></div><div class="fee">💡 In-home inspection from <b>$165</b>. Parts &amp; labour extra — quoted before any work.</div></div>
+   <div class="err" id="berr"></div>
+   <div class="wnav"><button type="button" class="btn soft" id="bback" style="visibility:hidden">← Back</button><button class="btn coral" id="bnext" type="submit">Continue →</button></div>
+  </form>
+  <div class="box done" id="bok" hidden><div class="ic">✓</div><h2>Request received (demo)</h2><span class="demo">Demo only — no appointment was booked and nothing was sent or stored.</span><p id="boktext" class="muted"></p><a class="btn coral" href="#/">Back to home</a></div>
+ </div></section>
+</section>
+</main>
+<footer><div class="wrap"><div class="cols">
+ <div><h4>Summer Breeze Appliance Ltd.</h4><p>In-home appliance repair in Calgary since 2015.</p></div>
+ <div><h4>Visit</h4><p>918 16 Ave NW, Unit 20<br>Calgary, AB T2M 0K3</p></div>
+ <div><h4>Call or email</h4><p><a href="tel:+14039901944">403-990-1944</a><br><a href="mailto:erica@sbappliance.ca">erica@sbappliance.ca</a></p></div>
+</div><div class="credits">Independent redesign concept by Revamp Digital Studio — not the official website of Summer Breeze Appliance Ltd. All forms are demonstrations; nothing is sent or stored. Kitchen hero photo from Summer Breeze's current website. <!--CREDITS-->Stock photos via Openverse: "Clothes dryer P1040954" by Franklin Heijnen (CC BY-SA 2.0, <a href="https://commons.wikimedia.org/w/index.php?curid=3159392" target="_blank" rel="noopener">source</a>); "Dishwasher with dishes" by No machine-readable author provided. Piotrus assumed (based on copyright claims). (CC BY-SA 3.0, <a href="https://commons.wikimedia.org/w/index.php?curid=1578068" target="_blank" rel="noopener">source</a>); "File:Modern kitchen gnangarra.JPG" by User:Gnangarra (CC BY 2.5, <a href="https://commons.wikimedia.org/w/index.php?curid=9513126" target="_blank" rel="noopener">source</a>); "Oven.agr" by ArnoldReinhold (CC BY-SA 3.0, <a href="https://commons.wikimedia.org/w/index.php?curid=251603" target="_blank" rel="noopener">source</a>); "Food into a refrigerator - 20111002" by Bretwa (CC0, <a href="https://commons.wikimedia.org/w/index.php?curid=30575407" target="_blank" rel="noopener">source</a>); "File:Japanese washing machine - Denryokukan.jpg" by Peter Van den Bossche from Mechelen, Belgium (CC BY-SA 2.0, <a href="https://commons.wikimedia.org/w/index.php?curid=9496734" target="_blank" rel="noopener">source</a>).<!--/CREDITS--></div></div></footer>
+<div class="stick"><a class="btn out" href="tel:+14039901944">📞 Call</a><a class="btn coral" href="#/book">Book a repair</a></div>
+<script>
+(function(){
+var IC={fridge:'<rect x="6" y="2" width="12" height="20" rx="2"/><path d="M6 9h12M9 5v2M9 12v3"/>',washer:'<rect x="4" y="2" width="16" height="20" rx="2"/><circle cx="12" cy="13" r="5"/><path d="M7 5h3"/>',dryer:'<rect x="4" y="2" width="16" height="20" rx="2"/><circle cx="12" cy="13" r="5"/><path d="M10 12c1-1 3 1 4 0"/><path d="M7 5h1M10 5h1"/>',dish:'<rect x="4" y="2" width="16" height="20" rx="2"/><path d="M4 7h16M8 11v7M12 11v7M16 11v7"/>',range:'<rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="9" cy="7" r="1.5"/><circle cx="15" cy="7" r="1.5"/><rect x="7" y="11" width="10" height="7" rx="1"/>',other:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/>'};
+var AP=[["fridge","Fridge / freezer","img/stock/refrigerator-0.jpg","Not cooling, frost build-up, leaks or noisy compressors."],["washer","Washer","img/stock/washing-machine-0.jpg","Won't spin or drain, leaking, or stopping mid-cycle."],["dryer","Dryer","img/stock/clothes-dryer-0.jpg","Not heating, taking too long or making noise."],["dish","Dishwasher","img/stock/dishwasher-0.jpg","Not cleaning, not draining or leaking onto the floor."],["range","Range / oven","img/stock/kitchen-range-oven-0.jpg","Burners or oven not heating, uneven cooking."],["other","Something else","img/stock/kitchen-modern-1.jpg","Not sure? Describe it and we'll let you know."]];
+function ico(k){return '<svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">'+IC[k]+'</svg>'}
+document.getElementById('pick-home').innerHTML=AP.map(function(a){return '<a class="app" href="#/book?app='+a[0]+'">'+ico(a[0])+a[1]+'</a>'}).join('');
+document.getElementById('pick-form').innerHTML=AP.map(function(a){return '<label class="app" data-id="'+a[0]+'"><input type="radio" name="app" value="'+a[0]+'">'+ico(a[0])+a[1]+'</label>'}).join('');
+document.getElementById('cards').innerHTML=AP.map(function(a){return '<div class="card"><div class="im"><img src="'+a[2]+'" alt="'+a[1]+'" loading="lazy"></div><div class="tx"><h3>'+a[1]+'</h3><p>'+a[3]+'</p><a class="btn soft" href="#/book?app='+a[0]+'">Book this repair</a></div></div>'}).join('');
+var pages=[].slice.call(document.querySelectorAll('.page')),bf=document.getElementById('bform'),step=1;
+function route(){var h=location.hash.replace(/^#\/?/,'').split('?'),n=h[0]||'home',pr=new URLSearchParams(h[1]||'');if(!document.querySelector('[data-page="'+n+'"]'))n='home';
+ pages.forEach(function(p){p.classList.toggle('on',p.dataset.page===n)});document.querySelectorAll('.links a').forEach(function(a){a.classList.toggle('on',(a.getAttribute('href').replace(/^#\/?/,'')||'home')===n)});
+ document.getElementById('links').classList.remove('open');window.scrollTo(0,0);if(n==='book')reset(pr.get('app'))}
+window.addEventListener('hashchange',route);document.getElementById('burger').onclick=function(){document.getElementById('links').classList.toggle('open')};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function req(ids,err){for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(!el.value.trim()){err.textContent='Please fill in: '+el.labels[0].textContent;el.focus();return false}if(el.type==='email'&&el.value&&!/^\S+@\S+\.\S+$/.test(el.value)){err.textContent='Please check the email address.';el.focus();return false}}err.textContent='';return true}
+var cf=document.getElementById('cform');cf.onsubmit=function(e){e.preventDefault();if(!req(['cn','cp','ce','cm'],document.getElementById('cerr')))return;cf.hidden=true;document.getElementById('cok').hidden=false;cf.reset()};
+document.getElementById('cagain').onclick=function(){cf.hidden=false;document.getElementById('cok').hidden=true};
+var d=document.getElementById('bdate'),t=new Date();t.setDate(t.getDate()+1);d.min=t.toISOString().slice(0,10);
+bf.addEventListener('change',function(e){if(e.target.name==='app')document.querySelectorAll('#pick-form .app').forEach(function(x){x.classList.toggle('sel',x.dataset.id===e.target.value)})});
+function show(){document.querySelectorAll('#bform [data-step]').forEach(function(s){s.hidden=+s.dataset.step!==step});document.querySelectorAll('#dots span').forEach(function(x){var s=+x.dataset.s;x.className=s===step?'on':s<step?'done':''});
+ document.getElementById('bback').style.visibility=step>1?'visible':'hidden';document.getElementById('bnext').textContent=step===3?'Confirm request':'Continue →';document.getElementById('berr').textContent=''}
+function reset(a){step=1;bf.reset();bf.hidden=false;document.getElementById('bok').hidden=true;document.querySelectorAll('#pick-form .app').forEach(function(x){x.classList.remove('sel')});
+ if(a){var r=bf.querySelector('input[name=app][value="'+a+'"]');if(r){r.checked=true;r.parentNode.classList.add('sel')}}show()}
+document.getElementById('bback').onclick=function(){step--;show()};
+bf.onsubmit=function(e){e.preventDefault();var err=document.getElementById('berr');
+ if(step===1){if(!bf.querySelector('input[name=app]:checked')){err.textContent='Please pick an appliance.';return}if(!req(['bprob'],err))return}
+ if(step===2){if(!req(['bdate','bwin','baddr','bname','bphone'],err))return;var em=document.getElementById('bemail');if(em.value&&!/^\S+@\S+\.\S+$/.test(em.value)){err.textContent='Please check the email address.';return}
+  var a=AP.filter(function(x){return x[0]===bf.querySelector('input[name=app]:checked').value})[0];
+  document.getElementById('bsum').innerHTML='<dl><dt>Appliance</dt><dd>'+a[1]+(document.getElementById('bbrand').value?' · '+esc(document.getElementById('bbrand').value):'')+'</dd><dt>Problem</dt><dd>'+esc(document.getElementById('bprob').value)+'</dd><dt>When</dt><dd>'+new Date(d.value+'T12:00').toLocaleDateString('en-CA',{weekday:'long',month:'long',day:'numeric'})+' · '+esc(document.getElementById('bwin').value)+'</dd><dt>Address</dt><dd>'+esc(document.getElementById('baddr').value)+'</dd><dt>Contact</dt><dd>'+esc(document.getElementById('bname').value)+' · '+esc(document.getElementById('bphone').value)+'</dd></dl>'}
+ if(step<3){step++;show();window.scrollTo(0,0);return}
+ document.getElementById('boktext').textContent='On the live site, Summer Breeze would get this request and contact '+document.getElementById('bname').value+' to confirm the visit.';
+ bf.hidden=true;document.getElementById('bok').hidden=false;window.scrollTo(0,0)};
+route();
+})();
+</script>
+</body>
+</html>
