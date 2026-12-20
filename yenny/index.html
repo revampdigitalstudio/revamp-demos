@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<meta name="robots" content="noindex, nofollow">
+<title>Yenny Delights — Calgary (Redesign Concept)</title>
+<meta name="description" content="Independent redesign concept for Yenny Delights, Calgary. Afro Caribbean restaurant with online ordering for pickup and delivery.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--ink:#1b1b1b;--mute:#5f6470;--line:#e4e4e7;--pri:#222;--pri2:#444;--acc:#b8860b;--soft:#f6f4ef;--soft2:#efece4;--onpri:#fff;--ok:#1f8a4c;--r:16px;--hf:'Playfair Display',Georgia,serif;--bf:'Inter',system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--bf);color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:var(--hf);line-height:1.15;margin:0 0 .5em;letter-spacing:-.01em}
+a{color:var(--acc)}img{max-width:100%;display:block}
+.concept{background:#fff4d6;color:#5a4300;font-size:13px;text-align:center;padding:8px 14px;border-bottom:1px solid #f0dc9c}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+header.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:18px;height:76px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand img{height:52px;width:auto;max-width:190px;object-fit:contain}
+.brand .bt{font:700 20px var(--hf)}
+.links{display:flex;gap:2px;margin-left:auto}
+.links a{white-space:nowrap;color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;padding:8px 12px;border-radius:10px}
+.links a:hover,.links a.on{background:var(--soft);color:var(--pri)}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:13px 22px;font:600 15px var(--bf);cursor:pointer;text-decoration:none;transition:.15s}
+.btn.pri{background:var(--pri);color:var(--onpri)}.btn.pri:hover{background:var(--pri2)}
+.btn.acc{background:var(--acc);color:#fff}
+.btn.ghost{background:transparent;color:var(--pri);border:2px solid var(--pri)}
+.btn.light{background:#fff;color:var(--pri)}
+.btn.sm{padding:8px 14px;font-size:14px}
+.callpill{font-weight:600;color:var(--pri);text-decoration:none;white-space:nowrap}
+.burger{display:none;margin-left:auto;background:none;border:0;font-size:26px;cursor:pointer;color:var(--pri)}
+.cartbtn{white-space:nowrap;border:0;border-radius:999px;background:var(--pri);color:var(--onpri);font:600 15px var(--bf);padding:10px 16px;cursor:pointer}
+.cartbtn b{display:inline-block;min-width:22px;padding:0 6px;border-radius:999px;background:var(--acc);color:#fff;margin-left:4px}
+.page{display:none}.page.on{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1}}
+.hero{background:var(--pri);color:#fff;padding:64px 0 72px;overflow:hidden;position:relative}
+.hero .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;position:relative}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);padding:6px 12px;border-radius:999px;font-size:13px;margin-bottom:18px}
+.hero h1{font-size:clamp(34px,5vw,58px);font-weight:700}
+.hero h1 span{color:var(--hl,#f2c14e)}
+.hero p.lead{font-size:18px;color:rgba(255,255,255,.84);max-width:560px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.hero .ctas .btn.ghost{color:#fff;border-color:rgba(255,255,255,.55)}
+.herofig{margin:0;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.35);background:#fff}
+.herofig img{width:100%;height:440px;object-fit:cover}
+.herofig figcaption{font-size:12.5px;color:var(--mute);padding:8px 14px}
+.facts{display:flex;gap:26px;margin-top:30px;flex-wrap:wrap;color:rgba(255,255,255,.82);font-size:14px}
+.facts div b{display:block;color:#fff;font:700 17px var(--hf)}
+section.block{padding:72px 0}
+.sec-head{max-width:740px;margin-bottom:34px}
+.sec-head p{color:var(--mute);font-size:17px}
+.kicker{color:var(--acc);font-weight:600;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px;font-family:var(--bf)}
+.band{background:var(--soft)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{border:1px solid var(--line);border-radius:var(--r);padding:26px;background:#fff}
+.card h3{font-size:20px}.card p{color:var(--mute);margin:0 0 10px}
+.card .img{margin:-26px -26px 18px;border-radius:var(--r) var(--r) 0 0;overflow:hidden}
+.card .img img{width:100%;height:190px;object-fit:cover}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc .card{transition:.15s;display:flex;flex-direction:column}.svc .card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(0,0,0,.08)}
+.ico{width:48px;height:48px;border-radius:12px;background:var(--soft2);display:grid;place-items:center;margin-bottom:14px;font-size:24px}
+.price{font:700 40px var(--hf);color:var(--pri)}.price small{font:500 15px var(--bf);color:var(--mute)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.split figure{margin:0;border-radius:20px;overflow:hidden}.split figure img{width:100%;height:420px;object-fit:cover}
+.cta-band{background:var(--pri);color:#fff;border-radius:24px;padding:44px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.cta-band h2{margin:0;font-size:30px}.cta-band p{margin:.4em 0 0;color:rgba(255,255,255,.8)}
+.cta-band .btn.ghost{color:#fff;border-color:#fff}
+.checks{list-style:none;padding:0;margin:14px 0 18px}
+.checks li{padding:5px 0 5px 28px;position:relative}
+.checks li:before{content:"✓";position:absolute;left:0;top:4px;color:var(--ok);font-weight:700}
+.fine{font-size:13px;color:var(--mute);margin-top:18px}
+.tbc{display:inline-block;background:#fff4d6;color:#5a4300;border-radius:8px;padding:2px 8px;font-size:12.5px;font-weight:600}
+footer{background:var(--pri);color:rgba(255,255,255,.75);padding:48px 0 96px;margin-top:40px;font-size:14.5px}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+footer a{color:#fff;text-decoration:none}
+footer h4{color:#fff;font-size:15px;font-family:var(--bf)}
+footer img.flogo{height:60px;background:#fff;border-radius:10px;padding:6px;margin-bottom:12px}
+.credits{font-size:12px;opacity:.8;margin-top:28px;border-top:1px solid rgba(255,255,255,.14);padding-top:16px}
+label{display:block;font-weight:600;font-size:14px;margin:0 0 6px}
+input,select,textarea{width:100%;font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--pri2);box-shadow:0 0 0 3px rgba(0,0,0,.08)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}.row.one{grid-template-columns:1fr}.row.three{grid-template-columns:1fr 1fr 1fr}
+.err{color:#b00020;font-size:13.5px;min-height:18px}
+.wizard{max-width:860px;margin:0 auto}
+.prog{display:flex;gap:10px;margin-bottom:26px}
+.prog div{flex:1;padding:10px 12px;border-radius:12px;background:#f1f2f4;color:var(--mute);font-size:14px;font-weight:600}
+.prog div.on{background:var(--pri);color:var(--onpri)}.prog div.done{background:#dcf3e5;color:#0f5a30}
+.choice{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:20px}
+.choice.three{grid-template-columns:repeat(3,1fr)}
+.opt{border:2px solid var(--line);border-radius:14px;padding:16px;cursor:pointer;display:block;font-weight:400}
+.opt input{width:auto;margin-right:8px}
+.opt.sel{border-color:var(--acc);background:var(--soft)}
+.opt b{font:700 17px var(--hf);display:block}.opt small{color:var(--mute)}
+.opt .p{font:700 22px var(--hf);color:var(--pri);display:block;margin-top:4px}
+.addons{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.addons label{font-weight:500;display:flex;gap:10px;align-items:center;border:1.5px solid var(--line);border-radius:12px;padding:12px;cursor:pointer}
+.addons input{width:auto}
+.wnav{flex-wrap:wrap;display:flex;justify-content:space-between;align-items:center;margin-top:22px;gap:12px}
+.summary{background:var(--soft);border-radius:14px;padding:20px;border:1px solid var(--line)}
+.summary dl,.rev dl{display:grid;grid-template-columns:170px 1fr;gap:8px 14px;margin:0}.summary dt,.rev dt{color:var(--mute)}.summary dd,.rev dd{margin:0;font-weight:500}
+.success{text-align:center;padding:30px 10px}
+.success .tick{width:72px;height:72px;border-radius:50%;background:var(--ok);color:#fff;font-size:38px;display:grid;place-items:center;margin:0 auto 16px}
+.demo-note{display:inline-block;background:#fff4d6;color:#5a4300;border-radius:10px;padding:8px 14px;font-size:14px;font-weight:600;margin:6px 0 14px}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px}
+.contact-list p{margin:0 0 14px}.contact-list a{font-weight:600;color:var(--pri);text-decoration:none;font-size:18px}
+.callbar{display:none}
+/* menu / ordering */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.tabs button{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;font:600 14px var(--bf);cursor:pointer;color:var(--ink)}
+.tabs button.on{background:var(--pri);color:var(--onpri);border-color:var(--pri)}
+.mlayout{display:grid;grid-template-columns:1fr 320px;gap:28px;align-items:start}
+.mitems{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.mi{display:flex;gap:14px;border:1px solid var(--line);border-radius:14px;padding:12px;background:#fff;align-items:center}
+.mi img{width:92px;height:92px;border-radius:10px;object-fit:cover;flex:none;background:var(--soft)}
+.mi .noimg{width:92px;height:92px;border-radius:10px;flex:none;background:var(--soft2);display:grid;place-items:center;font-size:30px}
+.mi .t{flex:1;min-width:0}.mi h3{font-size:17px;margin:0 0 2px}.mi p{margin:0;color:var(--mute);font-size:13.5px}
+.mi .pr{font-weight:700;color:var(--pri);margin-top:4px}
+.mi.na{opacity:.6}
+.side{position:sticky;top:96px;border:1px solid var(--line);border-radius:16px;padding:20px;background:#fff}
+.side h3{margin-top:0}
+.ci{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:14.5px}
+.ci small{display:block;color:var(--mute)}
+.ci .rm{border:0;background:none;color:#b00020;cursor:pointer;font-size:13px}
+.tot{display:flex;justify-content:space-between;padding:6px 0}.tot.big{font-weight:700;font-size:18px;border-top:2px solid var(--ink);margin-top:6px;padding-top:10px}
+.qty{display:inline-flex;align-items:center;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+.qty button{border:0;background:var(--soft);width:34px;height:34px;font-size:18px;cursor:pointer}
+.qty span{min-width:30px;text-align:center;font-weight:600}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:80;display:none;align-items:center;justify-content:center;padding:16px}
+.modal.on{display:flex}
+.modal .box{background:#fff;border-radius:18px;max-width:520px;width:100%;max-height:92vh;overflow:auto;padding:24px;position:relative}
+.modal .x{position:absolute;top:10px;right:12px;border:0;background:none;font-size:26px;cursor:pointer}
+.grp{margin:14px 0}.grp h4{font:600 14px var(--bf);margin:0 0 8px}
+.grp label{font-weight:500;display:flex;gap:10px;align-items:center;border:1.5px solid var(--line);border-radius:10px;padding:9px 12px;margin-bottom:6px;cursor:pointer}
+.grp input{width:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(400px,100%);background:#fff;z-index:90;transform:translateX(105%);transition:.25s;box-shadow:-20px 0 40px rgba(0,0,0,.2);display:flex;flex-direction:column}
+.drawer.on{transform:none}
+.drawer .dh{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;border-bottom:1px solid var(--line)}
+.drawer .db{flex:1;overflow:auto;padding:10px 20px}.drawer .df{padding:16px 20px;border-top:1px solid var(--line)}
+.shade{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:85;display:none}.shade.on{display:block}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gal img{width:100%;height:200px;object-fit:cover;border-radius:14px}
+.quote{border-left:4px solid var(--acc);padding:6px 0 6px 18px;font-style:italic;color:var(--ink)}
+.quote cite{display:block;font-style:normal;color:var(--mute);font-size:14px;margin-top:6px}
+@media (max-width:1060px){
+ .links{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;flex-direction:column;padding:12px;border-bottom:1px solid var(--line)}
+ .links.open{display:flex}.links a{padding:14px}
+ .burger{display:block}.callpill,.nav>.btn{display:none}
+ .hero .grid,.split,.grid2,.contact-grid,.mlayout{grid-template-columns:1fr}
+ .svc,.grid3,.grid4{grid-template-columns:1fr 1fr}
+ .side{position:static}
+ .gal{grid-template-columns:1fr 1fr}
+ .callbar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:50;background:#fff;border-top:1px solid var(--line);padding:10px 12px;gap:10px}
+ .callbar a,.callbar button{flex:1}
+ body{padding-bottom:84px}
+}
+@media (max-width:640px){
+ .svc,.grid3,.grid4,.choice,.choice.three,.addons,.row,.row.three,.mitems{grid-template-columns:1fr}
+ .hero{padding:40px 0 48px}
+ .herofig img{height:280px}
+ section.block{padding:50px 0}
+ .cta-band{padding:28px}
+ .prog div{font-size:12px;padding:8px 6px}
+ .summary dl,.rev dl{grid-template-columns:1fr}.summary dt,.rev dt{margin-top:6px}
+ footer .cols{grid-template-columns:1fr}
+ .brand img{height:44px}
+}
+
+:root{--pri:#1f1a17;--pri2:#3a302a;--acc:#e8731a;--soft:#fdf4ec;--soft2:#f9e6d4;--hl:#ffa14d} .btn.acc{background:#e8731a}
+</style>
+</head>
+<body>
+<div class="concept">Independent redesign concept by <b>Revamp Digital Studio</b> — not the official website of Yenny Delights.</div>
+<header class="top"><div class="wrap nav">
+ <a class="brand" href="#/" data-nav><img src="img/own/logo.png" alt="Yenny Delights logo"></a>
+ <nav class="links" id="links"><a href="#/" data-nav>Home</a><a href="#/menu" data-nav>Menu & Order</a><a href="#/contact" data-nav>Contact</a></nav>
+ <button class="cartbtn" id="cartbtn">Order <b id="ccount">0</b></button>
+ <a class="callpill" href="tel:+14038805731">📞 403-880-5731</a>
+ 
+ <button class="burger" id="burger" aria-label="Open menu">☰</button>
+</div></header>
+<main>
+
+<section class="page" data-page="home">
+ <div class="hero"><div class="wrap grid">
+  <div>
+   <span class="eyebrow">Afro Caribbean restaurant · 81, 3131 27 St NE, Calgary</span>
+   <h1>Made fresh &amp; <span>full of flavours.</span></h1>
+   <p class="lead">Yenny Delights offers delicious dining, takeout and delivery within Calgary, led by Executive Chef Toyin Adepoju. Authentic African dishes and a variety of other cuisines, in a classy and serene environment.</p>
+   <div class="ctas"><a class="btn acc" href="#/menu" data-nav>Order online →</a><a class="btn ghost" href="#/menu" data-nav>View menu</a></div>
+   <div class="facts"><div><b>Tue–Sat</b>12pm – 7pm</div><div><b>Sunday</b>12pm – 6pm · Monday closed</div><div><b>Takeout</b>&amp; delivery in Calgary</div></div>
+  </div>
+  <figure class="herofig"><img src="img/own/hero.jpg" alt="Yenny Delights takeout box"><figcaption>Photo from Yenny Delights' current website</figcaption></figure>
+ </div></div>
+
+ <section class="block"><div class="wrap">
+  <div class="sec-head"><div class="kicker">From the menu</div><h2>Favourites</h2></div>
+  <div class="grid4" id="favs"></div>
+  <p style="margin-top:24px"><a class="btn pri" href="#/menu" data-nav>See the full menu &amp; order</a></p>
+ </div></section>
+
+ <section class="block band"><div class="wrap">
+  <div class="sec-head"><div class="kicker">Why us?</div><h2>Quality, price and ambiance</h2></div>
+  <div class="grid3">
+   <div class="card"><h3>Quality</h3><p>Known for its modern interpretation of classic dishes and its insistence on only using high quality fresh ingredients.</p></div>
+   <div class="card"><h3>Best price</h3><p>Fine dining doesn't have to burn a hole in your pocket — the true taste of Afro Caribbean right here in Calgary.</p></div>
+   <div class="card"><h3>Ambiance</h3><p>If you are a first timer to an Afro Caribbean restaurant, we will be happy to assist you in choosing the right food for your palate.</p></div>
+  </div>
+ </div></section>
+
+ <section class="block"><div class="wrap"><div class="sec-head"><div class="kicker">Testimonials</div><h2>What people are saying</h2></div><div class="grid2" id="revs"></div>
+  <p class="fine">Testimonials as shown on yennydelights.com.</p></div></section>
+</section>
+
+<section class="page" data-page="menu">
+ <section class="block" style="padding-bottom:30px"><div class="wrap">
+  <div class="sec-head" style="margin-bottom:18px"><div class="kicker">Our menu</div><h1>Order for pickup or delivery</h1><p>Prices as listed on yennydelights.com/menu. Items marked "Not available" on the current menu can't be ordered here.</p></div>
+  <div class="tabs" id="otabs"></div>
+ </div></section>
+ <div class="wrap mlayout" style="padding-bottom:60px"><div class="mitems" id="omenu"></div>
+  <aside class="side"><h3>Your order</h3><div id="sideItems"></div><div id="sideTot"></div><a class="btn pri" style="width:100%;margin-top:12px" href="#/checkout" id="sideGo">Checkout →</a><p class="fine">Demo only — no order is placed and no payment is taken.</p></aside></div>
+</section>
+
+<section class="page" data-page="checkout">
+ <section class="block"><div class="wrap wizard">
+  <div class="sec-head"><div class="kicker">Checkout</div><h1>Finish your order</h1></div>
+  <div id="co-empty" class="card" style="display:none"><h3>Your order is empty</h3><p>Add something from the menu first.</p><a class="btn pri" href="#/menu" data-nav>Open the menu</a></div>
+  <form id="coform" class="card" novalidate>
+   <div class="prog" id="coprog"><div data-s="1">1 · Your order</div><div data-s="2">2 · Pickup / delivery</div><div data-s="3">3 · Review</div></div>
+   <div data-step="1"><div id="coItems"></div><div id="coTot"></div><p style="margin-top:12px"><a href="#/menu" data-nav>← Add more items</a></p></div>
+   <div data-step="2" style="display:none">
+    <label>Pickup or delivery</label>
+    <div class="choice"><label class="opt sel"><input type="radio" name="mode" value="Pickup" checked><b>Pickup</b><small>81, 3131 27 St NE, Calgary</small></label>
+     <label class="opt"><input type="radio" name="mode" value="Delivery"><b>Delivery</b><small>Within Calgary · delivery fee confirmed by the restaurant</small></label></div>
+    <div class="row one" id="addrRow" style="display:none"><div><label for="o-addr">Delivery address *</label><input id="o-addr" placeholder="Street address, Calgary"></div></div>
+    <div class="row"><div><label for="o-name">Name *</label><input id="o-name" required autocomplete="name"></div><div><label for="o-phone">Phone *</label><input id="o-phone" type="tel" required autocomplete="tel"></div></div>
+    <div class="row"><div><label for="o-day">Day *</label><select id="o-day"><option value="">Choose…</option></select></div><div><label for="o-time">Time *</label><select id="o-time"><option value="">Choose…</option></select></div></div>
+    <div class="row one"><div><label for="o-notes">Notes (optional)</label><input id="o-notes" placeholder="Allergies, spice level, etc."></div></div>
+    <p class="fine">Hours: Tuesday – Saturday 12pm – 7pm, Sunday 12pm – 6pm, closed Monday.</p>
+   </div>
+   <div data-step="3" style="display:none"><div class="summary rev" id="rev"></div></div>
+   <div class="wnav"><button type="button" class="btn ghost" id="coback">Back</button><span class="err" id="coerr"></span><button type="submit" class="btn pri" id="conext">Continue</button></div>
+  </form>
+  <div id="cook" class="card success" style="display:none"><div class="tick">✓</div><h2>Order confirmed</h2><span class="demo-note">Demo only — no order placed, no payment taken.</span><p id="cooktext"></p><a class="btn ghost" href="#/menu" data-nav id="coagain">Start a new order</a></div>
+ </div></section>
+</section>
+
+<section class="page" data-page="contact">
+ <section class="block"><div class="wrap contact-grid">
+  <div class="contact-list">
+   <div class="kicker">Contact</div><h1>Get in touch</h1>
+   <p>Head Chef<br><b>Toyin Adepoju</b></p>
+   <p>Address<br><b>81, 3131 27 St NE, Calgary, AB</b></p>
+   <p>Phone<br><a href="tel:+14038805731">403-880-5731</a></p>
+   <p>Email<br><a href="mailto:yennydelight@yennydelights.com">yennydelight@yennydelights.com</a></p>
+   <p>Hours<br><b>Monday: Closed</b><br><b>Tuesday – Saturday: 12pm – 7pm</b><br><b>Sunday: 12pm – 6pm</b></p>
+  </div>
+  <form id="contact" class="card" novalidate>
+   <h3>Send a message</h3>
+   <div class="row"><div><label for="c-name">Name</label><input id="c-name" required autocomplete="name"></div><div><label for="c-phone">Phone</label><input id="c-phone" type="tel" autocomplete="tel"></div></div>
+   <div class="row one"><div><label for="c-email">Email</label><input id="c-email" type="email" required autocomplete="email"></div></div>
+   <div class="row one"><div><label for="c-msg">Your message</label><textarea id="c-msg" rows="5" required></textarea></div></div>
+   <div class="err" id="c-err"></div>
+   <button class="btn pri" type="submit">Send message</button>
+   <p class="fine">Demo form — nothing is sent or stored.</p>
+  </form>
+  <div id="contact-ok" class="card success" style="display:none"><div class="tick">✓</div><h3>Thanks for your message</h3><span class="demo-note">Demo only — nothing was sent or stored.</span></div>
+ </div></section>
+</section>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="box"><button class="x" id="mx" aria-label="Close">×</button><h2 id="mname"></h2><p id="mdesc" style="color:var(--mute)"></p><div id="mgroups"></div>
+ <div class="wnav"><div class="qty"><button type="button" id="qm" aria-label="Decrease quantity">−</button><span id="mq">1</span><button type="button" id="qp" aria-label="Increase quantity">+</button></div><button class="btn pri" id="madd">Add to order</button></div><div class="err" id="merr"></div></div></div>
+
+</main>
+<footer><div class="wrap"><div class="cols">
+ <div><img class="flogo" src="img/own/logo.png" alt="Yenny Delights"><p>Afro Caribbean restaurant — dining, takeout and delivery in Calgary.</p></div>
+ <div><h4>Visit</h4><p>81, 3131 27 St NE, Calgary, AB<br><a href="tel:+14038805731">403-880-5731</a><br><a href="mailto:yennydelight@yennydelights.com">yennydelight@yennydelights.com</a></p></div>
+ <div><h4>Explore</h4><p><a href="#/menu">Menu &amp; order</a><br><a href="#/contact">Contact</a><br><a href="compare.html">Before &amp; after</a></p></div>
+</div><div class="credits">Independent redesign concept by Revamp Digital Studio — not the official website of Yenny Delights. Content and photos from yennydelights.com. Demo orders do not send, store or charge anything.</div></div></footer>
+<div class="callbar"><a class="btn ghost" href="tel:+14038805731">📞 Call</a><a class="btn pri" href="#/menu" data-nav>Order</a></div>
+<script>
+var PAGES=['','menu','checkout','contact'];
+
+// ---- shared runtime ----
+var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function money(n){return '$'+n.toFixed(2)}
+function route(){var h=location.hash.replace(/^#\/?/,'').split('?')[0];if(!PAGES.includes(h))h='';
+ $$('.page').forEach(function(p){p.classList.toggle('on',p.dataset.page===(h||'home'))});
+ $$('#links a').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#/'+h)});
+ $('#links').classList.remove('open');window.scrollTo(0,0);
+ if(window.onRoute)window.onRoute(h);}
+window.addEventListener('hashchange',route);
+$('#burger').onclick=function(){$('#links').classList.toggle('open')};
+function need(ids,err,msg){for(var i=0;i<ids.length;i++){var e=document.getElementById(ids[i]);if(!e.value||!String(e.value).trim()){err.textContent=msg||'Please fill in all required fields.';e.focus();return false}}err.textContent='';return true}
+function validEmail(v){return /^\S+@\S+\.\S+$/.test(v)}
+function todayISO(add){var d=new Date();d.setDate(d.getDate()+(add||0));return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function fmtDate(v){return new Date(v+'T12:00').toLocaleDateString('en-CA',{weekday:'long',month:'long',day:'numeric',year:'numeric'})}
+function dow(v){return new Date(v+'T12:00').getDay()}
+// contact form (id contact)
+(function(){var f=$('#contact');if(!f)return;
+ f.onsubmit=function(e){e.preventDefault();var err=$('#c-err');
+  if(!need(['c-name','c-email','c-msg'],err))return;
+  if(!validEmail($('#c-email').value)){err.textContent='Please check the email address.';return}
+  f.style.display='none';$('#contact-ok').style.display='block'};
+})();
+// generic option highlight
+document.addEventListener('change',function(e){var o=e.target.closest&&e.target.closest('.opt');if(!o)return;var n=e.target.name;$$('.opt input[name="'+n+'"]').forEach(function(i){i.closest('.opt').classList.toggle('sel',i.checked)})});
+
+
+// [id, cat, name, price or [[label,price]], desc, img, flags]
+var MENU=[
+ ['jollof','Mains & combos','Smokey Jollof Rice Combo',16.5,'','jollof.jpg'],
+ ['coco','Mains & combos','Coconut Rice Mixed Combo',16.5,'','coconut-rice.jpg'],
+ ['fried','Mains & combos','Fried Rice Combo',[['Combo',16.5],['Take out box',9.99]],'','fried-rice.jpg'],
+ ['curry','Mains & combos','Curry Goat',21.99,'','curry-goat.jpg'],
+ ['roti','Mains & combos','Jamaican Curried Chicken Roti Wrap',16.99,'Available Tue–Thu only','roti.jpg',{days:[2,3,4]}],
+ ['grill','Mains & combos','Grilled Chicken (8 pcs)',11.99,'On request only','grilled-chicken.jpg'],
+ ['jbox','Mains & combos','Jollof Takeout Box',9.99,'','rice.jpg'],
+ ['pbox','Mains & combos','Plantain Takeout Box',6.5,'','plantain.jpg'],
+ ['goatpep','Soups','Goat Pepper Soup',17.99,'','goat-soup.jpg'],
+ ['catpep','Soups','Catfish Pepper Soup',14.99,'','catfish-soup.jpg'],
+ ['butt','Soups','Butternut Squash Soup',[['Small bowl',6.5],['Big bowl',7.99]],'','butternut.jpg'],
+ ['veg','Soups','Steam Mixed Vegetables',[['Small bowl',5.99],['Big bowl',7.99]],'','veggies.jpg'],
+ ['jwings','Snacks & sides','Jerk Chicken Wings / Drumsticks',[['Wings (6 pcs)',6.99],['Drumsticks (4 pcs)',10]],'','wings.jpg'],
+ ['spw','Snacks & sides','Salt and Pepper Chicken Wings (6 pcs)',6.99,'','sp-wings.jpg'],
+ ['scotch','Snacks & sides','Scotch Egg',3.99,'','scotch-egg.jpg'],
+ ['hps','Snacks & sides','Puff Pastry Honey Garlic Pork Sausage',3.99,'','sausage-roll.jpg'],
+ ['bps','Snacks & sides','Puff Pastry Beef Sausage',3.99,'','beef-sausage.jpg'],
+ ['beefpie','Snacks & sides','Beef Pie',3.99,'','beef-pie.jpg'],
+ ['chpie','Snacks & sides','Chicken Pie',3.99,'','chicken-pie.jpg'],
+ ['puff','Snacks & sides','Puff Puff',[['Snack pack',4.99],['Take out box',6.65]],'','puffpuff.jpg'],
+ ['chin','Snacks & sides','Chin Chin',[['Big pack',13.99],['Small pack',4.99]],'','chinchin.jpg'],
+ ['fwhit','Fish','Fried Whiting Fish',3,'each','fish.jpg',{each:true}],
+ ['fillet','Fish','Fillet Fish',5,'each','fillet.jpg',{each:true}],
+ ['na1','Not available','Jerk Chicken',5.25,'Not available',''],
+ ['na2','Not available','Cinnamon Donut',1.79,'Not available',''],
+ ['na3','Not available','Plantain Stew, Egg, Meat of Choice',12.99,'Not available',''],
+ ['na4','Not available','Yenny Cake Bite Pack',2.99,'Not available','']
+];
+var CATS=['All','Mains & combos','Soups','Snacks & sides','Fish','Not available'];var cat='All';
+var cart=[];try{cart=JSON.parse(localStorage.getItem('yenny-demo-cart')||'[]')}catch(e){cart=[]}
+function save(){try{localStorage.setItem('yenny-demo-cart',JSON.stringify(cart))}catch(e){}}
+function item(id){return MENU.filter(function(m){return m[0]===id})[0]}
+function basePrice(m){return Array.isArray(m[3])?m[3][0][1]:m[3]}
+function count(){return cart.reduce(function(a,c){return a+c.q},0)}
+function sub(){return cart.reduce(function(a,c){return a+c.p*c.q},0)}
+$('#favs').innerHTML=['jollof','curry','scotch','puff'].map(function(id){var m=item(id);return '<div class="card" style="padding:0 0 18px;overflow:hidden"><img src="img/own/'+m[5]+'" alt="'+esc(m[2])+'" style="width:100%;height:180px;object-fit:cover" loading="lazy"><div style="padding:14px 18px 0"><h3 style="font-size:18px">'+m[2]+'</h3><div class="pr" style="font-weight:700">'+money(basePrice(m))+'</div></div></div>'}).join('');
+var REVS=[["I enjoyed the food. This was my first time experiencing Afro Caribbean food and the owner is very friendly and very good person. Pretty good food and best service. I really enjoyed the plantain and fish.","Terry Maxwell"],["Nice place for comfort food. We ordered jollof rice and jerk chicken, both were tasty and served with plantain. Portions are huge and prices are optimal.","Yinka Ademola"],["One of the BEST meals we have ever experienced! The food was so flavorful and delicious. We will be returning soon to try something new. Great atmosphere and service!","Gina Nwoke"],["Had an awesome time here. Very relaxed and welcoming. Extremely clean restaurant. Food was awesome. I had the Puff pastry beef sausage, Pepper soup and Meat Pie. Solid choice.","Ben Ngige"]];
+$('#revs').innerHTML=REVS.map(function(r){return '<blockquote class="quote card" style="margin:0">“'+r[0]+'”<cite>— '+r[1]+'</cite></blockquote>'}).join('');
+function renderTabs(){$('#otabs').innerHTML=CATS.map(function(c){return '<button data-c="'+c+'" class="'+(c===cat?'on':'')+'">'+c+'</button>'}).join('');
+ $$('#otabs button').forEach(function(b){b.onclick=function(){cat=b.dataset.c;renderTabs();renderMenu()}})}
+function priceLabel(m){if(Array.isArray(m[3]))return m[3].map(function(o){return o[0]+' '+money(o[1])}).join(' · ');return money(m[3])+(m[6]&&m[6].each?' each':'')}
+function renderMenu(){$('#omenu').innerHTML=MENU.filter(function(m){return cat==='All'||m[1]===cat}).map(function(m){var na=m[1]==='Not available';
+ return '<div class="mi'+(na?' na':'')+'" data-id="'+m[0]+'">'+(m[5]?'<img src="img/own/'+m[5]+'" alt="'+esc(m[2])+'" loading="lazy">':'<div class="noimg">🍲</div>')+'<div class="t"><h3>'+m[2]+'</h3>'+(m[4]?'<p>'+m[4]+'</p>':'')+'<div class="pr">'+priceLabel(m)+'</div></div>'+(na?'<span class="tbc">Not available</span>':'<button class="btn pri sm add" data-add="'+m[0]+'">'+(Array.isArray(m[3])?'Choose':'Add')+'</button>')+'</div>'}).join('');
+ $$('#omenu .add').forEach(function(b){b.onclick=function(){openModal(b.dataset.add)}})}
+function lines(editable){if(!cart.length)return '<p style="color:var(--mute)">No items yet.</p>';
+ return cart.map(function(c,i){return '<div class="ci"><div>'+esc(c.n)+(c.o?'<small>'+esc(c.o)+'</small>':'')+(editable?'<div class="qty" style="margin-top:6px"><button type="button" data-dec="'+i+'" aria-label="Decrease">−</button><span>'+c.q+'</span><button type="button" data-inc="'+i+'" aria-label="Increase">+</button></div>':'<small>× '+c.q+'</small>')+'</div><div style="text-align:right">'+money(c.p*c.q)+(editable?'<br><button type="button" class="rm" data-rm="'+i+'">Remove</button>':'')+'</div></div>'}).join('')}
+function totals(){var s=sub(),g=Math.round(s*5)/100;return '<div class="tot"><span>Subtotal</span><span>'+money(s)+'</span></div><div class="tot"><span>GST (5%)</span><span>'+money(g)+'</span></div><div class="tot big"><span>Total</span><span id="grand">'+money(s+g)+'</span></div>'}
+function checkEmpty(){var e=cart.length===0;$('#co-empty').style.display=e?'block':'none';$('#coform').style.display=e?'none':'block'}
+function renderCart(){$('#ccount').textContent=count();$('#sideItems').innerHTML=lines(true);$('#sideTot').innerHTML=totals();
+ if($('#coItems')){$('#coItems').innerHTML=lines(true);$('#coTot').innerHTML=totals()}
+ $$('[data-inc]').forEach(function(b){b.onclick=function(){cart[+b.dataset.inc].q++;save();renderCart()}});
+ $$('[data-dec]').forEach(function(b){b.onclick=function(){var c=cart[+b.dataset.dec];c.q--;if(c.q<=0)cart.splice(+b.dataset.dec,1);save();renderCart();checkEmpty()}});
+ $$('[data-rm]').forEach(function(b){b.onclick=function(){cart.splice(+b.dataset.rm,1);save();renderCart();checkEmpty()}})}
+renderTabs();renderMenu();renderCart();
+$('#cartbtn').onclick=function(){location.hash='#/checkout'};
+// modal
+var cur=null, mq=1, mopt=0;
+function modalPrice(){var m=cur;var p=Array.isArray(m[3])?m[3][mopt][1]:m[3];return p*mq}
+function updModal(){$('#mq').textContent=mq;$('#madd').textContent='Add to order · '+money(modalPrice())}
+function openModal(id){cur=item(id);mq=1;mopt=0;$('#mname').textContent=cur[2];$('#mdesc').textContent=cur[4]||'';$('#merr').textContent='';
+ $('#mgroups').innerHTML=Array.isArray(cur[3])?'<div class="grp"><h4>Choose an option</h4>'+cur[3].map(function(o,i){return '<label><input type="radio" name="mopt" value="'+i+'"'+(i===0?' checked':'')+'>'+o[0]+' — '+money(o[1])+'</label>'}).join('')+'</div>':'';
+ $$('#mgroups input').forEach(function(r){r.onchange=function(){mopt=+r.value;updModal()}});
+ updModal();$('#modal').classList.add('on')}
+function closeModal(){$('#modal').classList.remove('on')}
+$('#mx').onclick=closeModal;$('#modal').onclick=function(e){if(e.target===$('#modal'))closeModal()};
+$('#qp').onclick=function(){mq++;updModal()};$('#qm').onclick=function(){if(mq>1)mq--;updModal()};
+$('#madd').onclick=function(){var m=cur;var p=Array.isArray(m[3])?m[3][mopt][1]:m[3];var o=Array.isArray(m[3])?m[3][mopt][0]:'';
+ var c=cart.filter(function(x){return x.id===m[0]&&x.o===o})[0];if(c)c.q+=mq;else cart.push({id:m[0],n:m[2],o:o,p:p,q:mq});save();renderCart();closeModal()};
+// day/time options
+(function(){var sel=$('#o-day');var d=new Date();var n=0;var out='';
+ for(var i=0;i<8&&n<6;i++){var x=new Date();x.setDate(d.getDate()+i);if(x.getDay()===1)continue;n++;var iso=x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0');out+='<option value="'+iso+'">'+(i===0?'Today · ':'')+x.toLocaleDateString('en-CA',{weekday:'long',month:'short',day:'numeric'})+'</option>'}
+ sel.innerHTML='<option value="">Choose…</option>'+out})();
+function fillTimes(){var v=$('#o-day').value;var end=18*60+30;if(v&&dow(v)===0)end=17*60+30;var out='<option value="">Choose…</option>';
+ for(var t=12*60;t<=end;t+=30){var h=Math.floor(t/60),mm=t%60;var lab=(h>12?h-12:h)+':'+(mm?'30':'00')+' PM';out+='<option>'+lab+'</option>'}
+ $('#o-time').innerHTML=out}
+fillTimes();$('#o-day').onchange=fillTimes;
+// checkout wizard
+var cf=$('#coform'), cs=1;
+function mode(){return cf.querySelector('input[name=mode]:checked').value}
+function showC(){$$('#coform [data-step]').forEach(function(d){d.style.display=+d.dataset.step===cs?'block':'none'});
+ $$('#coprog div').forEach(function(d){var s=+d.dataset.s;d.classList.toggle('on',s===cs);d.classList.toggle('done',s<cs)});
+ $('#coback').style.visibility=cs>1?'visible':'hidden';$('#conext').textContent=cs===3?'Place order (demo)':'Continue';$('#coerr').textContent=''}
+function resetC(){cs=1;cf.style.display='block';$('#cook').style.display='none';showC();checkEmpty()}
+window.onRoute=function(h){ if(h==='checkout'){ if($('#cook').style.display!=='block') resetC(); else checkEmpty() } renderCart()};
+cf.addEventListener('change',function(e){if(e.target.name==='mode'){$('#addrRow').style.display=mode()==='Delivery'?'grid':'none'}});
+$('#coback').onclick=function(){if(cs>1){cs--;showC()}};
+$('#coagain').onclick=function(){cart=[];save();cf.reset();resetC()};
+cf.onsubmit=function(e){e.preventDefault();var err=$('#coerr');
+ if(cs===1){if(!cart.length){err.textContent='Your order is empty.';return}}
+ if(cs===2){var ids=['o-name','o-phone','o-day','o-time'];if(mode()==='Delivery')ids.push('o-addr');
+  if(!need(ids,err))return;
+  var day=dow($('#o-day').value);
+  if(cart.some(function(c){return c.id==='roti'})&&[2,3,4].indexOf(day)<0){err.textContent='Jamaican Curried Chicken Roti Wrap is available Tuesday to Thursday only — please choose another day or remove it.';return}}
+ if(cs===2){var g=function(i){return esc($('#'+i).value)};var s=sub(),gst=Math.round(s*5)/100;
+  $('#rev').innerHTML='<dl><dt>Order</dt><dd>'+cart.map(function(c){return c.q+' × '+esc(c.n)+(c.o?' ('+esc(c.o)+')':'')}).join('<br>')+'</dd><dt>Method</dt><dd>'+mode()+(mode()==='Delivery'?' · '+g('o-addr'):' · 81, 3131 27 St NE')+'</dd><dt>When</dt><dd>'+fmtDate($('#o-day').value)+' · '+g('o-time')+'</dd><dt>Contact</dt><dd>'+g('o-name')+' · '+g('o-phone')+'</dd><dt>Notes</dt><dd>'+(g('o-notes')||'—')+'</dd><dt>Subtotal</dt><dd>'+money(s)+'</dd><dt>GST (5%)</dt><dd>'+money(gst)+'</dd><dt>Total</dt><dd><b>'+money(s+gst)+'</b>'+(mode()==='Delivery'?' · delivery fee confirmed by the restaurant':'')+'</dd></dl>'}
+ if(cs<3){cs++;showC();window.scrollTo(0,0);return}
+ $('#cooktext').textContent='Thanks, '+$('#o-name').value+'. On the live site, Yenny Delights would receive this order and confirm it.';
+ cf.style.display='none';$('#cook').style.display='block';cart=[];save();renderCart();window.scrollTo(0,0)};
+
+route();
+</script>
+</body>
+</html>

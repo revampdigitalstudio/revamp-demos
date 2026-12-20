@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<meta name="robots" content="noindex, nofollow">
+<title>A Plus Tailor — Calgary (Redesign Concept)</title>
+<meta name="description" content="Independent redesign concept for A Plus Tailor Ltd., Calgary. Alterations, leather and shoe repairs, tuxedo rentals and wedding services.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--ink:#1b1b1b;--mute:#5f6470;--line:#e4e4e7;--pri:#222;--pri2:#444;--acc:#b8860b;--soft:#f6f4ef;--soft2:#efece4;--onpri:#fff;--ok:#1f8a4c;--r:16px;--hf:'Playfair Display',Georgia,serif;--bf:'Inter',system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--bf);color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:var(--hf);line-height:1.15;margin:0 0 .5em;letter-spacing:-.01em}
+a{color:var(--acc)}img{max-width:100%;display:block}
+.concept{background:#fff4d6;color:#5a4300;font-size:13px;text-align:center;padding:8px 14px;border-bottom:1px solid #f0dc9c}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+header.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:18px;height:76px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand img{height:52px;width:auto;max-width:190px;object-fit:contain}
+.brand .bt{font:700 20px var(--hf)}
+.links{display:flex;gap:2px;margin-left:auto}
+.links a{white-space:nowrap;color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;padding:8px 12px;border-radius:10px}
+.links a:hover,.links a.on{background:var(--soft);color:var(--pri)}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:13px 22px;font:600 15px var(--bf);cursor:pointer;text-decoration:none;transition:.15s}
+.btn.pri{background:var(--pri);color:var(--onpri)}.btn.pri:hover{background:var(--pri2)}
+.btn.acc{background:var(--acc);color:#fff}
+.btn.ghost{background:transparent;color:var(--pri);border:2px solid var(--pri)}
+.btn.light{background:#fff;color:var(--pri)}
+.btn.sm{padding:8px 14px;font-size:14px}
+.callpill{font-weight:600;color:var(--pri);text-decoration:none;white-space:nowrap}
+.burger{display:none;margin-left:auto;background:none;border:0;font-size:26px;cursor:pointer;color:var(--pri)}
+.cartbtn{white-space:nowrap;border:0;border-radius:999px;background:var(--pri);color:var(--onpri);font:600 15px var(--bf);padding:10px 16px;cursor:pointer}
+.cartbtn b{display:inline-block;min-width:22px;padding:0 6px;border-radius:999px;background:var(--acc);color:#fff;margin-left:4px}
+.page{display:none}.page.on{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1}}
+.hero{background:var(--pri);color:#fff;padding:64px 0 72px;overflow:hidden;position:relative}
+.hero .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;position:relative}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);padding:6px 12px;border-radius:999px;font-size:13px;margin-bottom:18px}
+.hero h1{font-size:clamp(34px,5vw,58px);font-weight:700}
+.hero h1 span{color:var(--hl,#f2c14e)}
+.hero p.lead{font-size:18px;color:rgba(255,255,255,.84);max-width:560px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.hero .ctas .btn.ghost{color:#fff;border-color:rgba(255,255,255,.55)}
+.herofig{margin:0;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.35);background:#fff}
+.herofig img{width:100%;height:440px;object-fit:cover}
+.herofig figcaption{font-size:12.5px;color:var(--mute);padding:8px 14px}
+.facts{display:flex;gap:26px;margin-top:30px;flex-wrap:wrap;color:rgba(255,255,255,.82);font-size:14px}
+.facts div b{display:block;color:#fff;font:700 17px var(--hf)}
+section.block{padding:72px 0}
+.sec-head{max-width:740px;margin-bottom:34px}
+.sec-head p{color:var(--mute);font-size:17px}
+.kicker{color:var(--acc);font-weight:600;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px;font-family:var(--bf)}
+.band{background:var(--soft)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{border:1px solid var(--line);border-radius:var(--r);padding:26px;background:#fff}
+.card h3{font-size:20px}.card p{color:var(--mute);margin:0 0 10px}
+.card .img{margin:-26px -26px 18px;border-radius:var(--r) var(--r) 0 0;overflow:hidden}
+.card .img img{width:100%;height:190px;object-fit:cover}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc .card{transition:.15s;display:flex;flex-direction:column}.svc .card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(0,0,0,.08)}
+.ico{width:48px;height:48px;border-radius:12px;background:var(--soft2);display:grid;place-items:center;margin-bottom:14px;font-size:24px}
+.price{font:700 40px var(--hf);color:var(--pri)}.price small{font:500 15px var(--bf);color:var(--mute)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.split figure{margin:0;border-radius:20px;overflow:hidden}.split figure img{width:100%;height:420px;object-fit:cover}
+.cta-band{background:var(--pri);color:#fff;border-radius:24px;padding:44px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.cta-band h2{margin:0;font-size:30px}.cta-band p{margin:.4em 0 0;color:rgba(255,255,255,.8)}
+.cta-band .btn.ghost{color:#fff;border-color:#fff}
+.checks{list-style:none;padding:0;margin:14px 0 18px}
+.checks li{padding:5px 0 5px 28px;position:relative}
+.checks li:before{content:"✓";position:absolute;left:0;top:4px;color:var(--ok);font-weight:700}
+.fine{font-size:13px;color:var(--mute);margin-top:18px}
+.tbc{display:inline-block;background:#fff4d6;color:#5a4300;border-radius:8px;padding:2px 8px;font-size:12.5px;font-weight:600}
+footer{background:var(--pri);color:rgba(255,255,255,.75);padding:48px 0 96px;margin-top:40px;font-size:14.5px}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+footer a{color:#fff;text-decoration:none}
+footer h4{color:#fff;font-size:15px;font-family:var(--bf)}
+footer img.flogo{height:60px;background:#fff;border-radius:10px;padding:6px;margin-bottom:12px}
+.credits{font-size:12px;opacity:.8;margin-top:28px;border-top:1px solid rgba(255,255,255,.14);padding-top:16px}
+label{display:block;font-weight:600;font-size:14px;margin:0 0 6px}
+input,select,textarea{width:100%;font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--pri2);box-shadow:0 0 0 3px rgba(0,0,0,.08)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}.row.one{grid-template-columns:1fr}.row.three{grid-template-columns:1fr 1fr 1fr}
+.err{color:#b00020;font-size:13.5px;min-height:18px}
+.wizard{max-width:860px;margin:0 auto}
+.prog{display:flex;gap:10px;margin-bottom:26px}
+.prog div{flex:1;padding:10px 12px;border-radius:12px;background:#f1f2f4;color:var(--mute);font-size:14px;font-weight:600}
+.prog div.on{background:var(--pri);color:var(--onpri)}.prog div.done{background:#dcf3e5;color:#0f5a30}
+.choice{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:20px}
+.choice.three{grid-template-columns:repeat(3,1fr)}
+.opt{border:2px solid var(--line);border-radius:14px;padding:16px;cursor:pointer;display:block;font-weight:400}
+.opt input{width:auto;margin-right:8px}
+.opt.sel{border-color:var(--acc);background:var(--soft)}
+.opt b{font:700 17px var(--hf);display:block}.opt small{color:var(--mute)}
+.opt .p{font:700 22px var(--hf);color:var(--pri);display:block;margin-top:4px}
+.addons{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.addons label{font-weight:500;display:flex;gap:10px;align-items:center;border:1.5px solid var(--line);border-radius:12px;padding:12px;cursor:pointer}
+.addons input{width:auto}
+.wnav{flex-wrap:wrap;display:flex;justify-content:space-between;align-items:center;margin-top:22px;gap:12px}
+.summary{background:var(--soft);border-radius:14px;padding:20px;border:1px solid var(--line)}
+.summary dl,.rev dl{display:grid;grid-template-columns:170px 1fr;gap:8px 14px;margin:0}.summary dt,.rev dt{color:var(--mute)}.summary dd,.rev dd{margin:0;font-weight:500}
+.success{text-align:center;padding:30px 10px}
+.success .tick{width:72px;height:72px;border-radius:50%;background:var(--ok);color:#fff;font-size:38px;display:grid;place-items:center;margin:0 auto 16px}
+.demo-note{display:inline-block;background:#fff4d6;color:#5a4300;border-radius:10px;padding:8px 14px;font-size:14px;font-weight:600;margin:6px 0 14px}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px}
+.contact-list p{margin:0 0 14px}.contact-list a{font-weight:600;color:var(--pri);text-decoration:none;font-size:18px}
+.callbar{display:none}
+/* menu / ordering */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.tabs button{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;font:600 14px var(--bf);cursor:pointer;color:var(--ink)}
+.tabs button.on{background:var(--pri);color:var(--onpri);border-color:var(--pri)}
+.mlayout{display:grid;grid-template-columns:1fr 320px;gap:28px;align-items:start}
+.mitems{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.mi{display:flex;gap:14px;border:1px solid var(--line);border-radius:14px;padding:12px;background:#fff;align-items:center}
+.mi img{width:92px;height:92px;border-radius:10px;object-fit:cover;flex:none;background:var(--soft)}
+.mi .noimg{width:92px;height:92px;border-radius:10px;flex:none;background:var(--soft2);display:grid;place-items:center;font-size:30px}
+.mi .t{flex:1;min-width:0}.mi h3{font-size:17px;margin:0 0 2px}.mi p{margin:0;color:var(--mute);font-size:13.5px}
+.mi .pr{font-weight:700;color:var(--pri);margin-top:4px}
+.mi.na{opacity:.6}
+.side{position:sticky;top:96px;border:1px solid var(--line);border-radius:16px;padding:20px;background:#fff}
+.side h3{margin-top:0}
+.ci{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:14.5px}
+.ci small{display:block;color:var(--mute)}
+.ci .rm{border:0;background:none;color:#b00020;cursor:pointer;font-size:13px}
+.tot{display:flex;justify-content:space-between;padding:6px 0}.tot.big{font-weight:700;font-size:18px;border-top:2px solid var(--ink);margin-top:6px;padding-top:10px}
+.qty{display:inline-flex;align-items:center;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+.qty button{border:0;background:var(--soft);width:34px;height:34px;font-size:18px;cursor:pointer}
+.qty span{min-width:30px;text-align:center;font-weight:600}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:80;display:none;align-items:center;justify-content:center;padding:16px}
+.modal.on{display:flex}
+.modal .box{background:#fff;border-radius:18px;max-width:520px;width:100%;max-height:92vh;overflow:auto;padding:24px;position:relative}
+.modal .x{position:absolute;top:10px;right:12px;border:0;background:none;font-size:26px;cursor:pointer}
+.grp{margin:14px 0}.grp h4{font:600 14px var(--bf);margin:0 0 8px}
+.grp label{font-weight:500;display:flex;gap:10px;align-items:center;border:1.5px solid var(--line);border-radius:10px;padding:9px 12px;margin-bottom:6px;cursor:pointer}
+.grp input{width:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(400px,100%);background:#fff;z-index:90;transform:translateX(105%);transition:.25s;box-shadow:-20px 0 40px rgba(0,0,0,.2);display:flex;flex-direction:column}
+.drawer.on{transform:none}
+.drawer .dh{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;border-bottom:1px solid var(--line)}
+.drawer .db{flex:1;overflow:auto;padding:10px 20px}.drawer .df{padding:16px 20px;border-top:1px solid var(--line)}
+.shade{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:85;display:none}.shade.on{display:block}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gal img{width:100%;height:200px;object-fit:cover;border-radius:14px}
+.quote{border-left:4px solid var(--acc);padding:6px 0 6px 18px;font-style:italic;color:var(--ink)}
+.quote cite{display:block;font-style:normal;color:var(--mute);font-size:14px;margin-top:6px}
+@media (max-width:1060px){
+ .links{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;flex-direction:column;padding:12px;border-bottom:1px solid var(--line)}
+ .links.open{display:flex}.links a{padding:14px}
+ .burger{display:block}.callpill,.nav>.btn{display:none}
+ .hero .grid,.split,.grid2,.contact-grid,.mlayout{grid-template-columns:1fr}
+ .svc,.grid3,.grid4{grid-template-columns:1fr 1fr}
+ .side{position:static}
+ .gal{grid-template-columns:1fr 1fr}
+ .callbar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:50;background:#fff;border-top:1px solid var(--line);padding:10px 12px;gap:10px}
+ .callbar a,.callbar button{flex:1}
+ body{padding-bottom:84px}
+}
+@media (max-width:640px){
+ .svc,.grid3,.grid4,.choice,.choice.three,.addons,.row,.row.three,.mitems{grid-template-columns:1fr}
+ .hero{padding:40px 0 48px}
+ .herofig img{height:280px}
+ section.block{padding:50px 0}
+ .cta-band{padding:28px}
+ .prog div{font-size:12px;padding:8px 6px}
+ .summary dl,.rev dl{grid-template-columns:1fr}.summary dt,.rev dt{margin-top:6px}
+ footer .cols{grid-template-columns:1fr}
+ .brand img{height:44px}
+}
+
+:root{--pri:#1d1d1f;--pri2:#3a3a3d;--acc:#a8201a;--soft:#f7f3f2;--soft2:#f1e6e4;--hl:#f08a80} .herofig img{object-fit:cover;object-position:center 20%}:root{--hf:'Cormorant Garamond',Georgia,serif} h1,h2{font-weight:700}
+</style>
+</head>
+<body>
+<div class="concept">Independent redesign concept by <b>Revamp Digital Studio</b> — not the official website of A Plus Tailor Ltd..</div>
+<header class="top"><div class="wrap nav">
+ <a class="brand" href="#/" data-nav><img src="img/own/logo.png" alt="A Plus Tailor Ltd. logo"></a>
+ <nav class="links" id="links"><a href="#/" data-nav>Home</a><a href="#/services" data-nav>Services</a><a href="#/about" data-nav>Our Story</a><a href="#/contact" data-nav>Contact</a></nav>
+ 
+ <a class="callpill" href="tel:+14032293900">📞 (403) 229-3900</a>
+ <a class="btn pri" href="#/book" data-nav>Request appointment</a>
+ <button class="burger" id="burger" aria-label="Open menu">☰</button>
+</div></header>
+<main>
+
+<section class="page" data-page="home">
+ <div class="hero"><div class="wrap grid">
+  <div>
+   <span class="eyebrow">Calgary's tailor shop since 1979 · 2823 14 St SW</span>
+   <h1>Alterations for <span>the whole family.</span></h1>
+   <p class="lead">From custom-made outfits to minor alterations, A Plus Tailor takes care of it all. Request a fitting appointment in three short steps, or walk in during store hours.</p>
+   <div class="ctas"><a class="btn acc" href="#/book" data-nav>Request an appointment →</a><a class="btn ghost" href="tel:+14032293900">Call (403) 229-3900</a></div>
+   <div class="facts"><div><b>Since 1979</b>founded in Calgary by Sam Gobran</div><div><b>Mon–Fri</b>10am – 6pm</div><div><b>Saturday</b>11am – 4pm · Sunday closed</div></div>
+  </div>
+  <figure class="herofig"><img src="img/own/sam.jpg" alt="Sam of A Plus Tailor in the shop"><figcaption>A Plus Tailor (photo from A Plus Tailor's current website)</figcaption></figure>
+ </div></div>
+
+ <section class="block"><div class="wrap">
+  <div class="sec-head"><div class="kicker">Our services</div><h2>If it has a stitch or thread in it, we can make it</h2><p>Personalized garments matched to each client's needs and preferences.</p></div>
+  <div class="svc" id="svc-home"></div>
+  <p style="margin-top:24px"><a class="btn ghost" href="#/services" data-nav>All services</a></p>
+ </div></section>
+
+ <section class="block band"><div class="wrap"><div class="sec-head"><div class="kicker">What Calgary is saying</div><h2>Reviews from the current website</h2></div>
+  <div class="grid2" id="revs"></div></div></section>
+
+ <section class="block"><div class="wrap">
+  <div class="cta-band"><div><h2>Ready for the perfect fit?</h2><p>Choose a service, pick a day, and send your request.</p></div><div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn acc" href="#/book" data-nav>Request an appointment</a><a class="btn ghost" href="tel:+14032293900">Call now</a></div></div>
+ </div></section>
+</section>
+
+<section class="page" data-page="services">
+ <section class="block"><div class="wrap">
+  <div class="sec-head"><div class="kicker">Services</div><h1>Tailoring, repairs &amp; rentals</h1><p>Pricing depends on the garment and the work — request an appointment or call for a quote.</p></div>
+  <div class="svc" id="svc-all"></div>
+ </div></section>
+</section>
+
+<section class="page" data-page="about">
+ <section class="block"><div class="wrap split">
+  <figure><img src="img/own/fabric.jpg" alt="Measuring fabric at A Plus Tailor"></figure>
+  <div><div class="kicker">Our story</div><h1>Award-winning, founded in 1979</h1>
+   <p>Award-winning A Plus Tailor was founded in Calgary, Alberta in 1979. Sam Gobran moved to Calgary from Ontario with dreams of following in the footsteps of his uncle in starting his own tailor shop. He achieved that, and more.</p>
+   <p>From tailoring the suits of the 2012 &amp; 2013 coaching staffs of the Canadian World Junior Hockey Team to becoming the go-to repairman of professional motorcycle racers such as Tim Johnson, Sam has certainly seen it all.</p>
+   <p>Sam's talent caught the eye of the Calgary Herald. Featured in The Best Calgary's "Top 9 Shops with the Best Tailors in Calgary [2021]".</p>
+  </div>
+ </div></section>
+ <section class="block band"><div class="wrap split">
+  <div><div class="kicker">In the news</div><h2>Calgary Herald feature</h2><p>"Tailor-made for motorcycle lovers" — the Calgary Herald article reproduced on A Plus Tailor's current website.</p></div>
+  <figure><img src="img/own/herald.jpg" alt="Calgary Herald article: Tailor-made for motorcycle lovers" style="height:auto;object-fit:contain"></figure>
+ </div></section>
+</section>
+
+<section class="page" data-page="contact">
+ <section class="block"><div class="wrap contact-grid">
+  <div class="contact-list">
+   <div class="kicker">Contact</div><h1>Book your next appointment, or come for a walk-in</h1>
+   <p>We moved! New location<br><b>2823 14 St SW, Calgary, AB T2T 3V3</b></p>
+   <p>Phone<br><a href="tel:+14032293900">(403) 229-3900</a></p>
+   <p>Email<br><a href="mailto:aplustailorcalgary@gmail.com">aplustailorcalgary@gmail.com</a></p>
+   <p>Store hours<br><b>Mon–Fri 10am – 6pm · Sat 11am – 4pm · Sun closed</b></p>
+  </div>
+  <form id="contact" class="card" novalidate>
+   <h3>Send a message</h3>
+   <div class="row"><div><label for="c-name">Name</label><input id="c-name" required autocomplete="name"></div><div><label for="c-phone">Phone</label><input id="c-phone" type="tel" autocomplete="tel"></div></div>
+   <div class="row one"><div><label for="c-email">Email</label><input id="c-email" type="email" required autocomplete="email"></div></div>
+   <div class="row one"><div><label for="c-msg">How can we help?</label><textarea id="c-msg" rows="5" required></textarea></div></div>
+   <div class="err" id="c-err"></div>
+   <button class="btn pri" type="submit">Send message</button>
+   <p class="fine">Demo form — nothing is sent or stored.</p>
+  </form>
+  <div id="contact-ok" class="card success" style="display:none"><div class="tick">✓</div><h3>Thanks for your message</h3><span class="demo-note">Demo only — nothing was sent or stored.</span><p>On the live site this message would go to A Plus Tailor.</p></div>
+ </div></section>
+</section>
+
+<section class="page" data-page="book">
+ <section class="block"><div class="wrap wizard">
+  <div class="sec-head"><div class="kicker">Appointments</div><h1>Request an appointment in 3 steps</h1><p>Walk-ins are welcome too. The shop confirms every appointment request.</p></div>
+  <form id="bform" class="card" novalidate>
+   <div class="prog" id="bprog"><div data-s="1">1 · Service</div><div data-s="2">2 · Day &amp; contact</div><div data-s="3">3 · Review</div></div>
+   <div data-step="1"><label>What can we help with?</label><div class="choice" id="bsvc"></div>
+    <div class="row one"><div><label for="b-garment">Garment / item (optional)</label><input id="b-garment" placeholder="e.g. suit trousers, leather jacket, wedding dress"></div></div></div>
+   <div data-step="2" style="display:none">
+    <div class="row three"><div><label for="b-date">Preferred day *</label><input id="b-date" type="date" required></div>
+     <div><label for="b-win">Preferred time *</label><select id="b-win"><option value="">Choose…</option><option>Morning</option><option>Afternoon</option><option>Any time</option></select></div>
+     <div><label for="b-visit">Visit type</label><select id="b-visit"><option>Appointment request</option><option>Walk-in (I'll drop by)</option></select></div></div>
+    <div class="row"><div><label for="b-name">Your name *</label><input id="b-name" required autocomplete="name"></div><div><label for="b-phone">Phone *</label><input id="b-phone" type="tel" required autocomplete="tel"></div></div>
+    <div class="row one"><div><label for="b-email">Email (optional)</label><input id="b-email" type="email" autocomplete="email"></div></div>
+    <div class="row one"><div><label for="b-notes">Details (optional)</label><textarea id="b-notes" rows="3" placeholder="Describe the alteration or repair"></textarea></div></div>
+    <p class="fine">Store hours: Mon–Fri 10am – 6pm, Sat 11am – 4pm, closed Sunday.</p>
+   </div>
+   <div data-step="3" style="display:none"><div class="summary rev" id="brev"></div><p class="fine">This is a request — the appointment is confirmed by the shop.</p></div>
+   <div class="wnav"><button type="button" class="btn ghost" id="bback">Back</button><span class="err" id="berr"></span><button type="submit" class="btn pri" id="bnext">Continue</button></div>
+  </form>
+  <div id="book-ok" class="card success" style="display:none"><div class="tick">✓</div><h2>Appointment request received</h2><span class="demo-note">Demo only — nothing was sent, stored or booked.</span><p id="book-ok-text"></p><button class="btn ghost" id="bagain" type="button">Make another request</button></div>
+ </div></section>
+</section>
+
+</main>
+<footer><div class="wrap"><div class="cols">
+ <div><img class="flogo" src="img/own/logo.png" alt="A Plus Tailor Ltd."><p>Alterations For The Whole Family.<br>Calgary tailor shop since 1979.</p></div>
+ <div><h4>Visit</h4><p>2823 14 St SW<br>Calgary, AB T2T 3V3<br><a href="tel:+14032293900">(403) 229-3900</a><br><a href="mailto:aplustailorcalgary@gmail.com">aplustailorcalgary@gmail.com</a></p></div>
+ <div><h4>Explore</h4><p><a href="#/services">Services</a><br><a href="#/about">Our story</a><br><a href="#/book">Appointments</a><br><a href="compare.html">Before &amp; after</a></p></div>
+</div><div class="credits">Independent redesign concept by Revamp Digital Studio — not the official website of A Plus Tailor Ltd. Content, reviews and photos from aplustailorcalgary.com. Demo forms do not send or store anything.</div></div></footer>
+<div class="callbar"><a class="btn ghost" href="tel:+14032293900">📞 Call</a><a class="btn pri" href="#/book" data-nav>Appointment</a></div>
+<script>
+var PAGES=['','services','about','contact','book'];
+
+// ---- shared runtime ----
+var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function money(n){return '$'+n.toFixed(2)}
+function route(){var h=location.hash.replace(/^#\/?/,'').split('?')[0];if(!PAGES.includes(h))h='';
+ $$('.page').forEach(function(p){p.classList.toggle('on',p.dataset.page===(h||'home'))});
+ $$('#links a').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#/'+h)});
+ $('#links').classList.remove('open');window.scrollTo(0,0);
+ if(window.onRoute)window.onRoute(h);}
+window.addEventListener('hashchange',route);
+$('#burger').onclick=function(){$('#links').classList.toggle('open')};
+function need(ids,err,msg){for(var i=0;i<ids.length;i++){var e=document.getElementById(ids[i]);if(!e.value||!String(e.value).trim()){err.textContent=msg||'Please fill in all required fields.';e.focus();return false}}err.textContent='';return true}
+function validEmail(v){return /^\S+@\S+\.\S+$/.test(v)}
+function todayISO(add){var d=new Date();d.setDate(d.getDate()+(add||0));return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function fmtDate(v){return new Date(v+'T12:00').toLocaleDateString('en-CA',{weekday:'long',month:'long',day:'numeric',year:'numeric'})}
+function dow(v){return new Date(v+'T12:00').getDay()}
+// contact form (id contact)
+(function(){var f=$('#contact');if(!f)return;
+ f.onsubmit=function(e){e.preventDefault();var err=$('#c-err');
+  if(!need(['c-name','c-email','c-msg'],err))return;
+  if(!validEmail($('#c-email').value)){err.textContent='Please check the email address.';return}
+  f.style.display='none';$('#contact-ok').style.display='block'};
+})();
+// generic option highlight
+document.addEventListener('change',function(e){var o=e.target.closest&&e.target.closest('.opt');if(!o)return;var n=e.target.name;$$('.opt input[name="'+n+'"]').forEach(function(i){i.closest('.opt').classList.toggle('sel',i.checked)})});
+
+
+var SVC=[['Custom Alterations','From simple fixes to complete restorations','✂️'],['Leather Repairs','From designer purses to motorcycle jackets','🧥'],['Custom Tuxedo Rentals','Perfect fit, no commitment','🤵'],['Wedding Services','The perfect fit for your perfect day','💍'],['Shoe Repairs','Repair those favourite shoes','👞'],['Custom Projects','If it has a stitch or thread in it, we can make it','🧵'],['Athletic Alterations','From the arena to the hardwood, we got you covered','🏅'],['Dry Cleaning','Put your precious clothing in good hands','👔']];
+function svcCard(s){return '<div class="card"><div class="ico">'+s[2]+'</div><h3>'+s[0]+'</h3><p>'+s[1]+'</p><p style="margin-top:auto;padding-top:10px"><a href="#/book?svc='+encodeURIComponent(s[0])+'" data-nav>Request an appointment →</a></p></div>'}
+$('#svc-home').innerHTML=SVC.slice(0,6).map(svcCard).join('');
+$('#svc-all').innerHTML=SVC.map(svcCard).join('');
+var REVS=[["I took my riding gear into Sam and it had some pretty nasty holes and rips in it from a crash. Sam looked it over carefully and said he could fix it. I picked it up and wow, amazing work. The material and craftsmanship are top-notch. My gear is actually better now than it was originally.","Dan R"],
+["Sam is an absolute genius and at a very fair price. Whether it's Jeans, altering suits or dress pants, he's been absolutely great and always on time.","Shekar Kadaba"],
+["I was so distraught at the tear to my leather jacket... Sam was able to fix the tear, and after he did, the original tear was no longer noticeable. I was extremely happy with the work.","Dora Herrig"],
+["I brought in a coat I found at a thrift store and Sam completely rebuilt it, tailored to me. He has the eye of a designer. I was blown away.","Vanessa Wall"]];
+$('#revs').innerHTML=REVS.map(function(r){return '<blockquote class="quote card" style="margin:0">“'+r[0]+'”<cite>— '+r[1]+', review shown on aplustailorcalgary.com</cite></blockquote>'}).join('');
+$('#bsvc').innerHTML=SVC.map(function(s){return '<label class="opt"><input type="radio" name="svc" value="'+s[0]+'"><b>'+s[0]+'</b><small>'+s[1]+'</small></label>'}).join('');
+var bf=$('#bform'), bs=1;
+function showB(){$$('#bform [data-step]').forEach(function(d){d.style.display=+d.dataset.step===bs?'block':'none'});
+ $$('#bprog div').forEach(function(d){var s=+d.dataset.s;d.classList.toggle('on',s===bs);d.classList.toggle('done',s<bs)});
+ $('#bback').style.visibility=bs>1?'visible':'hidden';$('#bnext').textContent=bs===3?'Send request':'Continue';$('#berr').textContent=''}
+function resetB(pre){bs=1;bf.reset();bf.style.display='block';$('#book-ok').style.display='none';$$('.opt').forEach(function(x){x.classList.remove('sel')});
+ $('#b-date').min=todayISO(0);
+ if(pre){var r=bf.querySelector('input[name=svc][value="'+pre+'"]');if(r){r.checked=true;r.closest('.opt').classList.add('sel')}}
+ showB()}
+window.onRoute=function(h){ if(h==='book'){var m=location.hash.match(/svc=([^&]+)/);resetB(m?decodeURIComponent(m[1]):null)} };
+$('#bback').onclick=function(){if(bs>1){bs--;showB()}};
+$('#bagain').onclick=function(){resetB(null)};
+bf.onsubmit=function(e){e.preventDefault();var err=$('#berr');
+ if(bs===1){if(!bf.querySelector('input[name=svc]:checked')){err.textContent='Please choose a service.';return}}
+ if(bs===2){if(!need(['b-date','b-win','b-name','b-phone'],err))return;
+  var d=$('#b-date').value; if(d<todayISO(0)){err.textContent='Please choose today or a future day.';return}
+  if(dow(d)===0){err.textContent='The shop is closed on Sundays — please pick another day.';return}
+  if($('#b-email').value&&!validEmail($('#b-email').value)){err.textContent='Please check the email address.';return}}
+ if(bs===2){var g=function(i){return esc($('#'+i).value)};
+  $('#brev').innerHTML='<dl><dt>Service</dt><dd>'+esc(bf.querySelector('input[name=svc]:checked').value)+'</dd><dt>Item</dt><dd>'+(g('b-garment')||'—')+'</dd><dt>Day</dt><dd>'+fmtDate($('#b-date').value)+' · '+g('b-win')+'</dd><dt>Visit</dt><dd>'+g('b-visit')+'</dd><dt>Contact</dt><dd>'+g('b-name')+' · '+g('b-phone')+(g('b-email')?' · '+g('b-email'):'')+'</dd><dt>Details</dt><dd>'+(g('b-notes')||'—')+'</dd></dl>'}
+ if(bs<3){bs++;showB();window.scrollTo(0,0);return}
+ $('#book-ok-text').textContent='Thanks, '+$('#b-name').value+'. On the live site, A Plus Tailor would receive this request and confirm the appointment.';
+ bf.style.display='none';$('#book-ok').style.display='block';window.scrollTo(0,0)};
+
+route();
+</script>
+</body>
+</html>

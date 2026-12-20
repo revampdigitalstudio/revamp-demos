@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<meta name="robots" content="noindex, nofollow">
+<title>Bloom Cleaning Boutique — Calgary (Redesign Concept)</title>
+<meta name="description" content="Independent redesign concept for Bloom Cleaning Boutique, Calgary. Routine cleaning, deep cleaning and boutique add-on services.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--ink:#1b1b1b;--mute:#5f6470;--line:#e4e4e7;--pri:#222;--pri2:#444;--acc:#b8860b;--soft:#f6f4ef;--soft2:#efece4;--onpri:#fff;--ok:#1f8a4c;--r:16px;--hf:'Playfair Display',Georgia,serif;--bf:'Inter',system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--bf);color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:var(--hf);line-height:1.15;margin:0 0 .5em;letter-spacing:-.01em}
+a{color:var(--acc)}img{max-width:100%;display:block}
+.concept{background:#fff4d6;color:#5a4300;font-size:13px;text-align:center;padding:8px 14px;border-bottom:1px solid #f0dc9c}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+header.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:18px;height:76px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand img{height:52px;width:auto;max-width:190px;object-fit:contain}
+.brand .bt{font:700 20px var(--hf)}
+.links{display:flex;gap:2px;margin-left:auto}
+.links a{white-space:nowrap;color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;padding:8px 12px;border-radius:10px}
+.links a:hover,.links a.on{background:var(--soft);color:var(--pri)}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:13px 22px;font:600 15px var(--bf);cursor:pointer;text-decoration:none;transition:.15s}
+.btn.pri{background:var(--pri);color:var(--onpri)}.btn.pri:hover{background:var(--pri2)}
+.btn.acc{background:var(--acc);color:#fff}
+.btn.ghost{background:transparent;color:var(--pri);border:2px solid var(--pri)}
+.btn.light{background:#fff;color:var(--pri)}
+.btn.sm{padding:8px 14px;font-size:14px}
+.callpill{font-weight:600;color:var(--pri);text-decoration:none;white-space:nowrap}
+.burger{display:none;margin-left:auto;background:none;border:0;font-size:26px;cursor:pointer;color:var(--pri)}
+.cartbtn{white-space:nowrap;border:0;border-radius:999px;background:var(--pri);color:var(--onpri);font:600 15px var(--bf);padding:10px 16px;cursor:pointer}
+.cartbtn b{display:inline-block;min-width:22px;padding:0 6px;border-radius:999px;background:var(--acc);color:#fff;margin-left:4px}
+.page{display:none}.page.on{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1}}
+.hero{background:var(--pri);color:#fff;padding:64px 0 72px;overflow:hidden;position:relative}
+.hero .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;position:relative}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);padding:6px 12px;border-radius:999px;font-size:13px;margin-bottom:18px}
+.hero h1{font-size:clamp(34px,5vw,58px);font-weight:700}
+.hero h1 span{color:var(--hl,#f2c14e)}
+.hero p.lead{font-size:18px;color:rgba(255,255,255,.84);max-width:560px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.hero .ctas .btn.ghost{color:#fff;border-color:rgba(255,255,255,.55)}
+.herofig{margin:0;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.35);background:#fff}
+.herofig img{width:100%;height:440px;object-fit:cover}
+.herofig figcaption{font-size:12.5px;color:var(--mute);padding:8px 14px}
+.facts{display:flex;gap:26px;margin-top:30px;flex-wrap:wrap;color:rgba(255,255,255,.82);font-size:14px}
+.facts div b{display:block;color:#fff;font:700 17px var(--hf)}
+section.block{padding:72px 0}
+.sec-head{max-width:740px;margin-bottom:34px}
+.sec-head p{color:var(--mute);font-size:17px}
+.kicker{color:var(--acc);font-weight:600;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px;font-family:var(--bf)}
+.band{background:var(--soft)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{border:1px solid var(--line);border-radius:var(--r);padding:26px;background:#fff}
+.card h3{font-size:20px}.card p{color:var(--mute);margin:0 0 10px}
+.card .img{margin:-26px -26px 18px;border-radius:var(--r) var(--r) 0 0;overflow:hidden}
+.card .img img{width:100%;height:190px;object-fit:cover}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc .card{transition:.15s;display:flex;flex-direction:column}.svc .card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(0,0,0,.08)}
+.ico{width:48px;height:48px;border-radius:12px;background:var(--soft2);display:grid;place-items:center;margin-bottom:14px;font-size:24px}
+.price{font:700 40px var(--hf);color:var(--pri)}.price small{font:500 15px var(--bf);color:var(--mute)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.split figure{margin:0;border-radius:20px;overflow:hidden}.split figure img{width:100%;height:420px;object-fit:cover}
+.cta-band{background:var(--pri);color:#fff;border-radius:24px;padding:44px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.cta-band h2{margin:0;font-size:30px}.cta-band p{margin:.4em 0 0;color:rgba(255,255,255,.8)}
+.cta-band .btn.ghost{color:#fff;border-color:#fff}
+.checks{list-style:none;padding:0;margin:14px 0 18px}
+.checks li{padding:5px 0 5px 28px;position:relative}
+.checks li:before{content:"✓";position:absolute;left:0;top:4px;color:var(--ok);font-weight:700}
+.fine{font-size:13px;color:var(--mute);margin-top:18px}
+.tbc{display:inline-block;background:#fff4d6;color:#5a4300;border-radius:8px;padding:2px 8px;font-size:12.5px;font-weight:600}
+footer{background:var(--pri);color:rgba(255,255,255,.75);padding:48px 0 96px;margin-top:40px;font-size:14.5px}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+footer a{color:#fff;text-decoration:none}
+footer h4{color:#fff;font-size:15px;font-family:var(--bf)}
+footer img.flogo{height:60px;background:#fff;border-radius:10px;padding:6px;margin-bottom:12px}
+.credits{font-size:12px;opacity:.8;margin-top:28px;border-top:1px solid rgba(255,255,255,.14);padding-top:16px}
+label{display:block;font-weight:600;font-size:14px;margin:0 0 6px}
+input,select,textarea{width:100%;font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--pri2);box-shadow:0 0 0 3px rgba(0,0,0,.08)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}.row.one{grid-template-columns:1fr}.row.three{grid-template-columns:1fr 1fr 1fr}
+.err{color:#b00020;font-size:13.5px;min-height:18px}
+.wizard{max-width:860px;margin:0 auto}
+.prog{display:flex;gap:10px;margin-bottom:26px}
+.prog div{flex:1;padding:10px 12px;border-radius:12px;background:#f1f2f4;color:var(--mute);font-size:14px;font-weight:600}
+.prog div.on{background:var(--pri);color:var(--onpri)}.prog div.done{background:#dcf3e5;color:#0f5a30}
+.choice{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:20px}
+.choice.three{grid-template-columns:repeat(3,1fr)}
+.opt{border:2px solid var(--line);border-radius:14px;padding:16px;cursor:pointer;display:block;font-weight:400}
+.opt input{width:auto;margin-right:8px}
+.opt.sel{border-color:var(--acc);background:var(--soft)}
+.opt b{font:700 17px var(--hf);display:block}.opt small{color:var(--mute)}
+.opt .p{font:700 22px var(--hf);color:var(--pri);display:block;margin-top:4px}
+.addons{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.addons label{font-weight:500;display:flex;gap:10px;align-items:center;border:1.5px solid var(--line);border-radius:12px;padding:12px;cursor:pointer}
+.addons input{width:auto}
+.wnav{flex-wrap:wrap;display:flex;justify-content:space-between;align-items:center;margin-top:22px;gap:12px}
+.summary{background:var(--soft);border-radius:14px;padding:20px;border:1px solid var(--line)}
+.summary dl,.rev dl{display:grid;grid-template-columns:170px 1fr;gap:8px 14px;margin:0}.summary dt,.rev dt{color:var(--mute)}.summary dd,.rev dd{margin:0;font-weight:500}
+.success{text-align:center;padding:30px 10px}
+.success .tick{width:72px;height:72px;border-radius:50%;background:var(--ok);color:#fff;font-size:38px;display:grid;place-items:center;margin:0 auto 16px}
+.demo-note{display:inline-block;background:#fff4d6;color:#5a4300;border-radius:10px;padding:8px 14px;font-size:14px;font-weight:600;margin:6px 0 14px}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px}
+.contact-list p{margin:0 0 14px}.contact-list a{font-weight:600;color:var(--pri);text-decoration:none;font-size:18px}
+.callbar{display:none}
+/* menu / ordering */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.tabs button{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;font:600 14px var(--bf);cursor:pointer;color:var(--ink)}
+.tabs button.on{background:var(--pri);color:var(--onpri);border-color:var(--pri)}
+.mlayout{display:grid;grid-template-columns:1fr 320px;gap:28px;align-items:start}
+.mitems{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.mi{display:flex;gap:14px;border:1px solid var(--line);border-radius:14px;padding:12px;background:#fff;align-items:center}
+.mi img{width:92px;height:92px;border-radius:10px;object-fit:cover;flex:none;background:var(--soft)}
+.mi .noimg{width:92px;height:92px;border-radius:10px;flex:none;background:var(--soft2);display:grid;place-items:center;font-size:30px}
+.mi .t{flex:1;min-width:0}.mi h3{font-size:17px;margin:0 0 2px}.mi p{margin:0;color:var(--mute);font-size:13.5px}
+.mi .pr{font-weight:700;color:var(--pri);margin-top:4px}
+.mi.na{opacity:.6}
+.side{position:sticky;top:96px;border:1px solid var(--line);border-radius:16px;padding:20px;background:#fff}
+.side h3{margin-top:0}
+.ci{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:14.5px}
+.ci small{display:block;color:var(--mute)}
+.ci .rm{border:0;background:none;color:#b00020;cursor:pointer;font-size:13px}
+.tot{display:flex;justify-content:space-between;padding:6px 0}.tot.big{font-weight:700;font-size:18px;border-top:2px solid var(--ink);margin-top:6px;padding-top:10px}
+.qty{display:inline-flex;align-items:center;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+.qty button{border:0;background:var(--soft);width:34px;height:34px;font-size:18px;cursor:pointer}
+.qty span{min-width:30px;text-align:center;font-weight:600}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:80;display:none;align-items:center;justify-content:center;padding:16px}
+.modal.on{display:flex}
+.modal .box{background:#fff;border-radius:18px;max-width:520px;width:100%;max-height:92vh;overflow:auto;padding:24px;position:relative}
+.modal .x{position:absolute;top:10px;right:12px;border:0;background:none;font-size:26px;cursor:pointer}
+.grp{margin:14px 0}.grp h4{font:600 14px var(--bf);margin:0 0 8px}
+.grp label{font-weight:500;display:flex;gap:10px;align-items:center;border:1.5px solid var(--line);border-radius:10px;padding:9px 12px;margin-bottom:6px;cursor:pointer}
+.grp input{width:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(400px,100%);background:#fff;z-index:90;transform:translateX(105%);transition:.25s;box-shadow:-20px 0 40px rgba(0,0,0,.2);display:flex;flex-direction:column}
+.drawer.on{transform:none}
+.drawer .dh{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;border-bottom:1px solid var(--line)}
+.drawer .db{flex:1;overflow:auto;padding:10px 20px}.drawer .df{padding:16px 20px;border-top:1px solid var(--line)}
+.shade{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:85;display:none}.shade.on{display:block}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gal img{width:100%;height:200px;object-fit:cover;border-radius:14px}
+.quote{border-left:4px solid var(--acc);padding:6px 0 6px 18px;font-style:italic;color:var(--ink)}
+.quote cite{display:block;font-style:normal;color:var(--mute);font-size:14px;margin-top:6px}
+@media (max-width:1060px){
+ .links{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;flex-direction:column;padding:12px;border-bottom:1px solid var(--line)}
+ .links.open{display:flex}.links a{padding:14px}
+ .burger{display:block}.callpill,.nav>.btn{display:none}
+ .hero .grid,.split,.grid2,.contact-grid,.mlayout{grid-template-columns:1fr}
+ .svc,.grid3,.grid4{grid-template-columns:1fr 1fr}
+ .side{position:static}
+ .gal{grid-template-columns:1fr 1fr}
+ .callbar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:50;background:#fff;border-top:1px solid var(--line);padding:10px 12px;gap:10px}
+ .callbar a,.callbar button{flex:1}
+ body{padding-bottom:84px}
+}
+@media (max-width:640px){
+ .svc,.grid3,.grid4,.choice,.choice.three,.addons,.row,.row.three,.mitems{grid-template-columns:1fr}
+ .hero{padding:40px 0 48px}
+ .herofig img{height:280px}
+ section.block{padding:50px 0}
+ .cta-band{padding:28px}
+ .prog div{font-size:12px;padding:8px 6px}
+ .summary dl,.rev dl{grid-template-columns:1fr}.summary dt,.rev dt{margin-top:6px}
+ footer .cols{grid-template-columns:1fr}
+ .brand img{height:44px}
+}
+
+:root{--pri:#3f5350;--pri2:#2f403e;--acc:#b07d62;--soft:#f8f1ec;--soft2:#f1e4dc;--hl:#f3c9b4} .hero{background:linear-gradient(135deg,#3f5350,#5b716d)}:root{--hf:'Cormorant Garamond',Georgia,serif} h1,h2{font-weight:600}
+.choice.sizes{grid-template-columns:repeat(4,1fr)}.choice.sizes .opt{padding:12px 6px;text-align:center;min-width:0}.choice.sizes .opt input{margin:0 auto 4px}
+@media (max-width:480px){.choice.sizes{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="concept">Independent redesign concept by <b>Revamp Digital Studio</b> — not the official website of Bloom Cleaning Boutique.</div>
+<header class="top"><div class="wrap nav">
+ <a class="brand" href="#/" data-nav><img src="img/own/logo.png" alt="Bloom Cleaning Boutique logo"></a>
+ <nav class="links" id="links"><a href="#/" data-nav>Home</a><a href="#/packages" data-nav>Packages</a><a href="#/contact" data-nav>Contact</a></nav>
+ 
+ <a class="callpill" href="tel:+15872261123">📞 587 226 1123</a>
+ <a class="btn pri" href="#/book" data-nav>Book a cleaning</a>
+ <button class="burger" id="burger" aria-label="Open menu">☰</button>
+</div></header>
+<main>
+
+<section class="page" data-page="home">
+ <div class="hero"><div class="wrap grid">
+  <div>
+   <span class="eyebrow">Calgary owned &amp; operated · Est. 2018</span>
+   <h1>Boutique cleaning services <span>for your home and life.</span></h1>
+   <p class="lead">Bloom Cleaning Boutique is not your typical cleaning service. We cater to each client's individual needs to make day-to-day life simpler and stress-free — routine cleaning, deep cleaning, and add-on boutique services.</p>
+   <div class="ctas"><a class="btn acc" href="#/book" data-nav>Book a cleaning →</a><a class="btn ghost" href="tel:+15872261123">Call or text 587 226 1123</a></div>
+   <div class="facts"><div><b>From $125</b>Package One, 1 bedroom home</div><div><b>Flat-rate</b>packages by home size</div><div><b>Add-ons</b>errands, laundry, chef-inspired meals</div></div>
+  </div>
+  <figure class="herofig"><img src="img/own/living.jpg" alt="Bright, tidy living room"><figcaption>Image from Bloom Cleaning Boutique's current website</figcaption></figure>
+ </div></div>
+
+ <section class="block"><div class="wrap">
+  <div class="sec-head"><div class="kicker">Packages</div><h2>Flat-rate packages by home size</h2><p>Prices as listed on Bloom's Package One and Package Two pages.</p></div>
+  <div class="grid3" id="pk-home"></div>
+  <p class="fine">Larger homes are based on individual consultation; an extra fee applies for homes with a bonus room. Larger homes and move-out cleans for Package Two are based on individual consultation.</p>
+ </div></section>
+
+ <section class="block band"><div class="wrap split">
+  <figure><img src="img/own/bedroom.jpg" alt="Calm bedroom interior"></figure>
+  <div><div class="kicker">About us</div><h2>Your one stop shop for cleaning and everyday tasks</h2>
+   <p>Whether you want a one-time deep clean, a weekly or bi-weekly visit, or errand runs such as dry cleaning and shopping, you can customize a package to meet your specific needs.</p>
+   <ul class="checks"><li>Off-site services starting $25/hr — store returns, grocery shopping, RX and dry cleaning drop-offs</li><li>In-home services starting $20/hr — laundry, fridge and oven cleaning, plant watering, house sitting</li><li>Chef-inspired meals starting $28</li></ul>
+   <a class="btn pri" href="#/packages" data-nav>See packages &amp; add-ons</a></div>
+ </div></section>
+
+ <section class="block"><div class="wrap">
+  <div class="cta-band"><div><h2>Complimentary consultation</h2><p>Build your package in three steps and send a request.</p></div><div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn acc" href="#/book" data-nav>Start booking</a><a class="btn ghost" href="tel:+15872261123">Call or text</a></div></div>
+ </div></section>
+</section>
+
+<section class="page" data-page="packages">
+ <section class="block"><div class="wrap">
+  <div class="sec-head"><div class="kicker">Packages &amp; boutique services</div><h1>Choose your clean</h1></div>
+  <div class="tabs" id="pktabs"><button class="on" data-t="one">Package One · Routine</button><button data-t="two">Package Two · Deep cleaning</button><button data-t="add">Boutique add-ons</button></div>
+  <div id="pk-detail"></div>
+ </div></section>
+</section>
+
+<section class="page" data-page="contact">
+ <section class="block"><div class="wrap contact-grid">
+  <div class="contact-list">
+   <div class="kicker">Contact</div><h1>For information or a complimentary consultation</h1>
+   <p>Call or text<br><a href="tel:+15872261123">587 226 1123</a></p>
+   <p>Email<br><a href="mailto:info@bloomcleaningboutique.com">info@bloomcleaningboutique.com</a></p>
+   <p>Instagram<br><b>@bloomcleaning</b></p>
+   <p>Hours<br><b>Mon–Fri 7am – 7pm · Sat 8am – 5pm · Sun 9am – 5pm</b><br><span style="color:var(--mute)">Extended hours upon special request</span></p>
+  </div>
+  <form id="contact" class="card" novalidate>
+   <h3>Send a message</h3>
+   <div class="row"><div><label for="c-name">Name</label><input id="c-name" required autocomplete="name"></div><div><label for="c-phone">Phone</label><input id="c-phone" type="tel" autocomplete="tel"></div></div>
+   <div class="row one"><div><label for="c-email">Email</label><input id="c-email" type="email" required autocomplete="email"></div></div>
+   <div class="row one"><div><label for="c-msg">How can we help?</label><textarea id="c-msg" rows="5" required></textarea></div></div>
+   <div class="err" id="c-err"></div>
+   <button class="btn pri" type="submit">Send message</button>
+   <p class="fine">Demo form — nothing is sent or stored.</p>
+  </form>
+  <div id="contact-ok" class="card success" style="display:none"><div class="tick">✓</div><h3>Thanks for your message</h3><span class="demo-note">Demo only — nothing was sent or stored.</span><p>On the live site this message would go to Bloom Cleaning Boutique.</p></div>
+ </div></section>
+</section>
+
+<section class="page" data-page="book">
+ <section class="block"><div class="wrap wizard">
+  <div class="sec-head"><div class="kicker">Book</div><h1>Build your cleaning in 3 steps</h1><p>Pick a package and home size, add boutique services if you like, then choose a day.</p></div>
+  <form id="bform" class="card" novalidate>
+   <div class="prog" id="bprog"><div data-s="1">1 · Package</div><div data-s="2">2 · Day &amp; contact</div><div data-s="3">3 · Review</div></div>
+   <div data-step="1">
+    <label>Package</label>
+    <div class="choice three" id="bpk">
+     <label class="opt"><input type="radio" name="pk" value="one"><b>Package One</b><small>Routine cleaning, weekly or bi-weekly</small></label>
+     <label class="opt"><input type="radio" name="pk" value="two"><b>Package Two</b><small>Deep cleaning, one-time or regular</small></label>
+     <label class="opt"><input type="radio" name="pk" value="custom"><b>Boutique only / custom</b><small>Personal package — priced by consultation</small></label>
+    </div>
+    <div id="bsizewrap"><label>Home size</label>
+     <div class="choice sizes" id="bsize">
+      <label class="opt"><input type="radio" name="size" value="1"><b>1 bedroom</b><span class="p" id="p1"></span></label>
+      <label class="opt"><input type="radio" name="size" value="2"><b>2 bedrooms</b><span class="p" id="p2"></span></label>
+      <label class="opt"><input type="radio" name="size" value="3"><b>3 bedrooms</b><span class="p" id="p3"></span></label>
+      <label class="opt"><input type="radio" name="size" value="4"><b>4 bedrooms</b><span class="p" id="p4"></span></label>
+     </div></div>
+    <label>Boutique add-ons (optional)</label>
+    <div class="addons" id="badd">
+     <label><input type="checkbox" value="Off-site services (from $25/hr)">Off-site services <small>— from $25/hr</small></label>
+     <label><input type="checkbox" value="In-home services (from $20/hr)">In-home services <small>— from $20/hr</small></label>
+     <label><input type="checkbox" value="Chef-inspired meals (from $28)">Chef-inspired meals <small>— from $28</small></label>
+    </div>
+   </div>
+   <div data-step="2" style="display:none">
+    <div class="row three"><div><label for="b-date">Preferred day *</label><input id="b-date" type="date" required></div>
+     <div><label for="b-win">Preferred time *</label><select id="b-win"><option value="">Choose…</option><option>Morning</option><option>Afternoon</option><option>Evening</option><option>Any time</option></select></div>
+     <div><label for="b-freq">How often?</label><select id="b-freq"><option>One-time</option><option>Weekly</option><option>Bi-weekly</option><option>Not sure yet</option></select></div></div>
+    <div class="row one"><div><label for="b-addr">Neighbourhood or address *</label><input id="b-addr" required placeholder="e.g. Kensington, Calgary"></div></div>
+    <div class="row"><div><label for="b-name">Your name *</label><input id="b-name" required autocomplete="name"></div><div><label for="b-phone">Phone *</label><input id="b-phone" type="tel" required autocomplete="tel"></div></div>
+    <div class="row one"><div><label for="b-email">Email (optional)</label><input id="b-email" type="email" autocomplete="email"></div></div>
+    <div class="row one"><div><label for="b-notes">Details (optional)</label><textarea id="b-notes" rows="3" placeholder="Bonus room, pets, move-out clean, etc."></textarea></div></div>
+   </div>
+   <div data-step="3" style="display:none"><div class="summary rev" id="brev"></div><p class="fine">Listed flat rates only; add-ons, larger homes, bonus rooms and move-out cleans are quoted by Bloom. Final price confirmed by Bloom.</p></div>
+   <div class="wnav"><button type="button" class="btn ghost" id="bback">Back</button><span class="err" id="berr"></span><button type="submit" class="btn pri" id="bnext">Continue</button></div>
+  </form>
+  <div id="book-ok" class="card success" style="display:none"><div class="tick">✓</div><h2>Booking request received</h2><span class="demo-note">Demo only — nothing was sent, stored, booked or charged.</span><p id="book-ok-text"></p><button class="btn ghost" id="bagain" type="button">Make another request</button></div>
+ </div></section>
+</section>
+
+</main>
+<footer><div class="wrap"><div class="cols">
+ <div><img class="flogo" src="img/own/logo.png" alt="Bloom Cleaning Boutique"><p>Boutique services for your home and life.<br>Calgary owned &amp; operated.</p></div>
+ <div><h4>Contact</h4><p><a href="tel:+15872261123">587 226 1123</a><br><a href="mailto:info@bloomcleaningboutique.com">info@bloomcleaningboutique.com</a><br>Instagram @bloomcleaning</p></div>
+ <div><h4>Explore</h4><p><a href="#/packages">Packages</a><br><a href="#/book">Book a cleaning</a><br><a href="#/contact">Contact</a><br><a href="compare.html">Before &amp; after</a></p></div>
+</div><div class="credits">Independent redesign concept by Revamp Digital Studio — not the official website of Bloom Cleaning Boutique. Content and images from bloomcleaningboutique.com (images appear to be stock photography). Demo forms do not send or store anything.</div></div></footer>
+<div class="callbar"><a class="btn ghost" href="tel:+15872261123">📞 Call</a><a class="btn pri" href="#/book" data-nav>Book</a></div>
+<script>
+var PAGES=['','packages','contact','book'];
+
+// ---- shared runtime ----
+var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function money(n){return '$'+n.toFixed(2)}
+function route(){var h=location.hash.replace(/^#\/?/,'').split('?')[0];if(!PAGES.includes(h))h='';
+ $$('.page').forEach(function(p){p.classList.toggle('on',p.dataset.page===(h||'home'))});
+ $$('#links a').forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#/'+h)});
+ $('#links').classList.remove('open');window.scrollTo(0,0);
+ if(window.onRoute)window.onRoute(h);}
+window.addEventListener('hashchange',route);
+$('#burger').onclick=function(){$('#links').classList.toggle('open')};
+function need(ids,err,msg){for(var i=0;i<ids.length;i++){var e=document.getElementById(ids[i]);if(!e.value||!String(e.value).trim()){err.textContent=msg||'Please fill in all required fields.';e.focus();return false}}err.textContent='';return true}
+function validEmail(v){return /^\S+@\S+\.\S+$/.test(v)}
+function todayISO(add){var d=new Date();d.setDate(d.getDate()+(add||0));return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function fmtDate(v){return new Date(v+'T12:00').toLocaleDateString('en-CA',{weekday:'long',month:'long',day:'numeric',year:'numeric'})}
+function dow(v){return new Date(v+'T12:00').getDay()}
+// contact form (id contact)
+(function(){var f=$('#contact');if(!f)return;
+ f.onsubmit=function(e){e.preventDefault();var err=$('#c-err');
+  if(!need(['c-name','c-email','c-msg'],err))return;
+  if(!validEmail($('#c-email').value)){err.textContent='Please check the email address.';return}
+  f.style.display='none';$('#contact-ok').style.display='block'};
+})();
+// generic option highlight
+document.addEventListener('change',function(e){var o=e.target.closest&&e.target.closest('.opt');if(!o)return;var n=e.target.name;$$('.opt input[name="'+n+'"]').forEach(function(i){i.closest('.opt').classList.toggle('sel',i.checked)})});
+
+
+var PR={one:[125,175,215,265],two:[175,235,295,385]};
+var INC={one:['All living room surfaces','Arrange & fluff pillows','Hard surface floors, washed/vacuum','Dust lampshades','Switch plates','Counter tops','Back splash','Shine & disinfect sink','Exterior of appliances','Stovetop','Chrome fixtures polished','Bed making','All washroom surfaces','Vanity & sinks','Tidy & straighten towels','Toilets, shower & tub','Tidy & wipe down laundry area','Garbage removal'],
+ two:['All living room surfaces','Arrange & fluff pillows','Hard surface floors, washed & vacuum','Dust lampshades','Switch plates','Counter tops','Shine & disinfect sink','Back splash','Outside of cabinets','Exterior of appliances','Interior of microwave','Stovetop','Chrome fixtures polished','Bed making','All washroom surfaces','Vanity & sinks','Tidy & straighten towels','Toilets, shower & tub','Dust baseboards','Furniture vacuumed','Window sills','Dust blinds','Basic light fixtures','Tidy & wipe down laundry area','Garbage removal']};
+var DESC={one:'Package One is designed for the home owner who wants to preserve their home in its finest form. Recommended on a weekly or bi-weekly schedule.',two:'Package Two is designed for the home that requires a deeper level of care. Recommended for a one-time top-to-bottom clean or a more detailed regular service.'};
+function priceTable(k){var n=['1 bedroom home','2 bedroom home','3 bedroom home','4 bedroom home'];return '<div class="grid4">'+PR[k].map(function(p,i){return '<div class="card" style="text-align:center"><div style="color:var(--mute);text-transform:uppercase;letter-spacing:.1em;font-size:13px">'+n[i]+'</div><div class="price">$'+p+'</div></div>'}).join('')+'</div>'}
+$('#pk-home').innerHTML='<div class="card"><div class="img"><img src="img/own/living2.jpg" alt="Living room" loading="lazy"></div><div class="kicker">Package One</div><h3>Routine cleaning</h3><div class="price">$125 <small>from · 1 bedroom</small></div><p>Weekly or bi-weekly maintenance. 2 bed $175 · 3 bed $215 · 4 bed $265.</p><a class="btn pri" href="#/book?pk=one" data-nav>Book this package</a></div>'
+ +'<div class="card"><div class="img"><img src="img/own/bedroom.jpg" alt="Bedroom" loading="lazy"></div><div class="kicker">Package Two</div><h3>Deep cleaning</h3><div class="price">$175 <small>from · 1 bedroom</small></div><p>One-time top-to-bottom clean or detailed regular service. 2 bed $235 · 3 bed $295 · 4 bed $385.</p><a class="btn pri" href="#/book?pk=two" data-nav>Book this package</a></div>'
+ +'<div class="card"><div class="img"><img src="img/own/plants-shelf.jpg" alt="Plants on a shelf" loading="lazy"></div><div class="kicker">Boutique services</div><h3>Add-ons</h3><div class="price">$20 <small>from /hr in-home</small></div><p>Off-site services from $25/hr, in-home services from $20/hr, chef-inspired meals from $28.</p><a class="btn pri" href="#/book?pk=custom" data-nav>Design my package</a></div>';
+function showTab(t){$$('#pktabs button').forEach(function(b){b.classList.toggle('on',b.dataset.t===t)});
+ var h='';
+ if(t==='one'||t==='two'){h='<h2>'+(t==='one'?'Package One · Routine cleaning':'Package Two · Deep cleaning')+'</h2><p style="color:var(--mute)">'+DESC[t]+'</p>'+priceTable(t)+'<h3 style="margin-top:28px">Includes a thorough clean of:</h3><ul class="checks" style="columns:2">'+INC[t].map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul><p class="fine">'+(t==='one'?'Larger homes based on individual consultation. Please note an extra fee will be applied for homes with a bonus room.':'Larger homes & move-out cleans based on individual consultation. Please note an extra fee will be applied for homes with a bonus room.')+'</p><a class="btn pri" href="#/book?pk='+t+'" data-nav>Book '+(t==='one'?'Package One':'Package Two')+'</a>'}
+ else{h='<h2>Boutique services</h2><p style="color:var(--mute)">Bloom\'s boutique services are here to help you manage your daily to-do list. Each task, big or small, is treated with great attention to detail.</p><div class="grid3">'
+  +'<div class="card"><h3>Off-site services</h3><div class="price">$25 <small>starting /hr</small></div><ul class="checks"><li>Store returns</li><li>Shopping for special events</li><li>Grocery shopping</li><li>Click &amp; collect pick up</li><li>RX drop offs &amp; pick ups</li><li>Dry cleaning drop off &amp; pick up</li></ul></div>'
+  +'<div class="card"><h3>In-home services</h3><div class="price">$20 <small>starting /hr</small></div><ul class="checks"><li>Laundry</li><li>Linens &amp; towels</li><li>Clean inside of fridge &amp; organization</li><li>Clean inside of oven</li><li>Mail pick up</li><li>Watering plants</li><li>House sitting</li></ul></div>'
+  +'<div class="card"><h3>Chef-inspired meals</h3><div class="price">$28 <small>starting</small></div><ul class="checks"><li>Fresh ingredients</li><li>Free range proteins</li><li>Vegetarian options</li><li>Gluten free options</li><li>All homemade</li><li>Allergy sensitive</li></ul></div></div><p class="fine">Contact Bloom to design your personal package of boutique add-ons. Services are not limited to those listed.</p><a class="btn pri" href="#/book?pk=custom" data-nav>Design my package</a>'}
+ $('#pk-detail').innerHTML=h}
+$$('#pktabs button').forEach(function(b){b.onclick=function(){showTab(b.dataset.t)}});showTab('one');
+
+var bf=$('#bform'), bs=1;
+function pk(){var r=bf.querySelector('input[name=pk]:checked');return r?r.value:null}
+function size(){var r=bf.querySelector('input[name=size]:checked');return r?+r.value:null}
+function updPrices(){var k=pk();$('#bsizewrap').style.display=k==='custom'?'none':'block';
+ for(var i=1;i<=4;i++){$('#p'+i).textContent=(k==='one'||k==='two')?'$'+PR[k][i-1]:''}}
+bf.addEventListener('change',updPrices);
+function showB(){$$('#bform [data-step]').forEach(function(d){d.style.display=+d.dataset.step===bs?'block':'none'});
+ $$('#bprog div').forEach(function(d){var s=+d.dataset.s;d.classList.toggle('on',s===bs);d.classList.toggle('done',s<bs)});
+ $('#bback').style.visibility=bs>1?'visible':'hidden';$('#bnext').textContent=bs===3?'Send request':'Continue';$('#berr').textContent='';updPrices()}
+function resetB(pre){bs=1;bf.reset();bf.style.display='block';$('#book-ok').style.display='none';$$('.opt').forEach(function(x){x.classList.remove('sel')});
+ $('#b-date').min=todayISO(0);
+ if(pre){var r=bf.querySelector('input[name=pk][value="'+pre+'"]');if(r){r.checked=true;r.closest('.opt').classList.add('sel')}}
+ showB()}
+window.onRoute=function(h){ if(h==='book'){var m=location.hash.match(/pk=(\w+)/);resetB(m?m[1]:null)} };
+$('#bback').onclick=function(){if(bs>1){bs--;showB()}};
+$('#bagain').onclick=function(){resetB(null)};
+function pkLabel(){var k=pk();if(k==='custom')return 'Boutique only / custom package (priced by consultation)';var s=size();return (k==='one'?'Package One · Routine cleaning':'Package Two · Deep cleaning')+' — '+s+' bedroom home — $'+PR[k][s-1]}
+bf.onsubmit=function(e){e.preventDefault();var err=$('#berr');
+ if(bs===1){var k=pk();if(!k){err.textContent='Please choose a package.';return}if(k!=='custom'&&!size()){err.textContent='Please choose your home size.';return}}
+ if(bs===2){if(!need(['b-date','b-win','b-addr','b-name','b-phone'],err))return;
+  if($('#b-date').value<todayISO(0)){err.textContent='Please choose today or a future day.';return}
+  if($('#b-email').value&&!validEmail($('#b-email').value)){err.textContent='Please check the email address.';return}}
+ if(bs===2){var g=function(i){return esc($('#'+i).value)};var ad=[].map.call(bf.querySelectorAll('#badd input:checked'),function(x){return x.value});
+  $('#brev').innerHTML='<dl><dt>Package</dt><dd>'+esc(pkLabel())+'</dd><dt>Add-ons</dt><dd>'+(ad.length?esc(ad.join(', ')):'None')+'</dd><dt>Day</dt><dd>'+fmtDate($('#b-date').value)+' · '+g('b-win')+'</dd><dt>Frequency</dt><dd>'+g('b-freq')+'</dd><dt>Location</dt><dd>'+g('b-addr')+'</dd><dt>Contact</dt><dd>'+g('b-name')+' · '+g('b-phone')+(g('b-email')?' · '+g('b-email'):'')+'</dd><dt>Details</dt><dd>'+(g('b-notes')||'—')+'</dd></dl>'}
+ if(bs<3){bs++;showB();window.scrollTo(0,0);return}
+ $('#book-ok-text').textContent='Thanks, '+$('#b-name').value+'. On the live site, Bloom Cleaning Boutique would receive this request and confirm the booking.';
+ bf.style.display='none';$('#book-ok').style.display='block';window.scrollTo(0,0)};
+
+route();
+</script>
+</body>
+</html>
